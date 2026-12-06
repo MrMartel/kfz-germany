@@ -1,5161 +1,2809 @@
 [
   {
     "prefix": "0",
-    "city": "Corps diplomatique (Diplomatenkennzeichen)",
+    "city": "Hautes autorités & Corps diplomatique",
     "state": "Fédéral",
-    "landId": "bund",
-    "region": "Véhicules diplomatiques et organisations internationales en Allemagne"
+    "region": "0-1 (Président fédéral), 0-2 (Chancelier), 0-3 (Ministre des Affaires étrangères), diplomates.",
+    "landId": "bund"
   },
   {
     "prefix": "A",
     "city": "Augsburg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Augsburg"
+    "region": "Arrondissement et Ville d'Augsbourg",
+    "landId": "bayern"
   },
   {
     "prefix": "AA",
     "city": "Aalen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Ostalbkreis"
+    "region": "Arrondissement d'Ostalb",
+    "landId": "bw"
   },
   {
     "prefix": "AB",
-    "city": "AschaffenB urg",
+    "city": "Aschaffenburg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Aschaffenburg"
+    "region": "Arrondissement et Ville d'Aschaffenbourg",
+    "landId": "bayern"
   },
   {
     "prefix": "ABG",
-    "city": "AltenB urG",
+    "city": "Altenburg",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Altenburger Land"
-  },
-  {
-    "prefix": "ABI",
-    "city": "Anhalt - Bitterfeld",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Anhalt-Bitterfeld"
+    "region": "Arrondissement du Pays-d'Altenbourg",
+    "landId": "thueringen"
   },
   {
     "prefix": "AC",
-    "city": "AaC hen / Aix laC hapelle",
+    "city": "Aachen (Aix-la-Chapelle)",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Städteregion Aachen"
-  },
-  {
-    "prefix": "AE",
-    "city": "AuE rbach / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Vogtlandkreis ; 01101"
+    "region": "Région urbaine d'Aix-la-Chapelle",
+    "landId": "nrw"
   },
   {
     "prefix": "AH",
-    "city": "Ahaus / 22.01.2013",
+    "city": "Ahaus",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Borken ; 02101"
-  },
-  {
-    "prefix": "AIB",
-    "city": "Aibling / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis München ; 03801"
+    "region": "Arrondissement de Borken",
+    "landId": "nrw"
   },
   {
     "prefix": "AIC",
     "city": "Aichach",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Aichach-Friedberg"
+    "region": "Arrondissement d'Aichach-Friedberg",
+    "landId": "bayern"
   },
   {
     "prefix": "AK",
-    "city": "AltenK irchen",
+    "city": "Altenkirchen",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Altenkirchen (Westerwald)"
-  },
-  {
-    "prefix": "ALF",
-    "city": "Alfeld / 07.11.2012",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Hildesheim ; 01201"
-  },
-  {
-    "prefix": "ALZ",
-    "city": "Alzenau / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Aschaffenburg ; 03803"
+    "region": "Arrondissement d'Altenkirchen",
+    "landId": "rlp"
   },
   {
     "prefix": "AM",
     "city": "Amberg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Amberg"
+    "region": "Ville d'Amberg",
+    "landId": "bayern"
   },
   {
     "prefix": "AN",
     "city": "Ansbach",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Ansbach"
-  },
-  {
-    "prefix": "ANA",
-    "city": "AnnA berg / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Erzgebirgskreis ; 01102"
-  },
-  {
-    "prefix": "ANG",
-    "city": "Angermünde / 01.04.2014",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Uckermark ; 06401"
-  },
-  {
-    "prefix": "ANK",
-    "city": "Anklam / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald ; 02401"
+    "region": "Arrondissement et Ville d'Ansbach",
+    "landId": "bayern"
   },
   {
     "prefix": "AP",
     "city": "Apolda",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Weimarer Land"
+    "region": "Arrondissement du Pays-de-Weimar",
+    "landId": "thueringen"
   },
   {
-    "prefix": "APD",
-    "city": "ApolD a / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Weimarer Land ; 01601"
-  },
-  {
-    "prefix": "ARN",
-    "city": "Arnstadt / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Ilm-Kreis ; 01602"
-  },
-  {
-    "prefix": "ART",
-    "city": "Artern / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Kyffhäuserkreis ; 01603"
+    "prefix": "AR",
+    "city": "Arnsberg",
+    "state": "Rhénanie-du-Nord-Westphalie",
+    "region": "Arrondissement de Haut-Sauerland",
+    "landId": "nrw"
   },
   {
     "prefix": "AS",
-    "city": "Amberg , Sulzbach",
+    "city": "Amberg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Amberg-Sulzbach"
-  },
-  {
-    "prefix": "ASL",
-    "city": "AschersL eben / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Salzlandkreis ; 01701"
-  },
-  {
-    "prefix": "ASZ",
-    "city": "Aue , SchwarZ enberg / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Erzgebirgskreis ; 01103"
-  },
-  {
-    "prefix": "AT",
-    "city": "AltenT reptow / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02402"
+    "region": "Arrondissement d'Amberg-Sulzbach",
+    "landId": "bayern"
   },
   {
     "prefix": "AU",
-    "city": "Aue / 07.11.2012",
+    "city": "Aue",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Erzgebirgskreis ; 01104"
+    "region": "Arrondissement des Monts-Métallifères",
+    "landId": "sachsen"
   },
   {
     "prefix": "AUR",
     "city": "Aurich",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Aurich"
+    "region": "Arrondissement d'Aurich",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "AW",
-    "city": "AhrW eiler",
+    "city": "Ahrweiler",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Ahrweiler"
+    "region": "Arrondissement d'Ahrweiler",
+    "landId": "rlp"
   },
   {
     "prefix": "AZ",
-    "city": "AlZ ey",
+    "city": "Alzey",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Alzey-Worms"
-  },
-  {
-    "prefix": "AZE",
-    "city": "Anhalt - Zerbst / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Anhalt-Bitterfeld ; 01702"
+    "region": "Arrondissement d'Alzey-Worms",
+    "landId": "rlp"
   },
   {
     "prefix": "AÖ",
-    "city": "AltÖ tting",
+    "city": "Altötting",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Altötting"
+    "region": "Arrondissement d'Altötting",
+    "landId": "bayern"
   },
   {
     "prefix": "B",
     "city": "Berlin",
     "state": "Berlin",
-    "landId": "berlin",
-    "region": "Stadt Berlin"
+    "region": "Capitale / Ville-État",
+    "landId": "berlin"
   },
   {
     "prefix": "BA",
     "city": "Bamberg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Bamberg"
+    "region": "Arrondissement et Ville de Bamberg",
+    "landId": "bayern"
   },
   {
     "prefix": "BAD",
     "city": "Baden-Baden",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Stadt Baden-Baden"
+    "region": "Ville de Baden-Baden",
+    "landId": "bw"
   },
   {
     "prefix": "BAR",
-    "city": "Barnim",
+    "city": "Eberswalde",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Barnim"
+    "region": "Arrondissement de Barnim",
+    "landId": "brandenburg"
   },
   {
     "prefix": "BB",
-    "city": "BöB lingen",
+    "city": "Böblingen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Böblingen"
-  },
-  {
-    "prefix": "BBG",
-    "city": "BernB urG / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Salzlandkreis ; 01703"
+    "region": "Arrondissement de Böblingen",
+    "landId": "bw"
   },
   {
     "prefix": "BBL",
-    "city": "BrandenB urgischeL andesregierung",
+    "city": "Gouvernement & Police du Brandebourg",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Brandenburg , Landesregierung , Landtag und Polizei"
+    "region": "Brandenburgische Landesregierung, Landtag und Polizei.",
+    "landId": "brandenburg"
   },
   {
     "prefix": "BC",
-    "city": "BiberaC h",
+    "city": "Biberach an der Riß",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Biberach"
-  },
-  {
-    "prefix": "BCH",
-    "city": "Bu Chen / 18.02.2013",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Neckar-Odenwald-Kreis ; 02201"
+    "region": "Arrondissement de Biberach",
+    "landId": "bw"
   },
   {
     "prefix": "BD",
-    "city": "Deutscher Bundestag , Bundesrat , Bundespräsidialamt , Bundesregierung , Bundesministerien, Bundesfinanzverwaltung (z. B. Zoll) und Bundesverfassungsgericht",
+    "city": "Organes constitutionnels fédéraux",
     "state": "Fédéral",
-    "landId": "bund",
-    "region": "Deutscher Bundestag , Bundesrat , Bundespräsidialamt , Bundesregierung , Bundesministerien, Bundesfinanzverwaltung (z. B. Zoll) und Bundesverfassungsgericht (B undes D ienst)"
-  },
-  {
-    "prefix": "BE",
-    "city": "Beckum / 10.04.2014",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Warendorf ; 07101"
-  },
-  {
-    "prefix": "BED",
-    "city": "Brand- ErbisD orf / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mittelsachsen ; 01105"
-  },
-  {
-    "prefix": "BEL",
-    "city": "Belzig / 10.09.2025",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Potsdam-Mittelmark ; 45001"
-  },
-  {
-    "prefix": "BER",
-    "city": "Bernau / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Barnim ; 02501"
-  },
-  {
-    "prefix": "BF",
-    "city": "BurgsteinF urt / 07.06.2013",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Steinfurt ; 03401"
-  },
-  {
-    "prefix": "BGD",
-    "city": "BerchtesG aD en / 29.08.2016",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Berchtesgadener Land ; 20001"
-  },
-  {
-    "prefix": "BGL",
-    "city": "BerchtesG adenerL and",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Berchtesgadener Land"
-  },
-  {
-    "prefix": "BH",
-    "city": "BüH l / 22.11.2013",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Ortenaukreis ; 05001"
+    "region": "Véhicules du Bundestag, Bundesrat, Présidence fédérale, Gouvernement fédéral et Cour constitutionnelle.",
+    "landId": "bund"
   },
   {
     "prefix": "BI",
     "city": "Bielefeld",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Bielefeld"
-  },
-  {
-    "prefix": "BID",
-    "city": "BieD enkopf / 17.12.2012",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Marburg-Biedenkopf ; 01801"
-  },
-  {
-    "prefix": "BIN",
-    "city": "Bingen / 09.11.2012",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Mainz-Bingen ; 01401"
+    "region": "Ville de Bielefeld",
+    "landId": "nrw"
   },
   {
     "prefix": "BIR",
     "city": "Birkenfeld",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Birkenfeld"
+    "region": "Arrondissement de Birkenfeld",
+    "landId": "rlp"
   },
   {
     "prefix": "BIT",
     "city": "Bitburg",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Eifelkreis Bitburg-Prüm"
-  },
-  {
-    "prefix": "BIW",
-    "city": "BischofsW erda / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Bautzen ; 01106"
+    "region": "Arrondissement d'Eifel-Bitburg-Prüm",
+    "landId": "rlp"
   },
   {
     "prefix": "BK",
-    "city": "BacK nang / 09.09.2013",
+    "city": "Backnang",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Rems-Murr-Kreis ; 04302"
-  },
-  {
-    "prefix": "BKS",
-    "city": "BernK aS tel / 09.11.2012",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Bernkastel-Wittlich ; 01402"
-  },
-  {
-    "prefix": "BL",
-    "city": "BaL ingen",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Zollernalbkreis"
-  },
-  {
-    "prefix": "BLB",
-    "city": "BerL eB urg / 12.11.2012",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Siegen-Wittgenstein ; 01501"
-  },
-  {
-    "prefix": "BLK",
-    "city": "BurgenL andK reis",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Burgenlandkreis"
+    "region": "Arrondissement de Rems-Murr",
+    "landId": "bw"
   },
   {
     "prefix": "BM",
-    "city": "BergheiM",
+    "city": "Bergheim (Rhein-Erft-Kreis)",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
-    "region": "Rhein-Erft-Kreis"
+    "region": "Arrondissement de Rhin-Erft (Bergheim, Kerpen, Hürth, Brühl, Pulheim)"
   },
   {
     "prefix": "BN",
-    "city": "BonN",
+    "city": "Bonn",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Bonn"
-  },
-  {
-    "prefix": "BNA",
-    "city": "Borna / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Leipzig ; 01107"
+    "region": "Ville de Bonn",
+    "landId": "nrw"
   },
   {
     "prefix": "BO",
     "city": "Bochum",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Bochum"
-  },
-  {
-    "prefix": "BOG",
-    "city": "Bogen / 27.03.2018",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Straubing-Bogen ; 27201"
-  },
-  {
-    "prefix": "BOH",
-    "city": "BocH olt / 22.01.2013",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Borken ; 02102"
-  },
-  {
-    "prefix": "BOR",
-    "city": "Borken",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Borken"
-  },
-  {
-    "prefix": "BOT",
-    "city": "Bottrop",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Bottrop"
+    "region": "Ville de Bochum",
+    "landId": "nrw"
   },
   {
     "prefix": "BP",
-    "city": "Bundespolizei",
+    "city": "Police fédérale (Bundespolizei)",
     "state": "Fédéral",
-    "landId": "bund",
-    "region": "Bundespolizei (B undes P olizei)"
-  },
-  {
-    "prefix": "BR",
-    "city": "Bruchsal / 04.12.2024",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Karlsruhe ; 41001"
-  },
-  {
-    "prefix": "BRA",
-    "city": "Brake",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Wesermarsch"
-  },
-  {
-    "prefix": "BRB",
-    "city": "BrandenB urg",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Stadt Brandenburg an der Havel"
-  },
-  {
-    "prefix": "BRG",
-    "city": "Burg / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Jerichower Land ; 01705"
-  },
-  {
-    "prefix": "BRK",
-    "city": "BrücK enau / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Bad Kissingen ; 03804"
-  },
-  {
-    "prefix": "BRL",
-    "city": "BraunL age / 07.11.2012",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Goslar ; 01202"
-  },
-  {
-    "prefix": "BRV",
-    "city": "BremerV örde / 07.11.2012",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Rotenburg (Wümme) ; 01203"
+    "region": "Véhicules de la Police fédérale allemande.",
+    "landId": "bund"
   },
   {
     "prefix": "BS",
-    "city": "BraunS chweig",
+    "city": "Braunschweig (Brunswick)",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Stadt Braunschweig"
-  },
-  {
-    "prefix": "BSB",
-    "city": "BerS enB rück / 27.03.2018",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Osnabrück ; 27301"
-  },
-  {
-    "prefix": "BSK",
-    "city": "Bee Skow / 05.04.2017",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Oder-Spree ; 24001"
+    "region": "Ville de Brunswick",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "BT",
-    "city": "BayreuT h",
+    "city": "Bayreuth",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Bayreuth"
-  },
-  {
-    "prefix": "BTF",
-    "city": "BitT erF eld / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Anhalt-Bitterfeld ; 01706"
-  },
-  {
-    "prefix": "BUL",
-    "city": "BurgL engenfeld / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Amberg-Sulzbach ; 03805"
+    "region": "Arrondissement et Ville de Bayreuth",
+    "landId": "bayern"
   },
   {
     "prefix": "BW",
-    "city": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes",
+    "city": "Administration fédérale des voies navigables",
     "state": "Fédéral",
-    "landId": "bund",
-    "region": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (B undes- W asserstraßen- und Schifffahrtsverwaltung)"
+    "region": "Wasser- und Schifffahrtsverwaltung des Bundes.",
+    "landId": "bund"
   },
   {
     "prefix": "BWL",
-    "city": "Baden- WürttembergischerL andtag",
+    "city": "Gouvernement & Police du Bade-Wurtemberg",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Baden-Württemberg, Landesregierung , Landtag und Polizei"
+    "region": "Baden-Württembergischer Landtag, Landesregierung und Polizei.",
+    "landId": "bw"
   },
   {
     "prefix": "BYL",
-    "city": "BaY erischerL andtag",
+    "city": "Gouvernement de Bavière",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Bayern, Landesregierung und Landtag"
+    "region": "Bayerischer Landtag und Landesregierung.",
+    "landId": "bayern"
   },
   {
     "prefix": "BZ",
-    "city": "BautZ en",
+    "city": "Bautzen (Budyšin)",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Bautzen"
-  },
-  {
-    "prefix": "BÖ",
-    "city": "Börde / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Börde ; 01704"
+    "region": "Arrondissement de Bautzen",
+    "landId": "sachsen"
   },
   {
     "prefix": "BÜD",
-    "city": "Büdingen / 17.12.2012",
+    "city": "Büdingen",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Wetteraukreis ; 01802"
-  },
-  {
-    "prefix": "BÜR",
-    "city": "Büren / 17.11.2014",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Paderborn ; 10101"
-  },
-  {
-    "prefix": "BÜS",
-    "city": "Büsingen",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Gemeinde Büsingen am Hochrhein (Gemeinde im Landkreis Konstanz , deutsche Exklave in der Schweiz)"
-  },
-  {
-    "prefix": "BÜZ",
-    "city": "BütZ ow / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Rostock ; 02403"
+    "region": "Arrondissement de Wetterau",
+    "landId": "hessen"
   },
   {
     "prefix": "C",
     "city": "Chemnitz",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Stadt Chemnitz"
-  },
-  {
-    "prefix": "CA",
-    "city": "Calau / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Oberspreewald-Lausitz ; 02502"
-  },
-  {
-    "prefix": "CAS",
-    "city": "Castrop / 12.11.2012",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Recklinghausen ; 01502"
+    "region": "Ville de Chemnitz",
+    "landId": "sachsen"
   },
   {
     "prefix": "CB",
-    "city": "CottB us",
+    "city": "Cottbus (Chóśebuz)",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Stadt Cottbus"
+    "region": "Ville de Cottbus",
+    "landId": "brandenburg"
   },
   {
     "prefix": "CE",
     "city": "Celle",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Celle"
-  },
-  {
-    "prefix": "CHA",
-    "city": "Cham",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Cham"
+    "region": "Arrondissement de Celle",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "CLP",
-    "city": "ClopP enburg",
+    "city": "Cloppenburg",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Cloppenburg"
-  },
-  {
-    "prefix": "CLZ",
-    "city": "Clausthal- Zellerfeld / 07.11.2012",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Goslar ; 01204"
+    "region": "Arrondissement de Cloppenburg",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "CO",
     "city": "Coburg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Coburg und Landkreis Coburg (→ Zweckverband Zulassungsstelle Coburg )"
-  },
-  {
-    "prefix": "COC",
-    "city": "Cochem",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Cochem-Zell"
-  },
-  {
-    "prefix": "COE",
-    "city": "Coesfeld",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Coesfeld"
-  },
-  {
-    "prefix": "CR",
-    "city": "Crailsheim / 25.03.2014",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Schwäbisch Hall ; 06301"
+    "region": "Arrondissement et Ville de Cobourg",
+    "landId": "bayern"
   },
   {
     "prefix": "CUX",
     "city": "Cuxhaven",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Cuxhaven"
+    "region": "Arrondissement de Cuxhaven",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "CW",
-    "city": "CalW",
+    "city": "Calw",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Calw"
+    "region": "Arrondissement de Calw",
+    "landId": "bw"
   },
   {
     "prefix": "D",
     "city": "Düsseldorf",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Düsseldorf"
+    "region": "Ville de Düsseldorf",
+    "landId": "nrw"
   },
   {
     "prefix": "DA",
     "city": "Darmstadt",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Darmstadt-Dieburg und Stadt Darmstadt"
-  },
-  {
-    "prefix": "DAH",
-    "city": "DacH au",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Dachau"
-  },
-  {
-    "prefix": "DAN",
-    "city": "Dannenberg",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Lüchow-Dannenberg"
-  },
-  {
-    "prefix": "DAU",
-    "city": "Daun",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Vulkaneifel"
-  },
-  {
-    "prefix": "DBR",
-    "city": "DoB eR an / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Rostock ; 02404"
-  },
-  {
-    "prefix": "DD",
-    "city": "DresD en",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Stadt Dresden"
-  },
-  {
-    "prefix": "DE",
-    "city": "Dessau",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Stadt Dessau-Roßlau"
+    "region": "Arrondissement de Darmstadt-Dieburg et Ville",
+    "landId": "hessen"
   },
   {
     "prefix": "DEG",
     "city": "Deggendorf",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Deggendorf"
+    "region": "Arrondissement de Deggendorf",
+    "landId": "bayern"
   },
   {
     "prefix": "DEL",
     "city": "Delmenhorst",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Stadt Delmenhorst"
+    "region": "Ville de Delmenhorst",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "DGF",
-    "city": "DinG olF ing",
+    "city": "Dingolfing",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Dingolfing-Landau"
+    "region": "Arrondissement de Dingolfing-Landau",
+    "landId": "bayern"
   },
   {
     "prefix": "DH",
-    "city": "DiepH olz",
+    "city": "Diepholz",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Diepholz"
-  },
-  {
-    "prefix": "DI",
-    "city": "Dieburg / 17.12.2012",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Darmstadt-Dieburg ; 01803"
-  },
-  {
-    "prefix": "DIL",
-    "city": "Dillenburg / 18.03.2014",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Lahn-Dill-Kreis ; 06201"
-  },
-  {
-    "prefix": "DIN",
-    "city": "Dinslaken / 12.11.2012",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Wesel ; 01503"
-  },
-  {
-    "prefix": "DIZ",
-    "city": "DieZ / 03.07.2013",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Rhein-Lahn-Kreis ; 03701"
-  },
-  {
-    "prefix": "DKB",
-    "city": "DinK elsB ühl / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Ansbach ; 03807"
-  },
-  {
-    "prefix": "DL",
-    "city": "DöbeL n / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mittelsachsen ; 01108"
+    "region": "Arrondissement de Diepholz",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "DLG",
-    "city": "DilL inG en",
+    "city": "Dillingen an der Donau",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Dillingen an der Donau"
+    "region": "Arrondissement de Dillingen",
+    "landId": "bayern"
   },
   {
     "prefix": "DM",
-    "city": "DemM in / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02405"
+    "city": "Demmin",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement du Plateau des lacs mecklembourgeois",
+    "landId": "mv"
   },
   {
     "prefix": "DN",
-    "city": "DüreN",
+    "city": "Düren",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Düren"
+    "region": "Arrondissement de Düren",
+    "landId": "nrw"
   },
   {
     "prefix": "DO",
     "city": "Dortmund",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Dortmund"
+    "region": "Ville de Dortmund",
+    "landId": "nrw"
   },
   {
-    "prefix": "DON",
-    "city": "Donauwörth",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Donau-Ries"
+    "prefix": "DR",
+    "city": "Dresden (Dresde)",
+    "state": "Saxe",
+    "region": "Ville de Dresde",
+    "landId": "sachsen"
   },
   {
     "prefix": "DS",
-    "city": "DonaueS chingen / 20.08.2024",
+    "city": "Donaueschingen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Schwarzwald-Baar-Kreis ; 40001"
+    "region": "Arrondissement de Forêt-Noire-Baar",
+    "landId": "bw"
   },
   {
     "prefix": "DT",
-    "city": "DeT mold / 13.04.2026",
+    "city": "Detmold",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Lippe ; 46001"
+    "region": "Arrondissement de Lippe",
+    "landId": "nrw"
   },
   {
     "prefix": "DU",
     "city": "Duisburg",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Duisburg"
-  },
-  {
-    "prefix": "DUD",
-    "city": "Duderstadt / 07.11.2012",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Göttingen ohne die Stadt Göttingen ; 01205"
-  },
-  {
-    "prefix": "DW",
-    "city": "DippoldisW alde / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Sächsische Schweiz-Osterzgebirge ; 01109"
-  },
-  {
-    "prefix": "DZ",
-    "city": "DelitZ sch / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Nordsachsen ; 01110"
+    "region": "Ville de Duisbourg",
+    "landId": "nrw"
   },
   {
     "prefix": "DÜW",
-    "city": "Dürkheim an derW einstraße",
+    "city": "Bad Dürkheim",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Bad Dürkheim"
+    "region": "Arrondissement de Bad Dürkheim",
+    "landId": "rlp"
   },
   {
     "prefix": "E",
     "city": "Essen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Essen"
+    "region": "Ville d'Essen",
+    "landId": "nrw"
   },
   {
     "prefix": "EA",
-    "city": "EisenA ch / 24.02.2021",
+    "city": "Eisenach",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Wartburgkreis ; 34001"
+    "region": "Ville d'Eisenach",
+    "landId": "thueringen"
   },
   {
     "prefix": "EB",
-    "city": "EilenB urg / 07.11.2012",
+    "city": "Eilenburg",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Nordsachsen ; 01111"
-  },
-  {
-    "prefix": "EBE",
-    "city": "Ebersberg",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Ebersberg"
-  },
-  {
-    "prefix": "EBN",
-    "city": "EberN / 18.03.2014",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Haßberge ; 06101"
-  },
-  {
-    "prefix": "EBS",
-    "city": "EbermannS tadt / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Bayreuth ; 03808"
-  },
-  {
-    "prefix": "ECK",
-    "city": "Eckernförde / 07.11.2012",
-    "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Rendsburg-Eckernförde ; 01301"
+    "region": "Arrondissement de Nordsaxe",
+    "landId": "sachsen"
   },
   {
     "prefix": "ED",
-    "city": "ErD ing",
+    "city": "Erding",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Erding"
+    "region": "Arrondissement d'Erding",
+    "landId": "bayern"
   },
   {
     "prefix": "EE",
-    "city": "Elbe , Elster",
+    "city": "Elsterwerda",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Elbe-Elster"
+    "region": "Arrondissement d'Elbe-Elster",
+    "landId": "brandenburg"
   },
   {
     "prefix": "EF",
-    "city": "ErF urt",
+    "city": "Erfurt",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Stadt Erfurt"
-  },
-  {
-    "prefix": "EG",
-    "city": "Eggenfelden / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Rottal-Inn ; 03811"
-  },
-  {
-    "prefix": "EH",
-    "city": "EisenH üttenstadt / 05.04.2017",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Oder-Spree ; 24002"
+    "region": "Capitale d'Erfurt",
+    "landId": "thueringen"
   },
   {
     "prefix": "EI",
     "city": "Eichstätt",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Eichstätt"
-  },
-  {
-    "prefix": "EIC",
-    "city": "Eichsfeld",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Eichsfeld"
-  },
-  {
-    "prefix": "EIL",
-    "city": "EisL eben / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mansfeld-Südharz ; 01707"
-  },
-  {
-    "prefix": "EIN",
-    "city": "Einbeck / 07.11.2012",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Northeim ; 01206"
-  },
-  {
-    "prefix": "EIS",
-    "city": "Eisenberg / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Saale-Holzland-Kreis ; 01604"
+    "region": "Arrondissement d'Eichstätt",
+    "landId": "bayern"
   },
   {
     "prefix": "EL",
-    "city": "EmsL and",
+    "city": "Meppen",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Emsland"
+    "region": "Arrondissement du Pays de Ems",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "EM",
     "city": "Emmendingen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Emmendingen"
+    "region": "Arrondissement d'Emmendingen",
+    "landId": "bw"
   },
   {
     "prefix": "EMD",
     "city": "Emden",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Stadt Emden"
-  },
-  {
-    "prefix": "EMS",
-    "city": "Ems",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Rhein-Lahn-Kreis"
+    "region": "Ville d'Emden",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "EN",
-    "city": "Ennepe",
+    "city": "Schwelm",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Ennepe-Ruhr-Kreis"
+    "region": "Arrondissement de l'Ennepe-Ruhr",
+    "landId": "nrw"
   },
   {
     "prefix": "ER",
     "city": "Erlangen",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Erlangen"
-  },
-  {
-    "prefix": "ERB",
-    "city": "Erbach",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Odenwaldkreis"
+    "region": "Ville d'Erlangen",
+    "landId": "bayern"
   },
   {
     "prefix": "ERH",
-    "city": "Erlangen , Höchstadt",
+    "city": "Erlangen",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Erlangen-Höchstadt"
-  },
-  {
-    "prefix": "ERK",
-    "city": "Erkelenz / 19.08.2013",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Heinsberg ; 04201"
+    "region": "Arrondissement d'Erlangen-Höchstadt",
+    "landId": "bayern"
   },
   {
     "prefix": "ERZ",
-    "city": "Erzgebirge",
+    "city": "Annaberg-Buchholz",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Erzgebirgskreis"
+    "region": "Arrondissement des Monts-Métallifères",
+    "landId": "sachsen"
   },
   {
     "prefix": "ES",
-    "city": "Esslingen",
+    "city": "Esslingen am Neckar",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Esslingen"
-  },
-  {
-    "prefix": "ESB",
-    "city": "EschenB ach / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Amberg-Sulzbach ; 03812"
+    "region": "Arrondissement d'Esslingen",
+    "landId": "bw"
   },
   {
     "prefix": "ESW",
-    "city": "EschW ege",
+    "city": "Eschwege",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Werra-Meißner-Kreis"
+    "region": "Arrondissement de Werra-Meißner",
+    "landId": "hessen"
   },
   {
     "prefix": "EU",
     "city": "Euskirchen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Euskirchen"
-  },
-  {
-    "prefix": "EW",
-    "city": "EbersW alde / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Barnim ; 02503"
+    "region": "Arrondissement d'Euskirchen",
+    "landId": "nrw"
   },
   {
     "prefix": "F",
-    "city": "Frankfurt",
+    "city": "Frankfurt am Main",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Stadt Frankfurt am Main"
+    "region": "Ville de Francfort-sur-le-Main",
+    "landId": "hessen"
   },
   {
     "prefix": "FB",
-    "city": "FriedB erg",
+    "city": "Friedberg",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Wetteraukreis"
+    "region": "Arrondissement de Wetterau",
+    "landId": "hessen"
   },
   {
     "prefix": "FD",
-    "city": "FulD a",
+    "city": "Fulda",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Fulda"
-  },
-  {
-    "prefix": "FDB",
-    "city": "Frie Dberg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Aichach-Friedberg ; 03816"
+    "region": "Arrondissement de Fulda",
+    "landId": "hessen"
   },
   {
     "prefix": "FDS",
-    "city": "FreuD enS tadt",
+    "city": "Freudenstadt",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Freudenstadt"
-  },
-  {
-    "prefix": "FEU",
-    "city": "Feuchtwangen / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Ansbach ; 03817"
+    "region": "Arrondissement de Freudenstadt",
+    "landId": "bw"
   },
   {
     "prefix": "FF",
-    "city": "FrankF urt",
+    "city": "Frankfurt an der Oder",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Stadt Frankfurt (Oder)"
+    "region": "Ville de Francfort-sur-l'Oder",
+    "landId": "brandenburg"
   },
   {
     "prefix": "FFB",
-    "city": "FürstenF eldB ruck",
+    "city": "Fürstenfeldbruck",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Fürstenfeldbruck"
+    "region": "Arrondissement de Fürstenfeldbruck",
+    "landId": "bayern"
   },
   {
     "prefix": "FG",
-    "city": "FreiberG",
+    "city": "Freiberg",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mittelsachsen"
-  },
-  {
-    "prefix": "FI",
-    "city": "Finsterwalde / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Elbe-Elster ; 02504"
-  },
-  {
-    "prefix": "FKB",
-    "city": "FranK enB erg / 06.08.2013",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Waldeck-Frankenberg ; 04101"
+    "region": "Arrondissement de Saxe centrale",
+    "landId": "sachsen"
   },
   {
     "prefix": "FL",
     "city": "Flensburg",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Stadt Flensburg"
-  },
-  {
-    "prefix": "FLÖ",
-    "city": "Flöha / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mittelsachsen ; 01112"
+    "region": "Ville de Flensbourg",
+    "landId": "sh"
   },
   {
     "prefix": "FN",
-    "city": "FriedrichshafeN",
+    "city": "Friedrichshafen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Bodenseekreis"
+    "region": "Arrondissement du Lac de Constance",
+    "landId": "bw"
   },
   {
     "prefix": "FO",
     "city": "Forchheim",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Forchheim"
-  },
-  {
-    "prefix": "FOR",
-    "city": "Forst / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Spree-Neiße ; 02505"
+    "region": "Arrondissement de Forchheim",
+    "landId": "bayern"
   },
   {
     "prefix": "FR",
-    "city": "Freiburg",
+    "city": "Freiburg im Breisgau",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Stadt Freiburg im Breisgau"
-  },
-  {
-    "prefix": "FRG",
-    "city": "Freyung , Grafenau",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Freyung-Grafenau"
+    "region": "Arrondissement et Ville de Fribourg",
+    "landId": "bw"
   },
   {
     "prefix": "FRI",
-    "city": "Friesland",
+    "city": "Jever",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Friesland"
-  },
-  {
-    "prefix": "FRW",
-    "city": "FreienW alde / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Märkisch-Oderland ; 02506"
+    "region": "Arrondissement de Frise",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "FS",
-    "city": "FreiS ing",
+    "city": "Freising",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Freising"
+    "region": "Arrondissement de Freising",
+    "landId": "bayern"
   },
   {
     "prefix": "FT",
-    "city": "FrankenT hal",
+    "city": "Frankenthal",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Frankenthal (Pfalz)"
-  },
-  {
-    "prefix": "FTL",
-    "city": "FreiT aL / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Sächsische Schweiz-Osterzgebirge ; 01113"
+    "region": "Ville de Frankenthal",
+    "landId": "rlp"
   },
   {
     "prefix": "FW",
-    "city": "FürstenW alde / 05.04.2017",
+    "city": "Fürstenwalde",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Oder-Spree ; 24003"
-  },
-  {
-    "prefix": "FZ",
-    "city": "FritZ lar / 13.02.2015",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Schwalm-Eder-Kreis ; 13101"
+    "region": "Arrondissement d'Oder-Spree",
+    "landId": "brandenburg"
   },
   {
     "prefix": "FÜ",
     "city": "Fürth",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Fürth"
-  },
-  {
-    "prefix": "FÜS",
-    "city": "Füssen / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Ostallgäu ; 03818"
+    "region": "Arrondissement et Ville de Fürth",
+    "landId": "bayern"
   },
   {
     "prefix": "G",
     "city": "Gera",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Stadt Gera"
-  },
-  {
-    "prefix": "GA",
-    "city": "Gardelegen / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Altmarkkreis Salzwedel ; 01708"
-  },
-  {
-    "prefix": "GAN",
-    "city": "Gandersheim / 07.11.2012",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Northeim ; 01207"
-  },
-  {
-    "prefix": "GAP",
-    "city": "Garmisch- Partenkirchen",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Garmisch-Partenkirchen"
-  },
-  {
-    "prefix": "GC",
-    "city": "GlauC hau / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Zwickau ; 01114"
-  },
-  {
-    "prefix": "GD",
-    "city": "GmünD / 18.02.2013",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Ostalbkreis ; 02202"
-  },
-  {
-    "prefix": "GDB",
-    "city": "GaD eB usch / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar ; 02406"
+    "region": "Ville de Gera",
+    "landId": "thueringen"
   },
   {
     "prefix": "GE",
     "city": "Gelsenkirchen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Gelsenkirchen"
-  },
-  {
-    "prefix": "GEL",
-    "city": "Geldern / 05.05.2014",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Kleve ; 07301"
-  },
-  {
-    "prefix": "GEO",
-    "city": "GerO lzhofen / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Haßberge ; 03819"
+    "region": "Ville de Gelsenkirchen",
+    "landId": "nrw"
   },
   {
     "prefix": "GER",
     "city": "Germersheim",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Germersheim"
+    "region": "Arrondissement de Germersheim",
+    "landId": "rlp"
   },
   {
     "prefix": "GF",
-    "city": "GiF horn",
+    "city": "Gifhorn",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Gifhorn"
+    "region": "Arrondissement de Gifhorn",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "GG",
-    "city": "Groß- Gerau",
+    "city": "Groß-Gerau",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Kreis Groß-Gerau"
-  },
-  {
-    "prefix": "GHA",
-    "city": "Geit Hain / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Leipzig ; 01115"
-  },
-  {
-    "prefix": "GHC",
-    "city": "GräfenH ainiC hen / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Wittenberg ; 01709"
+    "region": "Arrondissement de Groß-Gerau",
+    "landId": "hessen"
   },
   {
     "prefix": "GI",
     "city": "Gießen",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Gießen"
-  },
-  {
-    "prefix": "GK",
-    "city": "GeilenK irchen / 19.08.2013",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Heinsberg ; 04202"
+    "region": "Arrondissement de Gießen",
+    "landId": "hessen"
   },
   {
     "prefix": "GL",
-    "city": "Gladbach",
+    "city": "Bergisch Gladbach",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Rheinisch-Bergischer Kreis"
-  },
-  {
-    "prefix": "GLA",
-    "city": "Gladbeck / 12.11.2012",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Recklinghausen ; 01504"
+    "region": "Arrondissement de Rhein-Berg",
+    "landId": "nrw"
   },
   {
     "prefix": "GM",
-    "city": "GumM ersbach",
+    "city": "Gummersbach",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Oberbergischer Kreis"
-  },
-  {
-    "prefix": "GMN",
-    "city": "GrimM eN / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund ; 02407"
-  },
-  {
-    "prefix": "GN",
-    "city": "GelnhauseN / 17.12.2012",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Main-Kinzig-Kreis ; 01804"
-  },
-  {
-    "prefix": "GNT",
-    "city": "Ge Nthin / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Jerichower Land ; 01710"
+    "region": "Arrondissement haut-bergien",
+    "landId": "nrw"
   },
   {
     "prefix": "GOA",
-    "city": "Sankt Goar / 09.11.2012",
+    "city": "St. Goarshausen",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Rhein-Hunsrück-Kreis ; 01403"
-  },
-  {
-    "prefix": "GOH",
-    "city": "Sankt GoarsH ausen / 03.07.2013",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Rhein-Lahn-Kreis ; 03702"
-  },
-  {
-    "prefix": "GP",
-    "city": "GöpP ingen",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Göppingen"
-  },
-  {
-    "prefix": "GR",
-    "city": "GöR litz",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Görlitz"
-  },
-  {
-    "prefix": "GRA",
-    "city": "Grafenau / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Freyung-Grafenau ; 03820"
-  },
-  {
-    "prefix": "GRH",
-    "city": "GroßenH ain / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Meißen ; 01116"
-  },
-  {
-    "prefix": "GRI",
-    "city": "Griesbach / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Rottal-Inn ; 03821"
-  },
-  {
-    "prefix": "GRM",
-    "city": "GrimM a / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Leipzig ; 01117"
-  },
-  {
-    "prefix": "GRZ",
-    "city": "GreiZ",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Greiz"
+    "region": "Arrondissement de Rudeshem-Ems",
+    "landId": "rlp"
   },
   {
     "prefix": "GS",
-    "city": "GoS lar",
+    "city": "Goslar",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Goslar"
+    "region": "Arrondissement de Goslar",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "GT",
-    "city": "GüT ersloh",
+    "city": "Gütersloh",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Gütersloh"
-  },
-  {
-    "prefix": "GTH",
-    "city": "Go Tha",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Gotha"
-  },
-  {
-    "prefix": "GUB",
-    "city": "Guben / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Spree-Neiße ; 02507"
-  },
-  {
-    "prefix": "GUN",
-    "city": "Gunzenhausen / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Weißenburg-Gunzenhausen ; 03822"
-  },
-  {
-    "prefix": "GV",
-    "city": "GreV enbroich / 08.07.2015",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Rhein-Kreis Neuss ; 15201"
-  },
-  {
-    "prefix": "GVM",
-    "city": "GreV esM ühlen / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar ; 02409"
-  },
-  {
-    "prefix": "GW",
-    "city": "GreifsW ald / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald ; 02410"
+    "region": "Arrondissement de Gütersloh",
+    "landId": "nrw"
   },
   {
     "prefix": "GZ",
-    "city": "GünZ burg",
+    "city": "Günzburg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Günzburg"
-  },
-  {
-    "prefix": "GÖ",
-    "city": "Göttingen",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Göttingen Stadt Göttingen übriger Landkreis"
+    "region": "Arrondissement de Günzburg",
+    "landId": "bayern"
   },
   {
     "prefix": "GÜ",
-    "city": "Güstrow / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Rostock ; 02408"
+    "city": "Güstrow",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement de Rostock",
+    "landId": "mv"
   },
   {
     "prefix": "H",
-    "city": "Hannover",
+    "city": "Hannover (Hanovre)",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Region Hannover Stadt Hannover übrige Region"
+    "region": "Région de Hanovre",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "HA",
     "city": "Hagen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Hagen"
-  },
-  {
-    "prefix": "HAB",
-    "city": "HammelB urg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Bad Kissingen ; 03823"
+    "region": "Ville de Hagen",
+    "landId": "nrw"
   },
   {
     "prefix": "HAL",
-    "city": "Halle",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Stadt Halle (Saale)"
+    "city": "Halle (Saale)",
+    "state": "Saxe-Anhalt",
+    "region": "Ville de Halle",
+    "landId": "st"
   },
   {
     "prefix": "HAM",
     "city": "Hamm",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Hamm"
-  },
-  {
-    "prefix": "HAS",
-    "city": "Hassfurt",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Haßberge"
+    "region": "Ville de Hamm",
+    "landId": "nrw"
   },
   {
     "prefix": "HB",
-    "city": "HansestadtB remen",
+    "city": "Bremen",
     "state": "Brême",
-    "landId": "bremen",
-    "region": "Stadt Bremen , Senat und Bürgerschaft"
+    "region": "Ville-État de Brême",
+    "landId": "bremen"
   },
   {
     "prefix": "HBN",
-    "city": "HildB urghauseN",
+    "city": "Hildburghausen",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Hildburghausen"
-  },
-  {
-    "prefix": "HBS",
-    "city": "HalB erS tadt / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Harz ; 01711"
-  },
-  {
-    "prefix": "HC",
-    "city": "HainiC hen / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mittelsachsen ; 01118"
-  },
-  {
-    "prefix": "HCH",
-    "city": "He Chingen / 18.02.2013",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Freudenstadt ; 02203"
+    "region": "Arrondissement de Hildburghausen",
+    "landId": "thueringen"
   },
   {
     "prefix": "HD",
-    "city": "HeiD elberg",
+    "city": "Heidelberg",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Stadt Heidelberg"
-  },
-  {
-    "prefix": "HDH",
-    "city": "HeiD enH eim",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Heidenheim"
-  },
-  {
-    "prefix": "HDL",
-    "city": "HalD ensL eben / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Börde ; 01712"
+    "region": "Arrondissement de Rhin-Neckar et Ville",
+    "landId": "bw"
   },
   {
     "prefix": "HE",
     "city": "Helmstedt",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Helmstedt"
-  },
-  {
-    "prefix": "HEB",
-    "city": "HersB ruck / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Nürnberger Land ; 03824"
+    "region": "Arrondissement de Helmstedt",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "HEF",
-    "city": "HersF eld",
+    "city": "Bad Hersfeld",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Hersfeld-Rotenburg"
-  },
-  {
-    "prefix": "HEI",
-    "city": "Heide",
-    "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Dithmarschen"
+    "region": "Arrondissement de Hersfeld-Rotenburg",
+    "landId": "hessen"
   },
   {
     "prefix": "HEL",
-    "city": "HessischerL andtag",
+    "city": "Gouvernement de Hesse",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Hessen, Landesregierung und Landtag"
+    "region": "Hessischer Landtag und Landesregierung.",
+    "landId": "hessen"
   },
   {
     "prefix": "HER",
     "city": "Herne",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Herne"
-  },
-  {
-    "prefix": "HET",
-    "city": "Hettstedt / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mansfeld-Südharz ; 01713"
+    "region": "Ville de Herne",
+    "landId": "nrw"
   },
   {
     "prefix": "HF",
-    "city": "HerF ord",
+    "city": "Herford",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Herford"
+    "region": "Arrondissement de Herford",
+    "landId": "nrw"
   },
   {
     "prefix": "HG",
-    "city": "HomburG",
+    "city": "Bad Homburg vor der Höhe",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Hochtaunuskreis"
+    "region": "Arrondissement du Haut-Taunus",
+    "landId": "hessen"
   },
   {
     "prefix": "HGN",
-    "city": "HaG eN ow / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Ludwigslust-Parchim ; 02411"
-  },
-  {
-    "prefix": "HGW",
-    "city": "HansestadtG reifsW ald",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Stadt Greifswald ( große kreisangehörige Stadt im Landkreis Vorpommern-Greifswald )"
+    "city": "Hagenow",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement de Ludwigslust-Parchim",
+    "landId": "mv"
   },
   {
     "prefix": "HH",
-    "city": "HansestadtH amburg",
+    "city": "Hamburg",
     "state": "Hambourg",
-    "landId": "hamburg",
-    "region": "Freie und Hansestadt Hamburg , Senat und Bürgerschaft"
-  },
-  {
-    "prefix": "HHM",
-    "city": "HoH enM ölsen / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Burgenlandkreis ; 01714"
+    "region": "Ville-État d'Hambourg",
+    "landId": "hamburg"
   },
   {
     "prefix": "HI",
     "city": "Hildesheim",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Hildesheim"
-  },
-  {
-    "prefix": "HIG",
-    "city": "Heil Igenstadt / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Eichsfeld ; 01605"
-  },
-  {
-    "prefix": "HIP",
-    "city": "HilP oltstein / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Roth ; 03825"
-  },
-  {
-    "prefix": "HK",
-    "city": "HeideK reis",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Heidekreis"
+    "region": "Arrondissement de Hildesheim",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "HL",
-    "city": "HansestadtL übeck",
+    "city": "Lübeck",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Stadt Lübeck"
+    "region": "Ville de Lübeck",
+    "landId": "sh"
   },
   {
     "prefix": "HM",
-    "city": "HaM eln",
+    "city": "Hameln",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Hameln-Pyrmont"
-  },
-  {
-    "prefix": "HMÜ",
-    "city": "Hann. Münden / 07.11.2012",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Göttingen ohne die Stadt Göttingen ; 01208"
+    "region": "Arrondissement de Hamelin-Pyrmont",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "HN",
-    "city": "HeilbronN",
+    "city": "Heilbronn",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Stadt Heilbronn"
+    "region": "Arrondissement et Ville d'Heilbronn",
+    "landId": "bw"
   },
   {
     "prefix": "HO",
     "city": "Hof",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Hof"
-  },
-  {
-    "prefix": "HOG",
-    "city": "HofG eismar / 17.12.2012",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Kassel ; 01805"
-  },
-  {
-    "prefix": "HOH",
-    "city": "HofH eim / 18.03.2014",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Haßberge ; 06104"
-  },
-  {
-    "prefix": "HOL",
-    "city": "Holzminden",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Holzminden"
-  },
-  {
-    "prefix": "HOM",
-    "city": "Homburg",
-    "state": "Sarre",
-    "landId": "saarland",
-    "region": "Saarpfalz-Kreis ohne die Stadt St. Ingbert"
-  },
-  {
-    "prefix": "HOR",
-    "city": "Horb / 22.11.2013",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Freudenstadt ; 05002"
-  },
-  {
-    "prefix": "HOT",
-    "city": "HohensT ein / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Zwickau ; 01119"
+    "region": "Arrondissement et Ville de Hof",
+    "landId": "bayern"
   },
   {
     "prefix": "HP",
-    "city": "HepP enheim",
+    "city": "Heppenheim",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Bergstraße"
+    "region": "Arrondissement de la Bergstraße",
+    "landId": "hessen"
   },
   {
     "prefix": "HR",
-    "city": "HombeR g",
+    "city": "Homberg (Efze)",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Schwalm-Eder-Kreis"
+    "region": "Arrondissement de Schwalm-Eder",
+    "landId": "hessen"
   },
   {
     "prefix": "HRO",
-    "city": "Hansestadt Rostock",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Stadt Rostock"
+    "city": "Rostock",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Ville de Rostock",
+    "landId": "mv"
   },
   {
     "prefix": "HS",
-    "city": "HeinS berg",
+    "city": "Heinsberg",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Heinsberg"
-  },
-  {
-    "prefix": "HSK",
-    "city": "HochS auerlandK reis",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Hochsauerlandkreis"
-  },
-  {
-    "prefix": "HST",
-    "city": "Hansestadt Stralsund",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Stadt Stralsund ( große kreisangehörige Stadt im Landkreis Vorpommern-Rügen )"
+    "region": "Arrondissement de Heinsberg",
+    "landId": "nrw"
   },
   {
     "prefix": "HU",
-    "city": "HanaU / 29.04.2016",
+    "city": "Hanau",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Stadt Hanau ; 19102"
-  },
-  {
-    "prefix": "HV",
-    "city": "HaV elberg / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Stendal ; 01715"
-  },
-  {
-    "prefix": "HVL",
-    "city": "HaV elL and",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Havelland"
+    "region": "Arrondissement de Main-Kinzig",
+    "landId": "hessen"
   },
   {
     "prefix": "HWI",
-    "city": "Hansestadt Wismar",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Stadt Wismar ( große kreisangehörige Stadt im Landkreis Nordwestmecklenburg )"
+    "city": "Wismar",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement du Mecklembourg-du-Nord-Ouest",
+    "landId": "mv"
   },
   {
     "prefix": "HX",
-    "city": "HöX ter",
+    "city": "Höxter",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Höxter"
+    "region": "Arrondissement de Höxter",
+    "landId": "nrw"
   },
   {
-    "prefix": "HY",
-    "city": "HoY erswerda / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Bautzen ; 01120"
-  },
-  {
-    "prefix": "HZ",
-    "city": "HarZ",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Harz"
-  },
-  {
-    "prefix": "HÖS",
-    "city": "HöchS tadt / 17.11.2014",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Erlangen-Höchstadt ; 10201"
-  },
-  {
-    "prefix": "IGB",
-    "city": "In Gbert",
+    "prefix": "IG",
+    "city": "St. Ingbert",
     "state": "Sarre",
-    "landId": "saarland",
-    "region": "Stadt St. Ingbert ( Mittelstadt im Saarpfalz-Kreis )"
-  },
-  {
-    "prefix": "IK",
-    "city": "Ilm - Kreis",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Ilm-Kreis"
+    "region": "Arrondissement de Sarre-Palatinat",
+    "landId": "saarland"
   },
   {
     "prefix": "IL",
-    "city": "Ilmenau / 23.11.2012",
+    "city": "Ilmenau",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Ilm-Kreis ; 01606"
-  },
-  {
-    "prefix": "ILL",
-    "city": "Illertissen / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neu-Ulm ; 03826"
+    "region": "Arrondissement d'Ilm",
+    "landId": "thueringen"
   },
   {
     "prefix": "IN",
     "city": "Ingolstadt",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Ingolstadt"
+    "region": "Ville d'Ingolstadt",
+    "landId": "bayern"
   },
   {
-    "prefix": "IZ",
-    "city": "ItZ ehoe",
-    "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Steinburg"
+    "prefix": "IS",
+    "city": "Iserlohn",
+    "state": "Rhénanie-du-Nord-Westphalie",
+    "region": "Arrondissement de la Märkischer Kreis",
+    "landId": "nrw"
   },
   {
     "prefix": "J",
     "city": "Jena",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Stadt Jena"
-  },
-  {
-    "prefix": "JB",
-    "city": "JüterB og / 16.12.2024",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Teltow-Fläming ; 42001"
-  },
-  {
-    "prefix": "JE",
-    "city": "Jessen / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Wittenberg ; 01716"
+    "region": "Ville de Iéna",
+    "landId": "thueringen"
   },
   {
     "prefix": "JL",
-    "city": "JerichowerL and",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Jerichower Land"
-  },
-  {
-    "prefix": "JÜL",
-    "city": "Jülich / 12.11.2012",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Düren ; 01505"
+    "city": "Burg",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement du Pays-de-Jerichow",
+    "landId": "st"
   },
   {
     "prefix": "K",
-    "city": "Köln",
+    "city": "Köln (Cologne)",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Köln"
+    "region": "Ville de Cologne",
+    "landId": "nrw"
   },
   {
     "prefix": "KA",
     "city": "Karlsruhe",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Stadt Karlsruhe"
+    "region": "Arrondissement et Ville de Karlsruhe",
+    "landId": "bw"
   },
   {
     "prefix": "KB",
-    "city": "KorB ach",
+    "city": "Korbach",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Waldeck-Frankenberg"
-  },
-  {
-    "prefix": "KC",
-    "city": "KronaC h",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Kronach"
+    "region": "Arrondissement de Waldeck-Frankenberg",
+    "landId": "hessen"
   },
   {
     "prefix": "KE",
-    "city": "Kempten",
+    "city": "Kempten (Allgäu)",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Kempten (Allgäu)"
+    "region": "Ville de Kempten",
+    "landId": "bayern"
   },
   {
     "prefix": "KEH",
-    "city": "KelH eim",
+    "city": "Kelheim",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Kelheim"
-  },
-  {
-    "prefix": "KEL",
-    "city": "KehL / 25.03.2014",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Ortenaukreis ; 06302"
-  },
-  {
-    "prefix": "KEM",
-    "city": "Kemnath / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Bayreuth ; 03827"
+    "region": "Arrondissement de Kelheim",
+    "landId": "bayern"
   },
   {
     "prefix": "KF",
-    "city": "KauF beuren",
+    "city": "Kaufbeuren",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Kaufbeuren"
+    "region": "Ville de Kaufbeuren",
+    "landId": "bayern"
   },
   {
     "prefix": "KG",
-    "city": "KissinG en",
+    "city": "Bad Kissingen",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Bad Kissingen"
+    "region": "Arrondissement de Bad Kissingen",
+    "landId": "bayern"
   },
   {
     "prefix": "KH",
-    "city": "KreuznacH",
+    "city": "Bad Kreuznach",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Bad Kreuznach"
+    "region": "Arrondissement de Bad Kreuznach",
+    "landId": "rlp"
   },
   {
     "prefix": "KI",
     "city": "Kiel",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Stadt Kiel"
+    "region": "Capitale de Kiel",
+    "landId": "sh"
   },
   {
     "prefix": "KIB",
-    "city": "KirchheimB olanden",
+    "city": "Kirchheimbolanden",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Donnersbergkreis"
+    "region": "Arrondissement du Donnersberg",
+    "landId": "rlp"
   },
   {
     "prefix": "KK",
-    "city": "Kempen , Krefeld / 16.01.2015",
+    "city": "Kempen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Viersen ; 11101"
+    "region": "Arrondissement de Viersen",
+    "landId": "nrw"
   },
   {
     "prefix": "KL",
-    "city": "KaisersL autern",
+    "city": "Kaiserslautern",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Kaiserslautern"
-  },
-  {
-    "prefix": "KLE",
-    "city": "Kleve",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Kleve"
-  },
-  {
-    "prefix": "KLZ",
-    "city": "KlötZ e / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Altmarkkreis Salzwedel ; 01717"
-  },
-  {
-    "prefix": "KM",
-    "city": "KaM enz / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Bautzen ; 01121"
+    "region": "Arrondissement et Ville de Kaiserslautern",
+    "landId": "rlp"
   },
   {
     "prefix": "KN",
-    "city": "KoN stanz",
+    "city": "Konstanz (Constance)",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Konstanz ohne die Gemeinde Büsingen am Hochrhein"
+    "region": "Arrondissement de Constance",
+    "landId": "bw"
   },
   {
     "prefix": "KO",
-    "city": "Koblenz",
+    "city": "Koblenz (Coblence)",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Koblenz"
+    "region": "Ville de Coblence",
+    "landId": "rlp"
   },
   {
     "prefix": "KR",
     "city": "Krefeld",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Krefeld"
-  },
-  {
-    "prefix": "KRU",
-    "city": "Krumbach / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Günzburg ; 03831"
+    "region": "Ville de Krefeld",
+    "landId": "nrw"
   },
   {
     "prefix": "KS",
-    "city": "KasS el",
+    "city": "Kassel",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Kassel und Stadt Kassel"
+    "region": "Arrondissement et Ville de Kassel",
+    "landId": "hessen"
   },
   {
     "prefix": "KT",
-    "city": "KiT zingen",
+    "city": "Kitzingen",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Kitzingen"
+    "region": "Arrondissement de Kitzingen",
+    "landId": "bayern"
   },
   {
     "prefix": "KU",
     "city": "Kulmbach",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Kulmbach"
+    "region": "Arrondissement de Kulmbach",
+    "landId": "bayern"
   },
   {
     "prefix": "KUS",
     "city": "Kusel",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Kusel"
-  },
-  {
-    "prefix": "KW",
-    "city": "KönigsW usterhausen / 23.03.2015",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Dahme-Spreewald ; 13401"
+    "region": "Arrondissement de Kusel",
+    "landId": "rlp"
   },
   {
     "prefix": "KY",
-    "city": "Kyritz / 12.03.2013",
+    "city": "Kyritz",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Ostprignitz-Ruppin ; 02508"
-  },
-  {
-    "prefix": "KYF",
-    "city": "Kyffhäuser",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Kyffhäuserkreis"
-  },
-  {
-    "prefix": "KÖN",
-    "city": "Königshofen / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Rhön-Grabfeld ; 03829"
-  },
-  {
-    "prefix": "KÖT",
-    "city": "Köthen / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Anhalt-Bitterfeld ; 01718"
-  },
-  {
-    "prefix": "KÖZ",
-    "city": "KötZ ting / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Cham ; 03830"
+    "region": "Arrondissement de Prignitz de l'Est-Ruppin",
+    "landId": "brandenburg"
   },
   {
     "prefix": "KÜN",
     "city": "Künzelsau",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Hohenlohekreis"
+    "region": "Arrondissement de Hohenlohe",
+    "landId": "bw"
   },
   {
     "prefix": "L",
     "city": "Leipzig",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Stadt Leipzig"
+    "region": "Arrondissement et Ville de Leipzig",
+    "landId": "sachsen"
   },
   {
     "prefix": "LA",
     "city": "Landshut",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Landshut"
+    "region": "Arrondissement et Ville de Landshut",
+    "landId": "bayern"
   },
   {
     "prefix": "LAN",
-    "city": "Landau / 07.02.2017",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Dingolfing-Landau ; 23001"
-  },
-  {
-    "prefix": "LAU",
-    "city": "Lauf",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Nürnberger Land"
+    "city": "Landau in der Pfalz",
+    "state": "Rhénanie-Palatinat",
+    "region": "Arrondissement de la Route du Vin du Sud",
+    "landId": "rlp"
   },
   {
     "prefix": "LB",
-    "city": "LudwigsB urg",
+    "city": "Ludwigsburg",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Ludwigsburg"
-  },
-  {
-    "prefix": "LBS",
-    "city": "LoB enS tein / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Saale-Orla-Kreis ; 01607"
-  },
-  {
-    "prefix": "LBZ",
-    "city": "Lübz / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Ludwigslust-Parchim ; 02412"
-  },
-  {
-    "prefix": "LC",
-    "city": "LuC kau / 23.03.2015",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Dahme-Spreewald ; 13402"
+    "region": "Arrondissement de Ludwigsburg",
+    "landId": "bw"
   },
   {
     "prefix": "LD",
-    "city": "LanD au",
+    "city": "Landau in der Pfalz",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Landau in der Pfalz"
+    "region": "Ville de Landau",
+    "landId": "rlp"
   },
   {
     "prefix": "LDK",
-    "city": "Lahn - Dill - Kreis",
+    "city": "Wetzlar",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Lahn-Dill-Kreis"
-  },
-  {
-    "prefix": "LDS",
-    "city": "LandkreisD ahme - Spreewald",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Dahme-Spreewald"
-  },
-  {
-    "prefix": "LE",
-    "city": "Lemgo / 13.04.2026",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Lippe ; 46002"
+    "region": "Arrondissement de Lahn-Dill",
+    "landId": "hessen"
   },
   {
     "prefix": "LEO",
-    "city": "Leonberg / 18.02.2013",
+    "city": "Leonberg",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Böblingen ; 02204"
+    "region": "Arrondissement de Böblingen",
+    "landId": "bw"
   },
   {
     "prefix": "LER",
-    "city": "LeeR",
+    "city": "Leer",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Leer"
+    "region": "Arrondissement de Leer",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "LEV",
     "city": "Leverkusen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Leverkusen"
-  },
-  {
-    "prefix": "LF",
-    "city": "LauF en / 29.08.2016",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Altötting ; 20002"
-  },
-  {
-    "prefix": "LG",
-    "city": "LüneburG",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Lüneburg"
-  },
-  {
-    "prefix": "LH",
-    "city": "LüdingH ausen / 28.04.2014",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Coesfeld ; 07201"
+    "region": "Ville de Leverkusen",
+    "landId": "nrw"
   },
   {
     "prefix": "LI",
-    "city": "Lindau",
+    "city": "Lindau (Bodensee)",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Lindau (Bodensee)"
-  },
-  {
-    "prefix": "LIB",
-    "city": "LieB enwerda / 27.05.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Elbe-Elster ; 03201"
+    "region": "Arrondissement de Lindau",
+    "landId": "bayern"
   },
   {
     "prefix": "LIF",
-    "city": "LichtenF els",
+    "city": "Lichtenfels",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Lichtenfels"
+    "region": "Arrondissement de Lichtenfels",
+    "landId": "bayern"
   },
   {
     "prefix": "LIP",
-    "city": "Lippe",
+    "city": "Detmold",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Lippe"
-  },
-  {
-    "prefix": "LK",
-    "city": "LübbecK e / 11.04.2025",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Minden-Lübbecke ; 43001"
+    "region": "Arrondissement de Lippe",
+    "landId": "nrw"
   },
   {
     "prefix": "LL",
-    "city": "Landsberg amL ech",
+    "city": "Landsberg am Lech",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Landsberg am Lech"
+    "region": "Arrondissement de Landsberg am Lech",
+    "landId": "bayern"
   },
   {
     "prefix": "LM",
-    "city": "LiM burg",
+    "city": "Limburg an der Lahn",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Limburg-Weilburg"
+    "region": "Arrondissement de Limburg-Weilburg",
+    "landId": "hessen"
   },
   {
     "prefix": "LN",
-    "city": "LübbeN / 23.03.2015",
+    "city": "Lübben",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Dahme-Spreewald ; 13403"
+    "region": "Arrondissement de Dahme-Forêt-de-Spree",
+    "landId": "brandenburg"
   },
   {
     "prefix": "LOS",
-    "city": "LandkreisO der - Spree",
+    "city": "Beeskow",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Oder-Spree"
+    "region": "Arrondissement d'Oder-Spree",
+    "landId": "brandenburg"
   },
   {
     "prefix": "LP",
-    "city": "LiP pstadt / 12.11.2012",
+    "city": "Lippstadt",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Soest ; 01506"
+    "region": "Arrondissement de Soest",
+    "landId": "nrw"
   },
   {
     "prefix": "LR",
-    "city": "LahR / 25.03.2014",
+    "city": "Lahr/Schwarzwald",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Ortenaukreis ; 06303"
-  },
-  {
-    "prefix": "LRO",
-    "city": "Landkreis Rostock",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Rostock"
+    "region": "Arrondissement de l'Ortenau",
+    "landId": "bw"
   },
   {
     "prefix": "LSA",
-    "city": "LandS achsen- Anhalt",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Sachsen-Anhalt , Landesregierung, Landtag und Polizei"
+    "city": "Gouvernement & Police de Saxe-Anhalt",
+    "state": "Saxe-Anhalt",
+    "region": "Landesregierung, Landtag und Polizei Sachsen-Anhalt.",
+    "landId": "st"
   },
   {
     "prefix": "LSN",
-    "city": "LandtagS achseN",
+    "city": "Gouvernement de Saxe",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Sachsen , Landesregierung und Landtag"
-  },
-  {
-    "prefix": "LSZ",
-    "city": "LangenS alZ a / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Unstrut-Hainich-Kreis ; 01608"
+    "region": "Sächsischer Landtag und Landesregierung.",
+    "landId": "sachsen"
   },
   {
     "prefix": "LU",
-    "city": "Ludwigshafen",
+    "city": "Ludwigshafen am Rhein",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Ludwigshafen am Rhein"
-  },
-  {
-    "prefix": "LUK",
-    "city": "LucK enwalde / 16.12.2024",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Teltow-Fläming ; 42002"
-  },
-  {
-    "prefix": "LUP",
-    "city": "Ludwigslust , Parchim",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Ludwigslust-Parchim"
+    "region": "Ville de Ludwigshafen",
+    "landId": "rlp"
   },
   {
     "prefix": "LWL",
-    "city": "LudW igsL ust / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Ludwigslust-Parchim ; 02413"
+    "city": "Ludwigslust",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement de Ludwigslust-Parchim",
+    "landId": "mv"
   },
   {
     "prefix": "LÖ",
     "city": "Lörrach",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Lörrach"
-  },
-  {
-    "prefix": "LÖB",
-    "city": "Löbau / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Görlitz ; 01122"
-  },
-  {
-    "prefix": "LÜN",
-    "city": "Lünen / 12.11.2012",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Unna ; 01507"
+    "region": "Arrondissement de Lörrach",
+    "landId": "bw"
   },
   {
     "prefix": "M",
-    "city": "München",
+    "city": "München (Munich)",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt München"
+    "region": "Arrondissement et Ville de Munich",
+    "landId": "bayern"
   },
   {
     "prefix": "MA",
     "city": "Mannheim",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Stadt Mannheim"
-  },
-  {
-    "prefix": "MAB",
-    "city": "MarienB erg / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Erzgebirgskreis ; 01123"
-  },
-  {
-    "prefix": "MAI",
-    "city": "Mainburg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Kelheim ; 03832"
-  },
-  {
-    "prefix": "MAK",
-    "city": "MarK tredwitz / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Wunsiedel im Fichtelgebirge ; 03833"
-  },
-  {
-    "prefix": "MAL",
-    "city": "Mallersdorf / 28.04.2014",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Landshut ; 08203"
+    "region": "Ville de Mannheim",
+    "landId": "bw"
   },
   {
     "prefix": "MB",
-    "city": "MiesB ach",
+    "city": "Miesbach",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Miesbach"
-  },
-  {
-    "prefix": "MC",
-    "city": "MalC hin / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02414"
+    "region": "Arrondissement de Miesbach",
+    "landId": "bayern"
   },
   {
     "prefix": "MD",
-    "city": "MagD eburg",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Stadt Magdeburg"
+    "city": "Magdeburg",
+    "state": "Saxe-Anhalt",
+    "region": "Capitale de Magdebourg",
+    "landId": "st"
   },
   {
     "prefix": "ME",
     "city": "Mettmann",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Mettmann"
-  },
-  {
-    "prefix": "MED",
-    "city": "MelD orf / 25.02.2015",
-    "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Dithmarschen ; 13201"
-  },
-  {
-    "prefix": "MEG",
-    "city": "MelsunG en / 13.02.2015",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Schwalm-Eder-Kreis ; 13102"
-  },
-  {
-    "prefix": "MEI",
-    "city": "Meißen",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Meißen"
-  },
-  {
-    "prefix": "MEK",
-    "city": "MittlererE rzgebirgsK reis / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Erzgebirgskreis ; 01124"
-  },
-  {
-    "prefix": "MEL",
-    "city": "Melle / 27.03.2018",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Osnabrück ; 27302"
-  },
-  {
-    "prefix": "MER",
-    "city": "Merseburg / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Saalekreis ; 01719"
-  },
-  {
-    "prefix": "MET",
-    "city": "MellrichstadT / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Rhön-Grabfeld ; 03834"
+    "region": "Arrondissement de Mettmann",
+    "landId": "nrw"
   },
   {
     "prefix": "MG",
-    "city": "MönchenG ladbach",
+    "city": "Mönchengladbach",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Mönchengladbach"
-  },
-  {
-    "prefix": "MGH",
-    "city": "MerG entH eim / 22.11.2013",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Main-Tauber-Kreis ; 05003"
-  },
-  {
-    "prefix": "MGN",
-    "city": "MeininG eN / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Schmalkalden-Meiningen ; 01609"
+    "region": "Ville de Mönchengladbach",
+    "landId": "nrw"
   },
   {
     "prefix": "MH",
-    "city": "MülH eim",
+    "city": "Mülheim an der Ruhr",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Mülheim an der Ruhr"
-  },
-  {
-    "prefix": "MHL",
-    "city": "Mü Hlhausen / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Unstrut-Hainich-Kreis ; 01610"
+    "region": "Ville de Mülheim",
+    "landId": "nrw"
   },
   {
     "prefix": "MI",
     "city": "Minden",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Minden-Lübbecke"
+    "region": "Arrondissement de Minden-Lübbecke",
+    "landId": "nrw"
   },
   {
     "prefix": "MIL",
     "city": "Miltenberg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Miltenberg"
+    "region": "Arrondissement de Miltenberg",
+    "landId": "bayern"
   },
   {
     "prefix": "MK",
-    "city": "MärkischerK reis",
+    "city": "Lüdenscheid",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Märkischer Kreis"
-  },
-  {
-    "prefix": "MKK",
-    "city": "Main - Kinzig - Kreis",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Main-Kinzig-Kreis"
-  },
-  {
-    "prefix": "ML",
-    "city": "MansfelderL and / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mansfeld-Südharz ; 01720"
+    "region": "Arrondissement de la Märkischer Kreis",
+    "landId": "nrw"
   },
   {
     "prefix": "MM",
-    "city": "MemM ingen",
+    "city": "Memmingen",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Memmingen"
+    "region": "Ville de Memmingen",
+    "landId": "bayern"
   },
   {
     "prefix": "MN",
-    "city": "MiN delheim",
+    "city": "Mindelheim",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Unterallgäu"
+    "region": "Arrondissement de Base-Algau",
+    "landId": "bayern"
   },
   {
     "prefix": "MO",
-    "city": "Moers / 12.11.2012",
+    "city": "Moers",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Wesel ; 01508"
-  },
-  {
-    "prefix": "MOD",
-    "city": "MarktO berD orf / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Ostallgäu ; 03835"
-  },
-  {
-    "prefix": "MOL",
-    "city": "Märkisch - OderL and",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Märkisch-Oderland"
-  },
-  {
-    "prefix": "MON",
-    "city": "Monschau / 27.05.2013",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Städteregion Aachen ; 03301"
+    "region": "Arrondissement de Wesel",
+    "landId": "nrw"
   },
   {
     "prefix": "MOS",
     "city": "Mosbach",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Neckar-Odenwald-Kreis"
+    "region": "Arrondissement de Neckar-Odenwald",
+    "landId": "bw"
   },
   {
     "prefix": "MQ",
-    "city": "Merseburg , Querfurt / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Saalekreis ; 01721"
+    "city": "Merseburg",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement de Sarre",
+    "landId": "st"
   },
   {
     "prefix": "MR",
-    "city": "MaR burg",
+    "city": "Marburg",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Marburg-Biedenkopf"
+    "region": "Arrondissement de Marbourg-Biedenkopf",
+    "landId": "hessen"
   },
   {
     "prefix": "MS",
-    "city": "MünS ter",
+    "city": "Münster",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Münster"
-  },
-  {
-    "prefix": "MSE",
-    "city": "Mecklenburgische Seenplatte",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg"
-  },
-  {
-    "prefix": "MSH",
-    "city": "Mansfeld , SüdH arz",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mansfeld-Südharz"
+    "region": "Ville de Münster",
+    "landId": "nrw"
   },
   {
     "prefix": "MSP",
-    "city": "Main , Spessart",
+    "city": "Karlstadt am Main",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Main-Spessart"
+    "region": "Arrondissement de Main-Spessart",
+    "landId": "bayern"
   },
   {
     "prefix": "MST",
-    "city": "Mecklenburg- Strelitz / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02415"
+    "city": "Neustrelitz",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement du Plateau des lacs mecklembourgeois",
+    "landId": "mv"
   },
   {
     "prefix": "MTK",
-    "city": "Main - Taunus - Kreis",
+    "city": "Hofheim am Taunus",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Main-Taunus-Kreis"
-  },
-  {
-    "prefix": "MTL",
-    "city": "MuldenT aL / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Leipzig ; 01125"
-  },
-  {
-    "prefix": "MU",
-    "city": "MünchnerU mland",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis München"
-  },
-  {
-    "prefix": "MUC",
-    "city": "MuenC hen",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt München"
+    "region": "Arrondissement de Main-Taunus",
+    "landId": "hessen"
   },
   {
     "prefix": "MVL",
-    "city": "Mecklenburg- VorpommerscherL andtag",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Mecklenburg-Vorpommern , Landesregierung, Landtag und Polizei"
+    "city": "Gouvernement & Police de Mecklembourg-P.-O.",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Landesregierung, Landtag und Polizei Mecklenburg-Vorpommern.",
+    "landId": "mv"
   },
   {
     "prefix": "MW",
-    "city": "MittW eida / 07.11.2012",
+    "city": "Mittweida",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mittelsachsen ; 01126"
+    "region": "Arrondissement de Saxe centrale",
+    "landId": "sachsen"
   },
   {
     "prefix": "MY",
-    "city": "MaY en / 24.04.2013",
+    "city": "Mayen",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Mayen-Koblenz ; 03101"
+    "region": "Arrondissement de Mayen-Coblence",
+    "landId": "rlp"
   },
   {
     "prefix": "MYK",
-    "city": "MaY en , Koblenz",
+    "city": "Koblenz",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Mayen-Koblenz"
+    "region": "Arrondissement de Mayen-Coblence",
+    "landId": "rlp"
   },
   {
     "prefix": "MZ",
-    "city": "MainZ",
+    "city": "Mainz (Mayence)",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Mainz"
+    "region": "Arrondissement et Ville de Mayence",
+    "landId": "rlp"
   },
   {
     "prefix": "MZG",
-    "city": "MerZ iG",
+    "city": "Merzig",
     "state": "Sarre",
-    "landId": "saarland",
-    "region": "Landkreis Merzig-Wadern"
+    "region": "Arrondissement de Merzig-Wadern",
+    "landId": "saarland"
   },
   {
     "prefix": "MÜ",
-    "city": "Mühldorf",
+    "city": "Mühldorf am Inn",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Mühldorf am Inn"
+    "region": "Arrondissement de Mühldorf am Inn",
+    "landId": "bayern"
   },
   {
-    "prefix": "MÜB",
-    "city": "MünchB erg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Bayreuth ; 03836"
-  },
-  {
-    "prefix": "MÜL",
-    "city": "Müllheim / 05.06.2023",
+    "prefix": "MÜN",
+    "city": "Münsingen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Breisgau-Hochschwarzwald ; 38002"
-  },
-  {
-    "prefix": "MÜR",
-    "city": "Müritz / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02416"
+    "region": "Arrondissement de Reutlingen",
+    "landId": "bw"
   },
   {
     "prefix": "N",
-    "city": "Nürnberg / 05.07.2013",
+    "city": "Nürnberg (Nuremberg)",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Nürnberg ; 03837"
+    "region": "Arrondissement et Ville de Nuremberg",
+    "landId": "bayern"
   },
   {
     "prefix": "NAB",
-    "city": "Nabburg / 05.07.2013",
+    "city": "Nabburg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Amberg-Sulzbach ; 03838"
+    "region": "Arrondissement de Schwandorf",
+    "landId": "bayern"
   },
   {
     "prefix": "NAI",
-    "city": "Naila / 28.04.2014",
+    "city": "Naila",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Hof ; 08206"
-  },
-  {
-    "prefix": "NAU",
-    "city": "Nauen / 19.11.2015",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Havelland ; 17001"
-  },
-  {
-    "prefix": "NB",
-    "city": "NeuB randenburg",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Stadt Neubrandenburg ( große kreisangehörige Stadt im Landkreis Mecklenburgische Seenplatte )"
-  },
-  {
-    "prefix": "ND",
-    "city": "Neuburg an derD onau",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neuburg-Schrobenhausen"
-  },
-  {
-    "prefix": "NDH",
-    "city": "Nor Dhausen",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Nordhausen"
+    "region": "Arrondissement de Hof",
+    "landId": "bayern"
   },
   {
     "prefix": "NE",
     "city": "Neuss",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Rhein-Kreis Neuss"
+    "region": "Arrondissement de Rhin-Neuss",
+    "landId": "nrw"
   },
   {
     "prefix": "NEA",
-    "city": "Neustadt an derA isch",
+    "city": "Neustadt an der Aisch",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neustadt an der Aisch-Bad Windsheim"
-  },
-  {
-    "prefix": "NEB",
-    "city": "Nebra / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Burgenlandkreis ; 01722"
-  },
-  {
-    "prefix": "NEC",
-    "city": "Neustadt beiC oburg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Coburg und Landkreis Coburg (→ Zweckverband Zulassungsstelle Coburg ) ; 03840"
-  },
-  {
-    "prefix": "NEN",
-    "city": "NeuN burg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Schwandorf ; 03841"
+    "region": "Arrondissement de Neustadt an der Aisch-Bad Windsheim",
+    "landId": "bayern"
   },
   {
     "prefix": "NES",
-    "city": "Neustadt an derS aale",
+    "city": "Bad Neustadt an der Saale",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Rhön-Grabfeld"
-  },
-  {
-    "prefix": "NEU",
-    "city": "Neustadt / 05.06.2023",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Breisgau-Hochschwarzwald ; 38001"
+    "region": "Arrondissement de Rhön-Grabfeld",
+    "landId": "bayern"
   },
   {
     "prefix": "NEW",
-    "city": "Neustadt an derW aldnaab",
+    "city": "Neustadt an der Waldnaab",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neustadt an der Waldnaab"
+    "region": "Arrondissement de Neustadt an der Waldnaab",
+    "landId": "bayern"
   },
   {
     "prefix": "NF",
-    "city": "NordF riesland",
+    "city": "Husum",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Nordfriesland"
+    "region": "Arrondissement de Frise-du-Nord",
+    "landId": "sh"
   },
   {
     "prefix": "NH",
-    "city": "NeuH aus / 23.11.2012",
+    "city": "Neuhaus am Rennweg",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Sonneberg ; 01611"
+    "region": "Arrondissement de Sonneberg",
+    "landId": "thueringen"
   },
   {
     "prefix": "NI",
-    "city": "Nienburg",
+    "city": "Nienburg/Weser",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Nienburg/Weser"
+    "region": "Arrondissement de Nienburg/Weser",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "NK",
-    "city": "NeunK irchen",
+    "city": "Neunkirchen",
     "state": "Sarre",
-    "landId": "saarland",
-    "region": "Landkreis Neunkirchen"
+    "region": "Arrondissement de Neunkirchen",
+    "landId": "saarland"
   },
   {
     "prefix": "NL",
-    "city": "NiedersächsischerL andtag",
+    "city": "Gouvernement de Basse-Saxe",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Niedersachsen , Landesregierung und Landtag"
+    "region": "Niedersächsischer Landtag und Landesregierung.",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "NM",
-    "city": "NeuM arkt",
+    "city": "Neumarkt in der Oberpfalz",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neumarkt in der Oberpfalz"
-  },
-  {
-    "prefix": "NMB",
-    "city": "Nau Mburg / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Burgenlandkreis ; 01723"
+    "region": "Arrondissement de Neumarkt in der Oberpfalz",
+    "landId": "bayern"
   },
   {
     "prefix": "NMS",
-    "city": "NeuM ünS ter",
+    "city": "Neumünster",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Stadt Neumünster"
+    "region": "Ville de Neumünster",
+    "landId": "sh"
   },
   {
     "prefix": "NOH",
-    "city": "NordH orn",
+    "city": "Nordhorn",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Grafschaft Bentheim"
+    "region": "Arrondissement du Comté de Bentheim",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "NOL",
-    "city": "NiederschlesischeO berL ausitz / 07.11.2012",
+    "city": "Niesky",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Görlitz ; 01127"
-  },
-  {
-    "prefix": "NOM",
-    "city": "NortheiM",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Northeim"
-  },
-  {
-    "prefix": "NOR",
-    "city": "Norden / 07.11.2012",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Aurich ; 01209"
-  },
-  {
-    "prefix": "NP",
-    "city": "NeurupP in / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Ostprignitz-Ruppin ; 02509"
+    "region": "Arrondissement de Görlitz",
+    "landId": "sachsen"
   },
   {
     "prefix": "NR",
-    "city": "Neuwied amR hein",
+    "city": "Neuwied",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Neuwied"
+    "region": "Arrondissement de Neuwied",
+    "landId": "rlp"
   },
   {
     "prefix": "NRW",
-    "city": "NordR hein- Westfalen",
+    "city": "Gouvernement & Police de Rhénanie-du-Nord-W.",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Nordrhein-Westfalen , Landesregierung, Landtag und Polizei"
+    "region": "Landesregierung, Landtag und Polizei Nordrhein-Westfalen.",
+    "landId": "nrw"
+  },
+  {
+    "prefix": "NRÜ",
+    "city": "Neustadt am Rübenberge",
+    "state": "Basse-Saxe",
+    "region": "Région de Hanovre",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "NT",
-    "city": "NürT ingen / 03.11.2014",
+    "city": "Nürtingen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Esslingen ; 09001"
+    "region": "Arrondissement d'Esslingen",
+    "landId": "bw"
   },
   {
     "prefix": "NU",
-    "city": "Neu- Ulm",
+    "city": "Neu-Ulm",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neu-Ulm"
+    "region": "Arrondissement de Neu-Ulm",
+    "landId": "bayern"
   },
   {
     "prefix": "NVP",
-    "city": "NordV orP ommern / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund ; 02417"
+    "city": "Grimmen",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement de Poméranie-Occidentale-Rügen",
+    "landId": "mv"
   },
   {
     "prefix": "NW",
-    "city": "Neustadt an derW einstraße",
+    "city": "Neustadt an der Weinstraße",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Neustadt an der Weinstraße"
+    "region": "Ville de Neustadt an der Weinstraße",
+    "landId": "rlp"
   },
   {
     "prefix": "NWM",
-    "city": "NordW estM ecklenburg",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar"
+    "city": "Wismar",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement du Mecklembourg-du-Nord-Ouest",
+    "landId": "mv"
   },
   {
     "prefix": "NY",
-    "city": "NieskY / 07.11.2012",
+    "city": "Niesky",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Görlitz ; 01128"
+    "region": "Arrondissement de Görlitz",
+    "landId": "sachsen"
   },
   {
     "prefix": "NZ",
-    "city": "NeustrelitZ / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02418"
+    "city": "Neustrelitz",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement du Plateau des lacs mecklembourgeois",
+    "landId": "mv"
   },
   {
     "prefix": "NÖ",
-    "city": "Nördlingen / 05.07.2013",
+    "city": "Nördlingen",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Donau-Ries ; 03842"
+    "region": "Arrondissement de Donau-Ries",
+    "landId": "bayern"
   },
   {
     "prefix": "OA",
-    "city": "OberA llgäu",
+    "city": "Sonthofen",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Oberallgäu"
+    "region": "Arrondissement de Haute-Algau",
+    "landId": "bayern"
   },
   {
     "prefix": "OAL",
-    "city": "Ost Allgäu",
+    "city": "Marktoberdorf",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Ostallgäu"
+    "region": "Arrondissement d'Ostallgäu",
+    "landId": "bayern"
   },
   {
     "prefix": "OB",
     "city": "Oberhausen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Oberhausen"
-  },
-  {
-    "prefix": "OBB",
-    "city": "ObernB urg / 15.11.2017",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Miltenberg ; 25001"
-  },
-  {
-    "prefix": "OBG",
-    "city": "OsterB urG / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Stendal ; 01724"
-  },
-  {
-    "prefix": "OC",
-    "city": "OsC hersleben / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Börde ; 01725"
-  },
-  {
-    "prefix": "OCH",
-    "city": "Ochsenfurt / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Würzburg ; 03843"
+    "region": "Ville d'Oberhausen",
+    "landId": "nrw"
   },
   {
     "prefix": "OD",
-    "city": "OlD esloe",
+    "city": "Bad Oldesloe",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Stormarn"
+    "region": "Arrondissement de Stormarn",
+    "landId": "sh"
   },
   {
     "prefix": "OE",
-    "city": "OlpE",
+    "city": "Olpe",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Olpe"
+    "region": "Arrondissement d'Olpe",
+    "landId": "nrw"
   },
   {
     "prefix": "OF",
-    "city": "Offenbach",
+    "city": "Offenbach am Main",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Offenbach und Stadt Offenbach am Main"
+    "region": "Arrondissement d'Offenbach et Ville",
+    "landId": "hessen"
   },
   {
     "prefix": "OG",
-    "city": "OffenburG",
+    "city": "Offenburg",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Ortenaukreis"
+    "region": "Arrondissement de l'Ortenau",
+    "landId": "bw"
   },
   {
     "prefix": "OH",
-    "city": "OstH olstein",
+    "city": "Eutin",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Ostholstein"
+    "region": "Arrondissement de Holstein-de-l'Est",
+    "landId": "sh"
   },
   {
     "prefix": "OHA",
-    "city": "Osterode am Harz / 17.05.2016",
+    "city": "Osterode am Harz",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Göttingen ohne die Stadt Göttingen ; 19201"
+    "region": "Arrondissement de Göttingen",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "OHV",
-    "city": "OberH aV el",
+    "city": "Oranienburg",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Oberhavel"
-  },
-  {
-    "prefix": "OHZ",
-    "city": "OsterH olZ",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Osterholz"
-  },
-  {
-    "prefix": "OK",
-    "city": "OhreK reis / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Börde ; 01726"
+    "region": "Arrondissement de Haute-Havel",
+    "landId": "brandenburg"
   },
   {
     "prefix": "OL",
-    "city": "Oldenburg",
+    "city": "Oldenburg (Oldenburg)",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Stadt Oldenburg"
+    "region": "Arrondissement et Ville d'Oldenbourg",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "OP",
-    "city": "Opladen / 11.05.2015",
+    "city": "Opladen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Leverkusen ; 14001"
+    "region": "Ville de Leverkusen",
+    "landId": "nrw"
   },
   {
-    "prefix": "OPR",
-    "city": "OstP rignitz , Ruppin",
+    "prefix": "OR",
+    "city": "Oranienburg",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Ostprignitz-Ruppin"
+    "region": "Arrondissement de Haute-Havel",
+    "landId": "brandenburg"
   },
   {
     "prefix": "OS",
     "city": "Osnabrück",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Stadt Osnabrück"
+    "region": "Arrondissement et Ville d'Osnabrück",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "OSL",
-    "city": "OberS preewald , Lausitz",
+    "city": "Senftenberg",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Oberspreewald-Lausitz"
-  },
-  {
-    "prefix": "OTW",
-    "city": "OttW eiler / 21.07.2021",
-    "state": "Sarre",
-    "landId": "saarland",
-    "region": "Landkreis Neunkirchen ; 36001"
+    "region": "Arrondissement de Haute-Forêt-de-Spree-Lusace",
+    "landId": "brandenburg"
   },
   {
     "prefix": "OVI",
-    "city": "Ober Viechtach / 05.07.2013",
+    "city": "Oberviechtach",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Schwandorf ; 03844"
-  },
-  {
-    "prefix": "OVL",
-    "city": "OberV ogtL and / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Vogtlandkreis ; 01129"
-  },
-  {
-    "prefix": "OVP",
-    "city": "12.03.2013",
-    "state": "Fédéral",
-    "landId": "bund",
-    "region": "02419"
+    "region": "Arrondissement de Schwandorf",
+    "landId": "bayern"
   },
   {
     "prefix": "OZ",
-    "city": "OschatZ / 07.11.2012",
+    "city": "Oschatz",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Nordsachsen ; 01130"
+    "region": "Arrondissement de Nordsaxe",
+    "landId": "sachsen"
   },
   {
     "prefix": "P",
     "city": "Potsdam",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Stadt Potsdam"
+    "region": "Capitale de Potsdam",
+    "landId": "brandenburg"
   },
   {
     "prefix": "PA",
     "city": "Passau",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Passau"
+    "region": "Arrondissement et Ville de Passau",
+    "landId": "bayern"
   },
   {
     "prefix": "PAF",
-    "city": "Pf Affenhofen",
+    "city": "Pfaffenhofen an der Ilm",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Pfaffenhofen an der Ilm"
+    "region": "Arrondissement de Pfaffenhofen an der Ilm",
+    "landId": "bayern"
   },
   {
     "prefix": "PAN",
-    "city": "PfA rrkircheN",
+    "city": "Pfarrkirchen",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Rottal-Inn"
-  },
-  {
-    "prefix": "PAR",
-    "city": "Parsberg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Kelheim ; 03845"
+    "region": "Arrondissement de Rottal-Inn",
+    "landId": "bayern"
   },
   {
     "prefix": "PB",
-    "city": "PaderB orn",
+    "city": "Paderborn",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Paderborn"
+    "region": "Arrondissement de Paderborn",
+    "landId": "nrw"
   },
   {
     "prefix": "PCH",
-    "city": "Par Chim / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Ludwigslust-Parchim ; 02420"
+    "city": "Parchim",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement de Ludwigslust-Parchim",
+    "landId": "mv"
   },
   {
     "prefix": "PE",
     "city": "Peine",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Peine"
+    "region": "Arrondissement de Peine",
+    "landId": "niedersachsen"
   },
   {
-    "prefix": "PEG",
-    "city": "Pegnitz / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Bayreuth ; 03847"
+    "prefix": "PER",
+    "city": "Perleberg",
+    "state": "Brandebourg",
+    "region": "Arrondissement de Prignitz",
+    "landId": "brandenburg"
   },
   {
     "prefix": "PF",
     "city": "Pforzheim",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Stadt Pforzheim"
+    "region": "Arrondissement d'Enz et Ville de Pforzheim",
+    "landId": "bw"
   },
   {
     "prefix": "PI",
     "city": "Pinneberg",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Pinneberg"
+    "region": "Arrondissement de Pinneberg",
+    "landId": "sh"
   },
   {
     "prefix": "PIR",
     "city": "Pirna",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Sächsische Schweiz-Osterzgebirge"
+    "region": "Arrondissement de Suisse-Saxonne-Monts-Métallifères-de-l'Est",
+    "landId": "sachsen"
   },
   {
-    "prefix": "PL",
-    "city": "Plauen / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Vogtlandkreis ; 01131"
+    "prefix": "PK",
+    "city": "Pritzwalk",
+    "state": "Brandebourg",
+    "region": "Arrondissement de Prignitz",
+    "landId": "brandenburg"
   },
   {
     "prefix": "PLÖ",
     "city": "Plön",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Plön"
+    "region": "Arrondissement de Plön",
+    "landId": "sh"
   },
   {
     "prefix": "PM",
-    "city": "Potsdam , Mittel mark",
+    "city": "Bad Belzig",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Potsdam-Mittelmark"
+    "region": "Arrondissement de Potsdam-Mittelmark",
+    "landId": "brandenburg"
   },
   {
     "prefix": "PN",
-    "city": "PößN eck / 23.11.2012",
+    "city": "Pößneck",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Saale-Orla-Kreis ; 01612"
+    "region": "Arrondissement de Saale-Orla",
+    "landId": "thueringen"
   },
   {
     "prefix": "PR",
-    "city": "Prignitz",
+    "city": "Perleberg",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Prignitz"
-  },
-  {
-    "prefix": "PRÜ",
-    "city": "Prüm / 09.11.2012",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Eifelkreis Bitburg-Prüm ; 01404"
+    "region": "Arrondissement de Prignitz",
+    "landId": "brandenburg"
   },
   {
     "prefix": "PS",
-    "city": "PirmaS ens",
+    "city": "Pirmasens",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Pirmasens"
+    "region": "Arrondissement du Sud-Palatinat et Ville",
+    "landId": "rlp"
   },
   {
     "prefix": "PW",
-    "city": "PaseW alk / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald ; 02421"
-  },
-  {
-    "prefix": "PZ",
-    "city": "PrenZ lau / 01.04.2014",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Uckermark ; 06402"
-  },
-  {
-    "prefix": "QFT",
-    "city": "QuerF urT / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Saalekreis ; 01727"
+    "city": "Anklam",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement de Poméranie-Occidentale-Greifswald",
+    "landId": "mv"
   },
   {
     "prefix": "QLB",
-    "city": "QuedL inB urg / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Harz ; 01728"
+    "city": "Quedlinburg",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement du Harz",
+    "landId": "st"
   },
   {
     "prefix": "R",
     "city": "Regensburg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Regensburg"
+    "region": "Arrondissement et Ville de Ratisbonne",
+    "landId": "bayern"
   },
   {
     "prefix": "RA",
     "city": "Rastatt",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Rastatt"
-  },
-  {
-    "prefix": "RC",
-    "city": "ReiC henbach / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Vogtlandkreis ; 01132"
-  },
-  {
-    "prefix": "RD",
-    "city": "RenD sburg",
-    "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Rendsburg-Eckernförde"
-  },
-  {
-    "prefix": "RDG",
-    "city": "Ribnitz- DamG arten / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund ; 02422"
+    "region": "Arrondissement de Rastatt",
+    "landId": "bw"
   },
   {
     "prefix": "RE",
     "city": "Recklinghausen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Recklinghausen"
+    "region": "Arrondissement de Recklinghausen",
+    "landId": "nrw"
   },
   {
     "prefix": "REG",
     "city": "Regen",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Regen"
-  },
-  {
-    "prefix": "REH",
-    "city": "Rehau / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Hof ; 03850"
-  },
-  {
-    "prefix": "REI",
-    "city": "Reichenhall / 29.08.2016",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Berchtesgadener Land ; 20003"
-  },
-  {
-    "prefix": "RG",
-    "city": "Riesa , Großenhain / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Meißen ; 01133"
+    "region": "Arrondissement de Regen",
+    "landId": "bayern"
   },
   {
     "prefix": "RH",
-    "city": "RotH",
+    "city": "Roth bei Nürnberg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Roth"
+    "region": "Arrondissement de Roth",
+    "landId": "bayern"
   },
   {
     "prefix": "RI",
-    "city": "Rinteln / 07.11.2012",
+    "city": "Rinteln",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Schaumburg ; 01210"
-  },
-  {
-    "prefix": "RID",
-    "city": "RieD enburg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Kelheim ; 03851"
+    "region": "Arrondissement de Schaumburg",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "RIE",
-    "city": "Riesa / 07.11.2012",
+    "city": "Riesa",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Meißen ; 01134"
+    "region": "Arrondissement de Meissen",
+    "landId": "sachsen"
   },
   {
     "prefix": "RL",
-    "city": "RochL itz / 07.11.2012",
+    "city": "Rochlitz",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mittelsachsen ; 01135"
+    "region": "Arrondissement de Saxe centrale",
+    "landId": "sachsen"
   },
   {
     "prefix": "RM",
-    "city": "Röbel/ Müritz / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02423"
+    "city": "Röbel/Müritz",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement du Plateau des lacs mecklembourgeois",
+    "landId": "mv"
   },
   {
     "prefix": "RN",
-    "city": "RatheN ow / 19.11.2015",
+    "city": "Rathenow",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Havelland ; 17001"
+    "region": "Arrondissement du Pays de la Havel",
+    "landId": "brandenburg"
   },
   {
     "prefix": "RO",
     "city": "Rosenheim",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Rosenheim"
+    "region": "Arrondissement et Ville de Rosenheim",
+    "landId": "bayern"
   },
   {
     "prefix": "ROD",
-    "city": "Roding / 05.07.2013",
+    "city": "Roding",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Cham ; 03852"
-  },
-  {
-    "prefix": "ROF",
-    "city": "Rotenburg an derF ulda / 03.07.2013",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Hersfeld-Rotenburg ; 03501"
-  },
-  {
-    "prefix": "ROK",
-    "city": "RocK enhausen / 03.07.2013",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Donnersbergkreis ; 03703"
-  },
-  {
-    "prefix": "ROL",
-    "city": "Rottenburg an derL aaber / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Kelheim ; 03854"
-  },
-  {
-    "prefix": "ROS",
-    "city": "Rostock / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Rostock ; 02424"
-  },
-  {
-    "prefix": "ROT",
-    "city": "Rothenburg ob derT auber / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Ansbach ; 03855"
+    "region": "Arrondissement de Cham",
+    "landId": "bayern"
   },
   {
     "prefix": "ROW",
-    "city": "Landkreis Rotenburg (Wümme)",
+    "city": "Rotenburg (Wümme)",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Rotenburg (Wümme) (RO tenburg ( W ümme))"
-  },
-  {
-    "prefix": "RP",
-    "city": "Rhein - Pfalz",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Rhein-Pfalz-Kreis"
+    "region": "Arrondissement de Rotenburg (Wümme)",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "RPL",
-    "city": "Rheinland- PfälzischerL andtag",
+    "city": "Gouvernement & Police de Rhénanie-Palatinat",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Rheinland-Pfalz, Landesregierung , Landtag und Polizei"
+    "region": "Rheinland-Pfälzischer Landtag, Landesregierung und Polizei.",
+    "landId": "rlp"
   },
   {
     "prefix": "RS",
-    "city": "RemS cheid",
+    "city": "Remscheid",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Remscheid"
+    "region": "Ville de Remscheid",
+    "landId": "nrw"
   },
   {
     "prefix": "RSL",
-    "city": "Ros Slau / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Stadt Dessau-Roßlau ; 01729"
+    "city": "Dessau-Roßlau",
+    "state": "Saxe-Anhalt",
+    "region": "Ville de Dessau-Roßlau",
+    "landId": "st"
   },
   {
     "prefix": "RT",
-    "city": "ReuT lingen",
+    "city": "Reutlingen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Reutlingen"
+    "region": "Arrondissement de Reutlingen",
+    "landId": "bw"
   },
   {
     "prefix": "RU",
-    "city": "Rudolstadt / 23.11.2012",
+    "city": "Rudolstadt",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Saalfeld-Rudolstadt ; 01613"
+    "region": "Arrondissement de Saale-Holzland",
+    "landId": "thueringen"
   },
   {
     "prefix": "RV",
-    "city": "RaV ensburg",
+    "city": "Ravensburg",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Ravensburg"
+    "region": "Arrondissement de Ravensburg",
+    "landId": "bw"
   },
   {
     "prefix": "RW",
-    "city": "RottW eil",
+    "city": "Rottweil",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Rottweil"
+    "region": "Arrondissement de Rottweil",
+    "landId": "bw"
   },
   {
     "prefix": "RZ",
-    "city": "RatZ eburg",
+    "city": "Ratzeburg",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Herzogtum Lauenburg"
-  },
-  {
-    "prefix": "RÜD",
-    "city": "Rüdesheim",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Rheingau-Taunus-Kreis"
-  },
-  {
-    "prefix": "RÜG",
-    "city": "Rügen / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund ; 02425"
+    "region": "Arrondissement du Lauenbourg-de-l'Est",
+    "landId": "sh"
   },
   {
     "prefix": "S",
     "city": "Stuttgart",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Stadt Stuttgart"
-  },
-  {
-    "prefix": "SAB",
-    "city": "SaarB urg / 09.11.2012",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Trier-Saarburg ; 01405"
+    "region": "Capitale de Stuttgart",
+    "landId": "bw"
   },
   {
     "prefix": "SAD",
-    "city": "SchwA nD orf",
+    "city": "Schwandorf",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Schwandorf"
+    "region": "Arrondissement de Schwandorf",
+    "landId": "bayern"
   },
   {
     "prefix": "SAL",
-    "city": "SaarländischerL andtag",
+    "city": "Gouvernement & Police de Sarre",
     "state": "Sarre",
-    "landId": "saarland",
-    "region": "Saarland , Landesregierung, Landtag und Polizei"
-  },
-  {
-    "prefix": "SAN",
-    "city": "StA dtsteiN ach / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Hof ; 03856"
-  },
-  {
-    "prefix": "SAW",
-    "city": "SalzW edel",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Altmarkkreis Salzwedel"
+    "region": "Saarländischer Landtag, Landesregierung und Polizei.",
+    "landId": "saarland"
   },
   {
     "prefix": "SB",
-    "city": "SaarB rücken",
+    "city": "Saarbrücken",
     "state": "Sarre",
-    "landId": "saarland",
-    "region": "Regionalverband Saarbrücken ohne die Stadt Völklingen"
+    "region": "Région de Sarrebruck",
+    "landId": "saarland"
   },
   {
     "prefix": "SBG",
-    "city": "StrasB urG / 03.07.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald ; 03603"
-  },
-  {
-    "prefix": "SBK",
-    "city": "SchöneB ecK / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Salzlandkreis ; 01730"
+    "city": "Strasburg",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement de Poméranie-Occidentale-Greifswald",
+    "landId": "mv"
   },
   {
     "prefix": "SC",
     "city": "Schwabach",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Schwabach"
+    "region": "Ville de Schwabach",
+    "landId": "bayern"
   },
   {
-    "prefix": "SCZ",
-    "city": "SchleiZ / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Saale-Orla-Kreis ; 01614"
-  },
-  {
-    "prefix": "SDH",
-    "city": "SonD ersH ausen / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Kyffhäuserkreis ; 01615"
-  },
-  {
-    "prefix": "SDL",
-    "city": "StenD aL",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Stendal"
-  },
-  {
-    "prefix": "SDT",
-    "city": "Schwedt / 01.04.2014",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Uckermark ; 06403"
+    "prefix": "SCH",
+    "city": "Idar-Oberstein",
+    "state": "Rhénanie-Palatinat",
+    "region": "Arrondissement de Birkenfeld",
+    "landId": "rlp"
   },
   {
     "prefix": "SE",
-    "city": "Segeberg",
+    "city": "Bad Segeberg",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Segeberg"
+    "region": "Arrondissement de Segeberg",
+    "landId": "sh"
   },
   {
-    "prefix": "SEB",
-    "city": "Sebnitz / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Sächsische Schweiz-Osterzgebirge ; 01136"
-  },
-  {
-    "prefix": "SEE",
-    "city": "Seelow / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Märkisch-Oderland ; 02510"
-  },
-  {
-    "prefix": "SEF",
-    "city": "SchE inF eld / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neustadt an der Aisch-Bad Windsheim ; 03858"
-  },
-  {
-    "prefix": "SEL",
-    "city": "Selb / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Wunsiedel im Fichtelgebirge ; 03859"
-  },
-  {
-    "prefix": "SFB",
-    "city": "SenF tenB erg / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Oberspreewald-Lausitz ; 02511"
-  },
-  {
-    "prefix": "SFT",
-    "city": "StaßF urT / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Salzlandkreis ; 01731"
-  },
-  {
-    "prefix": "SG",
-    "city": "SolinG en",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Solingen"
-  },
-  {
-    "prefix": "SGH",
-    "city": "SanG erH ausen / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Mansfeld-Südharz ; 01732"
+    "prefix": "SGM",
+    "city": "Sigmaringen",
+    "state": "Bade-Wurtemberg",
+    "region": "Arrondissement de Sigmaringen",
+    "landId": "bw"
   },
   {
     "prefix": "SH",
-    "city": "Schleswig- Holstein",
+    "city": "Gouvernement & Police du Schleswig-Holstein",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Schleswig-Holstein , Landesregierung, Landtag und Polizei"
-  },
-  {
-    "prefix": "SHA",
-    "city": "Schwäbisch Hall",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Schwäbisch Hall"
-  },
-  {
-    "prefix": "SHG",
-    "city": "StadtH aG en",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Schaumburg"
-  },
-  {
-    "prefix": "SHK",
-    "city": "Saale - Holzland - Kreis",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Saale-Holzland-Kreis"
-  },
-  {
-    "prefix": "SHL",
-    "city": "Suhl",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Stadt Suhl"
+    "region": "Schleswig-Holsteinischer Landtag, Landesregierung und Polizei.",
+    "landId": "sh"
   },
   {
     "prefix": "SI",
     "city": "Siegen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Siegen-Wittgenstein"
+    "region": "Arrondissement de Siegen-Wittgenstein",
+    "landId": "nrw"
   },
   {
     "prefix": "SIG",
     "city": "Sigmaringen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Sigmaringen"
+    "region": "Arrondissement de Sigmaringen",
+    "landId": "bw"
   },
   {
     "prefix": "SIM",
-    "city": "Simmern",
+    "city": "Simmern/Hunsrück",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Rhein-Hunsrück-Kreis"
+    "region": "Arrondissement de Rhin-Hunsrück",
+    "landId": "rlp"
   },
   {
     "prefix": "SK",
-    "city": "SaaleK reis",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Saalekreis"
+    "city": "Merseburg",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement de la Sarre",
+    "landId": "st"
   },
   {
     "prefix": "SL",
-    "city": "SchL eswig",
+    "city": "Schleswig",
     "state": "Schleswig-Holstein",
-    "landId": "sh",
-    "region": "Kreis Schleswig-Flensburg"
-  },
-  {
-    "prefix": "SLE",
-    "city": "Sch Leiden / 18.02.2013",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Düren ; 02301"
-  },
-  {
-    "prefix": "SLF",
-    "city": "Saa Lfeld",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Saalfeld-Rudolstadt"
-  },
-  {
-    "prefix": "SLG",
-    "city": "Sau Lgau / 09.12.2019",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Ravensburg ; 31002"
-  },
-  {
-    "prefix": "SLK",
-    "city": "SalzL andK reis",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Salzlandkreis"
+    "region": "Arrondissement de Schleswig-Flensbourg",
+    "landId": "sh"
   },
   {
     "prefix": "SLN",
-    "city": "Schmölln / 23.11.2012",
+    "city": "Schmölln",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Altenburger Land ; 01616"
+    "region": "Arrondissement du Pays-d'Altenbourg",
+    "landId": "thueringen"
   },
   {
     "prefix": "SLS",
-    "city": "SaarL ouiS",
+    "city": "Saarlouis",
     "state": "Sarre",
-    "landId": "saarland",
-    "region": "Landkreis Saarlouis"
-  },
-  {
-    "prefix": "SLZ",
-    "city": "Sa Lzungen / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Wartburgkreis ; 01617"
-  },
-  {
-    "prefix": "SLÜ",
-    "city": "Sch Lüchtern / 17.12.2012",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Main-Kinzig-Kreis ; 01806"
+    "region": "Arrondissement de Saarlouis",
+    "landId": "saarland"
   },
   {
     "prefix": "SM",
-    "city": "SchM alkalden",
+    "city": "Meiningen",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Schmalkalden-Meiningen"
-  },
-  {
-    "prefix": "SMÜ",
-    "city": "Schwab München / 15.12.2016",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Augsburg ; 22001"
-  },
-  {
-    "prefix": "SN",
-    "city": "SchweriN",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Stadt Schwerin"
-  },
-  {
-    "prefix": "SNH",
-    "city": "SiN sH eim / 06.07.2026",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Rhein-Neckar-Kreis ; 47001"
+    "region": "Arrondissement de Smalkalde-Meiningen",
+    "landId": "thueringen"
   },
   {
     "prefix": "SO",
     "city": "Soest",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Soest"
-  },
-  {
-    "prefix": "SOB",
-    "city": "Schr Obenhausen / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neuburg-Schrobenhausen ; 03860"
+    "region": "Arrondissement de Soest",
+    "landId": "nrw"
   },
   {
     "prefix": "SOG",
-    "city": "SchO nG au / 05.07.2013",
+    "city": "Schongau",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Weilheim-Schongau ; 03861"
+    "region": "Arrondissement de Weilheim-Schongau",
+    "landId": "bayern"
   },
   {
     "prefix": "SOK",
-    "city": "Saale - Orla - Kreis",
+    "city": "Schleiz",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Saale-Orla-Kreis"
-  },
-  {
-    "prefix": "SON",
-    "city": "Sonneberg",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Sonneberg"
+    "region": "Arrondissement de Saale-Orla",
+    "landId": "thueringen"
   },
   {
     "prefix": "SP",
-    "city": "Speyer",
+    "city": "Speyer (Spire)",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Speyer"
-  },
-  {
-    "prefix": "SPB",
-    "city": "SpremB erg / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Spree-Neiße ; 02512"
-  },
-  {
-    "prefix": "SPN",
-    "city": "Spree , Neiße",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Spree-Neiße"
+    "region": "Ville de Spire",
+    "landId": "rlp"
   },
   {
     "prefix": "SR",
-    "city": "StR aubing",
+    "city": "Straubing",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Straubing-Bogen"
-  },
-  {
-    "prefix": "SRB",
-    "city": "StR ausB erg / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Märkisch-Oderland ; 02513"
-  },
-  {
-    "prefix": "SRO",
-    "city": "Stadt Roda / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Saale-Holzland-Kreis ; 01618"
+    "region": "Arrondissement et Ville de Straubing",
+    "landId": "bayern"
   },
   {
     "prefix": "ST",
     "city": "Steinfurt",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Steinfurt"
+    "region": "Arrondissement de Steinfurt",
+    "landId": "nrw"
   },
   {
     "prefix": "STA",
     "city": "Starnberg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Starnberg"
-  },
-  {
-    "prefix": "STB",
-    "city": "SternB erg / 03.07.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Ludwigslust-Parchim ; 03604"
+    "region": "Arrondissement de Starnberg",
+    "landId": "bayern"
   },
   {
     "prefix": "STD",
-    "city": "StaD e",
+    "city": "Stade",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Stade"
-  },
-  {
-    "prefix": "STE",
-    "city": "StaffelstE in / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Lichtenfels ; 03862"
-  },
-  {
-    "prefix": "STL",
-    "city": "StolL berg / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Erzgebirgskreis ; 01137"
-  },
-  {
-    "prefix": "STO",
-    "city": "Stockach / 17.12.2020",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Konstanz ; 32001"
+    "region": "Arrondissement de Stade",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "SU",
-    "city": "SiegbU rg",
+    "city": "Siegburg",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Rhein-Sieg-Kreis"
+    "region": "Arrondissement de Rhein-Sieg",
+    "landId": "nrw"
   },
   {
     "prefix": "SUL",
-    "city": "Sulzbach-Rosenberg / 05.07.2013",
+    "city": "Sulzbach-Rosenberg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Amberg-Sulzbach ; 03863"
+    "region": "Arrondissement d'Amberg-Sulzbach",
+    "landId": "bayern"
   },
   {
     "prefix": "SW",
-    "city": "SchW einfurt",
+    "city": "Schweinfurt",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Schweinfurt"
-  },
-  {
-    "prefix": "SWA",
-    "city": "Sch Walbach / 23.07.2013",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Rheingau-Taunus-Kreis ; 03901"
-  },
-  {
-    "prefix": "SY",
-    "city": "Syke / 09.03.2018",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Diepholz ; 27101"
+    "region": "Arrondissement et Ville de Schweinfurt",
+    "landId": "bayern"
   },
   {
     "prefix": "SZ",
-    "city": "SalZ gitter",
+    "city": "Salzgitter",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Stadt Salzgitter"
-  },
-  {
-    "prefix": "SZB",
-    "city": "SchwarZ enB erg / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Erzgebirgskreis ; 01138"
-  },
-  {
-    "prefix": "SÄK",
-    "city": "SäcK ingen / 08.02.2021",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Waldshut ; 33001"
-  },
-  {
-    "prefix": "SÖM",
-    "city": "Sömmerda",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Sömmerda"
+    "region": "Ville de Salzgitter",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "SÜW",
-    "city": "SüdlicheW einstraße",
+    "city": "Landau in der Pfalz",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Südliche Weinstraße"
-  },
-  {
-    "prefix": "TBB",
-    "city": "TauB erB ischofsheim",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Main-Tauber-Kreis"
-  },
-  {
-    "prefix": "TDO",
-    "city": "Torgau , Delitzsch , Oschatz",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Nordsachsen"
-  },
-  {
-    "prefix": "TE",
-    "city": "Tecklenburg / 07.06.2013",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Steinfurt ; 03402"
+    "region": "Arrondissement de la Route du Vin du Sud",
+    "landId": "rlp"
   },
   {
     "prefix": "TET",
-    "city": "Teterow / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Rostock ; 02426"
+    "city": "Teterow",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement de Rostock",
+    "landId": "mv"
   },
   {
     "prefix": "TF",
-    "city": "Teltow , Fläming",
+    "city": "Luckenwalde",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Teltow-Fläming"
+    "region": "Arrondissement de Teltow-Fläming",
+    "landId": "brandenburg"
   },
   {
     "prefix": "TG",
-    "city": "TorG au / 07.11.2012",
+    "city": "Torgau",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Nordsachsen ; 01139"
+    "region": "Arrondissement de Nordsaxe",
+    "landId": "sachsen"
   },
   {
     "prefix": "THL",
-    "city": "ThüringerL andtag",
+    "city": "Gouvernement de Thuringe",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Thüringen , Landesregierung, Landtag und Polizei"
+    "region": "Thüringer Landtag und Landesregierung.",
+    "landId": "thueringen"
   },
   {
     "prefix": "THW",
-    "city": "Bundesanstalt Technisches Hilfswerk",
+    "city": "Secours civil fédéral (THW)",
     "state": "Fédéral",
-    "landId": "bund",
-    "region": "Bundesanstalt Technisches Hilfswerk (T echnisches H ilfs W erk)"
+    "region": "Technisches Hilfswerk (Agence fédérale pour l'aide technique).",
+    "landId": "bund"
   },
   {
     "prefix": "TIR",
     "city": "Tirschenreuth",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Tirschenreuth"
-  },
-  {
-    "prefix": "TO",
-    "city": "Torgau , Oschatz / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Nordsachsen ; 01140"
-  },
-  {
-    "prefix": "TP",
-    "city": "TemP lin / 01.04.2014",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Uckermark ; 06404"
+    "region": "Arrondissement de Tirschenreuth",
+    "landId": "bayern"
   },
   {
     "prefix": "TR",
-    "city": "Trier",
+    "city": "Trier (Trèves)",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Trier-Saarburg und Stadt Trier"
+    "region": "Arrondissement et Ville de Trèves",
+    "landId": "rlp"
   },
   {
     "prefix": "TS",
-    "city": "TraunS tein",
+    "city": "Traunstein",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Traunstein"
-  },
-  {
-    "prefix": "TT",
-    "city": "TeT tnang / 05.11.2019",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Bodenseekreis ; 30001"
+    "region": "Arrondissement de Traunstein",
+    "landId": "bayern"
   },
   {
     "prefix": "TUT",
     "city": "Tuttlingen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Tuttlingen"
+    "region": "Arrondissement de Tuttlingen",
+    "landId": "bw"
   },
   {
     "prefix": "TÖL",
-    "city": "Tölz",
+    "city": "Bad Tölz",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Bad Tölz-Wolfratshausen"
+    "region": "Arrondissement de Bad Tölz-Wolfratshausen",
+    "landId": "bayern"
   },
   {
     "prefix": "TÜ",
     "city": "Tübingen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Tübingen"
+    "region": "Arrondissement de Tübingen",
+    "landId": "bw"
   },
   {
     "prefix": "UE",
     "city": "Uelzen",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Uelzen"
+    "region": "Arrondissement d'Uelzen",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "UEM",
-    "city": "UeckerM ünde / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald ; 02427"
-  },
-  {
-    "prefix": "UER",
-    "city": "12.03.2013",
-    "state": "Fédéral",
-    "landId": "bund",
-    "region": "02428"
-  },
-  {
-    "prefix": "UFF",
-    "city": "Uffenheim / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neustadt an der Aisch-Bad Windsheim ; 03864"
+    "city": "Ueckermünde",
+    "state": "Mecklemburg-Poméranie-Occidentale",
+    "region": "Arrondissement de Poméranie-Occidentale-Greifswald",
+    "landId": "mv"
   },
   {
     "prefix": "UH",
-    "city": "Unstrut , Hainich",
+    "city": "Sondershausen",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Unstrut-Hainich-Kreis"
+    "region": "Arrondissement de l'Unstrut-Hainich",
+    "landId": "thueringen"
   },
   {
     "prefix": "UL",
     "city": "Ulm",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Stadt Ulm"
+    "region": "Arrondissement d'Alb-Danube et Ville d'Ulm",
+    "landId": "bw"
   },
   {
     "prefix": "UM",
-    "city": "UckerM ark",
+    "city": "Prenzlau",
     "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Uckermark"
-  },
-  {
-    "prefix": "UN",
-    "city": "Unna",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Unna"
+    "region": "Arrondissement d'Uckermark",
+    "landId": "brandenburg"
   },
   {
     "prefix": "USI",
-    "city": "Usingen / 17.12.2012",
+    "city": "Usingen",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Hochtaunuskreis ; 01807"
-  },
-  {
-    "prefix": "UZ",
-    "city": "Datum Genehm.",
-    "state": "Fédéral",
-    "landId": "bund",
-    "region": "Nr."
+    "region": "Arrondissement du Haut-Taunus",
+    "landId": "hessen"
   },
   {
     "prefix": "V",
-    "city": "Vogtland",
+    "city": "Plauen",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Vogtlandkreis"
+    "region": "Arrondissement du Vogtland",
+    "landId": "sachsen"
   },
   {
     "prefix": "VAI",
-    "city": "Vaihingen / 17.06.2014",
+    "city": "Vaihingen an der Enz",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Ludwigsburg ; 08101"
+    "region": "Arrondissement de Ludwigsburg",
+    "landId": "bw"
   },
   {
     "prefix": "VB",
-    "city": "VogelsB erg",
+    "city": "Lauterbach",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Vogelsbergkreis"
+    "region": "Arrondissement de Vogelsberg",
+    "landId": "hessen"
   },
   {
     "prefix": "VEC",
     "city": "Vechta",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Vechta"
+    "region": "Arrondissement de Vechta",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "VER",
     "city": "Verden",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Verden"
-  },
-  {
-    "prefix": "VG",
-    "city": "Vorpommern- Greifswald",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Greifswald"
-  },
-  {
-    "prefix": "VIB",
-    "city": "VilsB iburg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Landshut ; 03865"
+    "region": "Arrondissement de Verden",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "VIE",
     "city": "Viersen",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Viersen"
-  },
-  {
-    "prefix": "VIT",
-    "city": "ViechT ach / 04.01.2018",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Regen ; 26101"
+    "region": "Arrondissement de Viersen",
+    "landId": "nrw"
   },
   {
     "prefix": "VK",
-    "city": "VölK lingen",
+    "city": "Völklingen",
     "state": "Sarre",
-    "landId": "saarland",
-    "region": "Stadt Völklingen ( Mittelstadt im Regionalverband Saarbrücken )"
-  },
-  {
-    "prefix": "VOH",
-    "city": "Vohenstrauß / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Neustadt an der Waldnaab ; 03866"
-  },
-  {
-    "prefix": "VR",
-    "city": "Vorpommern- Rügen",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund"
+    "region": "Arrondissement de Sarrebrück",
+    "landId": "saarland"
   },
   {
     "prefix": "VS",
-    "city": "Villingen- Schwenningen",
+    "city": "Villingen-Schwenningen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Schwarzwald-Baar-Kreis"
+    "region": "Arrondissement de Forêt-Noire-Baar",
+    "landId": "bw"
   },
   {
     "prefix": "W",
     "city": "Wuppertal",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Wuppertal"
+    "region": "Ville de Wuppertal",
+    "landId": "nrw"
   },
   {
     "prefix": "WA",
-    "city": "Waldeck / 06.08.2013",
+    "city": "Korbach",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Waldeck-Frankenberg ; 04102"
+    "region": "Arrondissement de Waldeck-Frankenberg",
+    "landId": "hessen"
   },
   {
     "prefix": "WAF",
-    "city": "WarendorF",
+    "city": "Warendorf",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Warendorf"
+    "region": "Arrondissement de Warendorf",
+    "landId": "nrw"
   },
   {
     "prefix": "WAK",
-    "city": "WartburgK reis",
+    "city": "Bad Salzungen",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Wartburgkreis"
+    "region": "Arrondissement de Wartburg",
+    "landId": "thueringen"
   },
   {
     "prefix": "WAN",
-    "city": "Wanne / 12.11.2012",
+    "city": "Wanne-Eickel",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Herne ; 01509"
+    "region": "Ville de Herne",
+    "landId": "nrw"
   },
   {
     "prefix": "WAR",
-    "city": "Warburg / 28.10.2019",
+    "city": "Warburg",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Höxter ; 29001"
+    "region": "Arrondissement de Höxter",
+    "landId": "nrw"
   },
   {
     "prefix": "WAT",
-    "city": "Wattenscheid / 12.11.2012",
+    "city": "Wattenscheid",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Stadt Bochum ; 01510"
+    "region": "Ville de Bochum",
+    "landId": "nrw"
   },
   {
     "prefix": "WB",
-    "city": "WittenB erg",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Wittenberg"
+    "city": "Wittenberg",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement de Wittenberg",
+    "landId": "st"
   },
   {
-    "prefix": "WBS",
-    "city": "WorB iS / 23.11.2012",
-    "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Eichsfeld ; 01619"
-  },
-  {
-    "prefix": "WDA",
-    "city": "Wer Dau / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Zwickau ; 01141"
+    "prefix": "WD",
+    "city": "Wiedenbrück",
+    "state": "Rhénanie-du-Nord-Westphalie",
+    "region": "Arrondissement de Gütersloh",
+    "landId": "nrw"
   },
   {
     "prefix": "WE",
     "city": "Weimar",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Stadt Weimar"
+    "region": "Ville de Weimar",
+    "landId": "thueringen"
   },
   {
     "prefix": "WEL",
-    "city": "WeiL burg / 17.12.2012",
+    "city": "Weilburg",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Limburg-Weilburg ; 01808"
+    "region": "Arrondissement de Limburg-Weilburg",
+    "landId": "hessen"
   },
   {
     "prefix": "WEN",
-    "city": "WeideN",
+    "city": "Weiden in der Oberpfalz",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Weiden in der Oberpfalz"
-  },
-  {
-    "prefix": "WER",
-    "city": "Wertingen / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Augsburg ; 03867"
+    "region": "Ville de Weiden in der Oberpfalz",
+    "landId": "bayern"
   },
   {
     "prefix": "WES",
     "city": "Wesel",
     "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Kreis Wesel"
+    "region": "Arrondissement de Wesel",
+    "landId": "nrw"
   },
   {
     "prefix": "WF",
-    "city": "WolF enbüttel",
+    "city": "Wolfenbüttel",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Wolfenbüttel"
-  },
-  {
-    "prefix": "WG",
-    "city": "WanG en / 09.12.2019",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Ravensburg ; 31001"
+    "region": "Arrondissement de Wolfenbüttel",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "WHV",
-    "city": "WilhelmsH aV en",
+    "city": "Wilhelmshaven",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Stadt Wilhelmshaven"
+    "region": "Ville de Wilhelmshaven",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "WI",
     "city": "Wiesbaden",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Stadt Wiesbaden"
+    "region": "Capitale de Wiesbaden",
+    "landId": "hessen"
   },
   {
     "prefix": "WIL",
-    "city": "WittL ich",
+    "city": "Wittlich",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Bernkastel-Wittlich"
-  },
-  {
-    "prefix": "WIS",
-    "city": "Wismar / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar ; 02429"
-  },
-  {
-    "prefix": "WIT",
-    "city": "Witten / 12.11.2012",
-    "state": "Rhénanie-du-Nord-Westphalie",
-    "landId": "nrw",
-    "region": "Ennepe-Ruhr-Kreis ; 01511"
-  },
-  {
-    "prefix": "WIZ",
-    "city": "WitZ enhausen / 23.07.2013",
-    "state": "Hesse",
-    "landId": "hessen",
-    "region": "Werra-Meißner-Kreis ; 03902"
-  },
-  {
-    "prefix": "WK",
-    "city": "WittstocK / 12.03.2013",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Ostprignitz-Ruppin ; 02514"
+    "region": "Arrondissement de Bernkastel-Wittlich",
+    "landId": "rlp"
   },
   {
     "prefix": "WL",
-    "city": "Landkreis Harburg",
+    "city": "Winsen (Luhe)",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Harburg (W insen ( L uhe))"
+    "region": "Arrondissement de Harburg",
+    "landId": "niedersachsen"
   },
   {
-    "prefix": "WLG",
-    "city": "Wo Lgast / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald ; 02430"
+    "prefix": "WLM",
+    "city": "Warstein",
+    "state": "Rhénanie-du-Nord-Westphalie",
+    "region": "Arrondissement de Soest",
+    "landId": "nrw"
   },
   {
     "prefix": "WM",
-    "city": "WeilheiM",
+    "city": "Weilheim in Oberbayern",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Weilheim-Schongau"
+    "region": "Arrondissement de Weilheim-Schongau",
+    "landId": "bayern"
   },
   {
     "prefix": "WMS",
-    "city": "WolM irS tedt / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Börde ; 01733"
+    "city": "Wolmirstedt",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement de la Börde",
+    "landId": "st"
   },
   {
     "prefix": "WN",
-    "city": "WaiblingeN",
+    "city": "Waiblingen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Rems-Murr-Kreis"
+    "region": "Arrondissement de Rems-Murr",
+    "landId": "bw"
   },
   {
     "prefix": "WND",
-    "city": "We Ndel",
+    "city": "St. Wendel",
     "state": "Sarre",
-    "landId": "saarland",
-    "region": "Landkreis St. Wendel"
+    "region": "Arrondissement de Saint-Wendel",
+    "landId": "saarland"
   },
   {
     "prefix": "WO",
     "city": "Worms",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Worms"
+    "region": "Ville de Worms",
+    "landId": "rlp"
   },
   {
     "prefix": "WOB",
-    "city": "WolfsB urg",
+    "city": "Wolfsburg",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Stadt Wolfsburg"
+    "region": "Ville de Wolfsburg",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "WOH",
-    "city": "WolfH agen / 17.12.2012",
+    "city": "Wolfhagen",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Landkreis Kassel ; 01809"
-  },
-  {
-    "prefix": "WOL",
-    "city": "Wolfach / 25.03.2014",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Freudenstadt ; 06303"
-  },
-  {
-    "prefix": "WOR",
-    "city": "WolfR atshausen / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Bad Tölz-Wolfratshausen ; 03868"
-  },
-  {
-    "prefix": "WOS",
-    "city": "WolfS tein / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Freyung-Grafenau ; 03871"
+    "region": "Arrondissement de Kassel",
+    "landId": "hessen"
   },
   {
     "prefix": "WR",
-    "city": "WernigeR ode / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Harz ; 01734"
+    "city": "Wernigerode",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement du Harz",
+    "landId": "st"
   },
   {
-    "prefix": "WRN",
-    "city": "WaR eN / 12.03.2013",
-    "state": "Mecklembourg-Poméranie-Occidentale",
-    "landId": "mv",
-    "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02431"
-  },
-  {
-    "prefix": "WS",
-    "city": "WasS erburg / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Mühldorf a.Inn ; 03872"
+    "prefix": "WRI",
+    "city": "Wriezen",
+    "state": "Brandebourg",
+    "region": "Arrondissement de Märkisch-Oderland",
+    "landId": "brandenburg"
   },
   {
     "prefix": "WSF",
-    "city": "WeisS enF els / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Burgenlandkreis ; 01735"
+    "city": "Weißenfels",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement du Burgenland",
+    "landId": "st"
   },
   {
     "prefix": "WST",
-    "city": "Wester Stede",
+    "city": "Westerstede",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Ammerland"
-  },
-  {
-    "prefix": "WSW",
-    "city": "Weis Swasser / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Görlitz ; 01142"
+    "region": "Arrondissement d'Ammerland",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "WT",
-    "city": "WaldshuT",
+    "city": "Waldshut-Tiengen",
     "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Landkreis Waldshut"
-  },
-  {
-    "prefix": "WTL",
-    "city": "Wit Tlage / 27.03.2018",
-    "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Osnabrück ; 27303"
+    "region": "Arrondissement de Waldshut",
+    "landId": "bw"
   },
   {
     "prefix": "WTM",
-    "city": "Wit Tmund",
+    "city": "Wittmund",
     "state": "Basse-Saxe",
-    "landId": "niedersachsen",
-    "region": "Landkreis Wittmund"
-  },
-  {
-    "prefix": "WUG",
-    "city": "WeißenbU rG",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Weißenburg-Gunzenhausen"
-  },
-  {
-    "prefix": "WUN",
-    "city": "Wunsiedel",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "Landkreis Wunsiedel im Fichtelgebirge"
-  },
-  {
-    "prefix": "WUR",
-    "city": "Wurzen / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Leipzig ; 01143"
+    "region": "Arrondissement de Wittmund",
+    "landId": "niedersachsen"
   },
   {
     "prefix": "WW",
-    "city": "WesterW ald",
+    "city": "Montabaur",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Westerwaldkreis"
+    "region": "Arrondissement de Westerwald",
+    "landId": "rlp"
   },
   {
     "prefix": "WZ",
-    "city": "WetZ lar / 19.07.2021",
+    "city": "Wetzlar",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Lahn-Dill-Kreis ; 35001"
+    "region": "Arrondissement de Lahn-Dill",
+    "landId": "hessen"
   },
   {
     "prefix": "WZL",
-    "city": "Wan Zleben / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Börde ; 01736"
+    "city": "Wanzleben",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement de la Börde",
+    "landId": "st"
   },
   {
     "prefix": "WÜ",
     "city": "Würzburg",
     "state": "Bavière",
-    "landId": "bayern",
-    "region": "Stadt Würzburg"
-  },
-  {
-    "prefix": "WÜM",
-    "city": "Landkreis Cham (Wald München (mit einem Buchstabendreher)) / 05.07.2013",
-    "state": "Bavière",
-    "landId": "bayern",
-    "region": "03873"
+    "region": "Arrondissement et Ville de Wurtzbourg",
+    "landId": "bayern"
   },
   {
     "prefix": "X",
-    "city": "willkürlich gewählt",
+    "city": "Forces armées de l'OTAN",
     "state": "Fédéral",
-    "landId": "bund",
-    "region": "Internationale Hauptquartiere ( NATO )"
+    "region": "Quartiers généraux et véhicules internationaux de l'OTAN en Allemagne.",
+    "landId": "bund"
   },
   {
     "prefix": "Y",
-    "city": "Bundeswehr",
+    "city": "Armée allemande (Bundeswehr)",
     "state": "Fédéral",
-    "landId": "bund",
-    "region": "Bundeswehr („Y“ wurde genommen, da es bei Gründung der Bundeswehr noch frei war. „BW“ o. Ä. war bereits vergeben. (BW = Bundes-Wasserstraßen-Verwaltung))"
+    "region": "Véhicules militaires de la Bundeswehr.",
+    "landId": "bund"
   },
   {
     "prefix": "Z",
     "city": "Zwickau",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Zwickau"
-  },
-  {
-    "prefix": "ZE",
-    "city": "Zerbst / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Anhalt-Bitterfeld ; 01737"
-  },
-  {
-    "prefix": "ZEL",
-    "city": "Zell / 09.11.2012",
-    "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Landkreis Cochem-Zell ; 01406"
+    "region": "Arrondissement de Zwickau",
+    "landId": "sachsen"
   },
   {
     "prefix": "ZI",
-    "city": "Zittau / 07.11.2012",
+    "city": "Zittau",
     "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Landkreis Görlitz ; 01144"
+    "region": "Arrondissement de Görlitz",
+    "landId": "sachsen"
   },
   {
     "prefix": "ZIG",
-    "city": "ZieG enhain / 13.02.2015",
+    "city": "Ziegenhain",
     "state": "Hesse",
-    "landId": "hessen",
-    "region": "Schwalm-Eder-Kreis ; 13103"
+    "region": "Arrondissement de Schwalm-Eder",
+    "landId": "hessen"
   },
   {
     "prefix": "ZP",
-    "city": "ZschoP au / 07.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Erzgebirgskreis ; 01145"
+    "city": "Ziegenhain",
+    "state": "Hesse",
+    "region": "Arrondissement de Schwalm-Eder",
+    "landId": "hessen"
   },
   {
     "prefix": "ZR",
-    "city": "ZeulenR oda / 23.11.2012",
+    "city": "Zeulenroda",
     "state": "Thuringe",
-    "landId": "thueringen",
-    "region": "Landkreis Greiz ; 01620"
+    "region": "Arrondissement de Greiz",
+    "landId": "thueringen"
   },
   {
     "prefix": "ZS",
-    "city": "ZoS sen / 16.12.2024",
-    "state": "Brandebourg",
-    "landId": "brandenburg",
-    "region": "Landkreis Teltow-Fläming ; 42003"
+    "city": "Zschopau",
+    "state": "Saxe",
+    "region": "Arrondissement des Monts-Métallifères",
+    "landId": "sachsen"
   },
   {
     "prefix": "ZW",
-    "city": "Zweibrücken / 16.01.2015",
+    "city": "Zweibrücken",
     "state": "Rhénanie-Palatinat",
-    "landId": "rlp",
-    "region": "Stadt Zweibrücken ; 11201"
+    "region": "Ville de Deux-Ponts (Zweibrücken)",
+    "landId": "rlp"
   },
   {
     "prefix": "ZZ",
-    "city": "ZeitZ / 23.11.2012",
-    "state": "Saxe",
-    "landId": "sachsen",
-    "region": "Burgenlandkreis ; 01738"
-  },
-  {
-    "prefix": "ÖHR",
-    "city": "Öhringen / 09.02.2015",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Hohenlohekreis ; 12001"
-  },
-  {
-    "prefix": "ÜB",
-    "city": "Überlingen / 05.11.2019",
-    "state": "Bade-Wurtemberg",
-    "landId": "bw",
-    "region": "Bodenseekreis ; 30002"
+    "city": "Zeitz",
+    "state": "Saxe-Anhalt",
+    "region": "Arrondissement du Burgenland",
+    "landId": "st"
   }
 ]

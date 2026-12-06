@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kfz-finder-v7.4.0';
+const CACHE_NAME = 'kfz-finder-v7.3.2';
 
 const ASSETS_TO_CACHE = [
   './',
