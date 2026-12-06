@@ -51,7 +51,7 @@
             <!-- Pastille de version cliquable (affiche la date de mise à jour) -->
             <button id="versionBadgeBtn" data-release-date="6 décembre 2026" title="Afficher la date de mise à jour" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/30 rounded-full transition-all active:scale-95 cursor-pointer">
                 <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                <span id="versionBadgeText" class="text-xs font-mono font-semibold text-emerald-600 dark:text-emerald-300 tracking-wider">v7.3.2</span>
+                <span id="versionBadgeText" class="text-xs font-mono font-semibold text-emerald-600 dark:text-emerald-300 tracking-wider">v7.3.3</span>
             </button>
 
             <!-- Bouton Favoris -->
@@ -194,15 +194,15 @@
         </div>
     </div>
 
-    <!-- Modale de détail -->
+   <!-- Modale de détail -->
     <div id="plateModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
         <div id="modalContent" class="bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700/80 rounded-3xl max-w-lg w-full p-6 md:p-8 relative shadow-2xl transform transition-all scale-95 opacity-0">
-            <button onclick="closePlateModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 dark:hover:text-white bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 w-9 h-9 rounded-full flex items-center justify-center transition-colors z-10">
+            <button onclick="closePlateModal()" class="absolute top-3 right-3 text-slate-400 hover:text-slate-700 dark:hover:text-white bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 w-8 h-8 rounded-full flex items-center justify-center transition-colors z-10">
                 ✕
             </button>
             
             <!-- Plaque grand format avec préfixe centré horizontalement -->
-            <div class="relative w-full aspect-[520/110] bg-contain bg-center bg-no-repeat flex items-center mb-6 drop-shadow-2xl select-none" style="background-image: url('Images/plaque_allemande_vierge_blanc.png');">
+            <div class="relative w-full aspect-[520/110] bg-contain bg-center bg-no-repeat flex items-center mt-6 sm:mt-3 mb-6 drop-shadow-2xl select-none" style="background-image: url('Images/plaque_allemande_vierge_blanc.png');">
                 
                 <div class="w-[38%] h-full flex items-center justify-center pl-[13%] pr-1">
                     <span id="modalPrefix" class="plate-font text-slate-900 text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight text-center w-full">--</span>
