@@ -15,7 +15,7 @@
   },
   {
     "prefix": "AA",
-    "city": "AA len",
+    "city": "Aalen",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Ostalbkreis"
@@ -36,7 +36,7 @@
   },
   {
     "prefix": "ABI",
-    "city": "Anhalt - BI tterfeld",
+    "city": "Anhalt - Bitterfeld",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Anhalt-Bitterfeld"
@@ -57,21 +57,21 @@
   },
   {
     "prefix": "AH",
-    "city": "AH aus / 22.01.2013",
+    "city": "Ahaus / 22.01.2013",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Borken ; 02101"
   },
   {
     "prefix": "AIB",
-    "city": "AIB ling / 05.07.2013",
+    "city": "Aibling / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis München ; 03801"
   },
   {
     "prefix": "AIC",
-    "city": "AIC hach",
+    "city": "Aichach",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Aichach-Friedberg"
@@ -85,77 +85,77 @@
   },
   {
     "prefix": "ALF",
-    "city": "ALF eld / 07.11.2012",
+    "city": "Alfeld / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Hildesheim ; 01201"
   },
   {
     "prefix": "ALZ",
-    "city": "ALZ enau / 05.07.2013",
+    "city": "Alzenau / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Aschaffenburg ; 03803"
   },
   {
     "prefix": "AM",
-    "city": "AM berg",
+    "city": "Amberg",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Amberg"
   },
   {
     "prefix": "AN",
-    "city": "AN sbach",
+    "city": "Ansbach",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Ansbach"
   },
   {
     "prefix": "ANA",
-    "city": "AN nA berg / 07.11.2012",
+    "city": "AnnA berg / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Erzgebirgskreis ; 01102"
   },
   {
     "prefix": "ANG",
-    "city": "ANG ermünde / 01.04.2014",
+    "city": "Angermünde / 01.04.2014",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Uckermark ; 06401"
   },
   {
     "prefix": "ANK",
-    "city": "ANK lam / 12.03.2013",
+    "city": "Anklam / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald ; 02401"
   },
   {
     "prefix": "AP",
-    "city": "AP olda",
+    "city": "Apolda",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Weimarer Land"
   },
   {
     "prefix": "APD",
-    "city": "AP olD a / 23.11.2012",
+    "city": "ApolD a / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Weimarer Land ; 01601"
   },
   {
     "prefix": "ARN",
-    "city": "ARN stadt / 23.11.2012",
+    "city": "Arnstadt / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Ilm-Kreis ; 01602"
   },
   {
     "prefix": "ART",
-    "city": "ART ern / 23.11.2012",
+    "city": "Artern / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Kyffhäuserkreis ; 01603"
@@ -169,7 +169,7 @@
   },
   {
     "prefix": "ASL",
-    "city": "AS chersL eben / 23.11.2012",
+    "city": "AschersL eben / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Salzlandkreis ; 01701"
@@ -190,14 +190,14 @@
   },
   {
     "prefix": "AU",
-    "city": "AU e / 07.11.2012",
+    "city": "Aue / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Erzgebirgskreis ; 01104"
   },
   {
     "prefix": "AUR",
-    "city": "AUR ich",
+    "city": "Aurich",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Aurich"
@@ -218,7 +218,7 @@
   },
   {
     "prefix": "AZE",
-    "city": "Anhalt - ZE rbst / 23.11.2012",
+    "city": "Anhalt - Zerbst / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Anhalt-Bitterfeld ; 01702"
@@ -239,21 +239,21 @@
   },
   {
     "prefix": "BA",
-    "city": "BA mberg",
+    "city": "Bamberg",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Bamberg"
   },
   {
     "prefix": "BAD",
-    "city": "BAD en-Baden",
+    "city": "Baden-Baden",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Stadt Baden-Baden"
   },
   {
     "prefix": "BAR",
-    "city": "BAR nim",
+    "city": "Barnim",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Barnim"
@@ -288,7 +288,7 @@
   },
   {
     "prefix": "BCH",
-    "city": "Bu CH en / 18.02.2013",
+    "city": "Bu Chen / 18.02.2013",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Neckar-Odenwald-Kreis ; 02201"
@@ -302,7 +302,7 @@
   },
   {
     "prefix": "BE",
-    "city": "BE ckum / 10.04.2014",
+    "city": "Beckum / 10.04.2014",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Warendorf ; 07101"
@@ -316,14 +316,14 @@
   },
   {
     "prefix": "BEL",
-    "city": "BEL zig / 10.09.2025",
+    "city": "Belzig / 10.09.2025",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Potsdam-Mittelmark ; 45001"
   },
   {
     "prefix": "BER",
-    "city": "BER nau / 12.03.2013",
+    "city": "Bernau / 12.03.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Barnim ; 02501"
@@ -358,42 +358,42 @@
   },
   {
     "prefix": "BI",
-    "city": "BI elefeld",
+    "city": "Bielefeld",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Bielefeld"
   },
   {
     "prefix": "BID",
-    "city": "BI eD enkopf / 17.12.2012",
+    "city": "BieD enkopf / 17.12.2012",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Marburg-Biedenkopf ; 01801"
   },
   {
     "prefix": "BIN",
-    "city": "BIN gen / 09.11.2012",
+    "city": "Bingen / 09.11.2012",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Mainz-Bingen ; 01401"
   },
   {
     "prefix": "BIR",
-    "city": "BIR kenfeld",
+    "city": "Birkenfeld",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Birkenfeld"
   },
   {
     "prefix": "BIT",
-    "city": "BIT burg",
+    "city": "Bitburg",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Eifelkreis Bitburg-Prüm"
   },
   {
     "prefix": "BIW",
-    "city": "BI schofsW erda / 07.11.2012",
+    "city": "BischofsW erda / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Bautzen ; 01106"
@@ -449,42 +449,42 @@
   },
   {
     "prefix": "BNA",
-    "city": "Bor NA / 07.11.2012",
+    "city": "Borna / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Leipzig ; 01107"
   },
   {
     "prefix": "BO",
-    "city": "BO chum",
+    "city": "Bochum",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Bochum"
   },
   {
     "prefix": "BOG",
-    "city": "BOG en / 27.03.2018",
+    "city": "Bogen / 27.03.2018",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Straubing-Bogen ; 27201"
   },
   {
     "prefix": "BOH",
-    "city": "BO cH olt / 22.01.2013",
+    "city": "BocH olt / 22.01.2013",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Borken ; 02102"
   },
   {
     "prefix": "BOR",
-    "city": "BOR ken",
+    "city": "Borken",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Borken"
   },
   {
     "prefix": "BOT",
-    "city": "BOT trop",
+    "city": "Bottrop",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Bottrop"
@@ -498,49 +498,49 @@
   },
   {
     "prefix": "BR",
-    "city": "BR uchsal / 04.12.2024",
+    "city": "Bruchsal / 04.12.2024",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Karlsruhe ; 41001"
   },
   {
     "prefix": "BRA",
-    "city": "BRA ke",
+    "city": "Brake",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Wesermarsch"
   },
   {
     "prefix": "BRB",
-    "city": "BR andenB urg",
+    "city": "BrandenB urg",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Stadt Brandenburg an der Havel"
   },
   {
     "prefix": "BRG",
-    "city": "Bu RG / 23.11.2012",
+    "city": "Burg / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Jerichower Land ; 01705"
   },
   {
     "prefix": "BRK",
-    "city": "BR ücK enau / 05.07.2013",
+    "city": "BrücK enau / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Bad Kissingen ; 03804"
   },
   {
     "prefix": "BRL",
-    "city": "BR aunL age / 07.11.2012",
+    "city": "BraunL age / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Goslar ; 01202"
   },
   {
     "prefix": "BRV",
-    "city": "BR emerV örde / 07.11.2012",
+    "city": "BremerV örde / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Rotenburg (Wümme) ; 01203"
@@ -561,7 +561,7 @@
   },
   {
     "prefix": "BSK",
-    "city": "Bee SK ow / 05.04.2017",
+    "city": "Bee Skow / 05.04.2017",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Oder-Spree ; 24001"
@@ -582,7 +582,7 @@
   },
   {
     "prefix": "BUL",
-    "city": "BU rgL engenfeld / 05.07.2013",
+    "city": "BurgL engenfeld / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Amberg-Sulzbach ; 03805"
@@ -617,35 +617,35 @@
   },
   {
     "prefix": "BÖ",
-    "city": "BÖ rde / 23.11.2012",
+    "city": "Börde / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Börde ; 01704"
   },
   {
     "prefix": "BÜD",
-    "city": "BÜD ingen / 17.12.2012",
+    "city": "Büdingen / 17.12.2012",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Wetteraukreis ; 01802"
   },
   {
     "prefix": "BÜR",
-    "city": "BÜR en / 17.11.2014",
+    "city": "Büren / 17.11.2014",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Paderborn ; 10101"
   },
   {
     "prefix": "BÜS",
-    "city": "BÜS ingen",
+    "city": "Büsingen",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Gemeinde Büsingen am Hochrhein (Gemeinde im Landkreis Konstanz , deutsche Exklave in der Schweiz)"
   },
   {
     "prefix": "BÜZ",
-    "city": "BÜ tZ ow / 12.03.2013",
+    "city": "BütZ ow / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Rostock ; 02403"
@@ -659,14 +659,14 @@
   },
   {
     "prefix": "CA",
-    "city": "CA lau / 12.03.2013",
+    "city": "Calau / 12.03.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Oberspreewald-Lausitz ; 02502"
   },
   {
     "prefix": "CAS",
-    "city": "CAS trop / 12.11.2012",
+    "city": "Castrop / 12.11.2012",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Recklinghausen ; 01502"
@@ -680,63 +680,63 @@
   },
   {
     "prefix": "CE",
-    "city": "CE lle",
+    "city": "Celle",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Celle"
   },
   {
     "prefix": "CHA",
-    "city": "CHA m",
+    "city": "Cham",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Cham"
   },
   {
     "prefix": "CLP",
-    "city": "CL opP enburg",
+    "city": "ClopP enburg",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Cloppenburg"
   },
   {
     "prefix": "CLZ",
-    "city": "CL austhal- Zellerfeld / 07.11.2012",
+    "city": "Clausthal- Zellerfeld / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Goslar ; 01204"
   },
   {
     "prefix": "CO",
-    "city": "CO burg",
+    "city": "Coburg",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Coburg und Landkreis Coburg (→ Zweckverband Zulassungsstelle Coburg )"
   },
   {
     "prefix": "COC",
-    "city": "COC hem",
+    "city": "Cochem",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Cochem-Zell"
   },
   {
     "prefix": "COE",
-    "city": "COE sfeld",
+    "city": "Coesfeld",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Coesfeld"
   },
   {
     "prefix": "CR",
-    "city": "CR ailsheim / 25.03.2014",
+    "city": "Crailsheim / 25.03.2014",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Schwäbisch Hall ; 06301"
   },
   {
     "prefix": "CUX",
-    "city": "CUX haven",
+    "city": "Cuxhaven",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Cuxhaven"
@@ -757,28 +757,28 @@
   },
   {
     "prefix": "DA",
-    "city": "DA rmstadt",
+    "city": "Darmstadt",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Darmstadt-Dieburg und Stadt Darmstadt"
   },
   {
     "prefix": "DAH",
-    "city": "DA cH au",
+    "city": "DacH au",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Dachau"
   },
   {
     "prefix": "DAN",
-    "city": "DAN nenberg",
+    "city": "Dannenberg",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Lüchow-Dannenberg"
   },
   {
     "prefix": "DAU",
-    "city": "DAU n",
+    "city": "Daun",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Vulkaneifel"
@@ -799,21 +799,21 @@
   },
   {
     "prefix": "DE",
-    "city": "DE ssau",
+    "city": "Dessau",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Stadt Dessau-Roßlau"
   },
   {
     "prefix": "DEG",
-    "city": "DEG gendorf",
+    "city": "Deggendorf",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Deggendorf"
   },
   {
     "prefix": "DEL",
-    "city": "DEL menhorst",
+    "city": "Delmenhorst",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Stadt Delmenhorst"
@@ -834,28 +834,28 @@
   },
   {
     "prefix": "DI",
-    "city": "DI eburg / 17.12.2012",
+    "city": "Dieburg / 17.12.2012",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Darmstadt-Dieburg ; 01803"
   },
   {
     "prefix": "DIL",
-    "city": "DIL lenburg / 18.03.2014",
+    "city": "Dillenburg / 18.03.2014",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Lahn-Dill-Kreis ; 06201"
   },
   {
     "prefix": "DIN",
-    "city": "DIN slaken / 12.11.2012",
+    "city": "Dinslaken / 12.11.2012",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Wesel ; 01503"
   },
   {
     "prefix": "DIZ",
-    "city": "DI eZ / 03.07.2013",
+    "city": "DieZ / 03.07.2013",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Rhein-Lahn-Kreis ; 03701"
@@ -897,14 +897,14 @@
   },
   {
     "prefix": "DO",
-    "city": "DO rtmund",
+    "city": "Dortmund",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Dortmund"
   },
   {
     "prefix": "DON",
-    "city": "DON auwörth",
+    "city": "Donauwörth",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Donau-Ries"
@@ -925,14 +925,14 @@
   },
   {
     "prefix": "DU",
-    "city": "DU isburg",
+    "city": "Duisburg",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Duisburg"
   },
   {
     "prefix": "DUD",
-    "city": "DUD erstadt / 07.11.2012",
+    "city": "Duderstadt / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Göttingen ohne die Stadt Göttingen ; 01205"
@@ -953,7 +953,7 @@
   },
   {
     "prefix": "DÜW",
-    "city": "DÜ rkheim an derW einstraße",
+    "city": "Dürkheim an derW einstraße",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Bad Dürkheim"
@@ -981,28 +981,28 @@
   },
   {
     "prefix": "EBE",
-    "city": "EBE rsberg",
+    "city": "Ebersberg",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Ebersberg"
   },
   {
     "prefix": "EBN",
-    "city": "EB erN / 18.03.2014",
+    "city": "EberN / 18.03.2014",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Haßberge ; 06101"
   },
   {
     "prefix": "EBS",
-    "city": "EB ermannS tadt / 05.07.2013",
+    "city": "EbermannS tadt / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Bayreuth ; 03808"
   },
   {
     "prefix": "ECK",
-    "city": "ECK ernförde / 07.11.2012",
+    "city": "Eckernförde / 07.11.2012",
     "state": "Schleswig-Holstein",
     "landId": "sh",
     "region": "Kreis Rendsburg-Eckernförde ; 01301"
@@ -1030,7 +1030,7 @@
   },
   {
     "prefix": "EG",
-    "city": "EG genfelden / 05.07.2013",
+    "city": "Eggenfelden / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Rottal-Inn ; 03811"
@@ -1044,35 +1044,35 @@
   },
   {
     "prefix": "EI",
-    "city": "EI chstätt",
+    "city": "Eichstätt",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Eichstätt"
   },
   {
     "prefix": "EIC",
-    "city": "EIC hsfeld",
+    "city": "Eichsfeld",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Eichsfeld"
   },
   {
     "prefix": "EIL",
-    "city": "EI sL eben / 23.11.2012",
+    "city": "EisL eben / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Mansfeld-Südharz ; 01707"
   },
   {
     "prefix": "EIN",
-    "city": "EIN beck / 07.11.2012",
+    "city": "Einbeck / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Northeim ; 01206"
   },
   {
     "prefix": "EIS",
-    "city": "EIS enberg / 23.11.2012",
+    "city": "Eisenberg / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Saale-Holzland-Kreis ; 01604"
@@ -1086,14 +1086,14 @@
   },
   {
     "prefix": "EM",
-    "city": "EM mendingen",
+    "city": "Emmendingen",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Emmendingen"
   },
   {
     "prefix": "EMD",
-    "city": "EMD en",
+    "city": "Emden",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Stadt Emden"
@@ -1107,70 +1107,70 @@
   },
   {
     "prefix": "EN",
-    "city": "EN nepe",
+    "city": "Ennepe",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Ennepe-Ruhr-Kreis"
   },
   {
     "prefix": "ER",
-    "city": "ER langen",
+    "city": "Erlangen",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Erlangen"
   },
   {
     "prefix": "ERB",
-    "city": "ERB ach",
+    "city": "Erbach",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Odenwaldkreis"
   },
   {
     "prefix": "ERH",
-    "city": "ER langen , Höchstadt",
+    "city": "Erlangen , Höchstadt",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Erlangen-Höchstadt"
   },
   {
     "prefix": "ERK",
-    "city": "ERK elenz / 19.08.2013",
+    "city": "Erkelenz / 19.08.2013",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Heinsberg ; 04201"
   },
   {
     "prefix": "ERZ",
-    "city": "ERZ gebirge",
+    "city": "Erzgebirge",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Erzgebirgskreis"
   },
   {
     "prefix": "ES",
-    "city": "ES slingen",
+    "city": "Esslingen",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Esslingen"
   },
   {
     "prefix": "ESB",
-    "city": "ES chenB ach / 05.07.2013",
+    "city": "EschenB ach / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Amberg-Sulzbach ; 03812"
   },
   {
     "prefix": "ESW",
-    "city": "ES chW ege",
+    "city": "EschW ege",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Werra-Meißner-Kreis"
   },
   {
     "prefix": "EU",
-    "city": "EU skirchen",
+    "city": "Euskirchen",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Euskirchen"
@@ -1205,7 +1205,7 @@
   },
   {
     "prefix": "FDB",
-    "city": "Frie DB erg / 05.07.2013",
+    "city": "Frie Dberg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Aichach-Friedberg ; 03816"
@@ -1219,7 +1219,7 @@
   },
   {
     "prefix": "FEU",
-    "city": "FEU chtwangen / 05.07.2013",
+    "city": "Feuchtwangen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Ansbach ; 03817"
@@ -1247,7 +1247,7 @@
   },
   {
     "prefix": "FI",
-    "city": "FI nsterwalde / 12.03.2013",
+    "city": "Finsterwalde / 12.03.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Elbe-Elster ; 02504"
@@ -1261,14 +1261,14 @@
   },
   {
     "prefix": "FL",
-    "city": "FL ensburg",
+    "city": "Flensburg",
     "state": "Schleswig-Holstein",
     "landId": "sh",
     "region": "Stadt Flensburg"
   },
   {
     "prefix": "FLÖ",
-    "city": "FLÖ ha / 07.11.2012",
+    "city": "Flöha / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Mittelsachsen ; 01112"
@@ -1282,42 +1282,42 @@
   },
   {
     "prefix": "FO",
-    "city": "FO rchheim",
+    "city": "Forchheim",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Forchheim"
   },
   {
     "prefix": "FOR",
-    "city": "FOR st / 12.03.2013",
+    "city": "Forst / 12.03.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Spree-Neiße ; 02505"
   },
   {
     "prefix": "FR",
-    "city": "FR eiburg",
+    "city": "Freiburg",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Stadt Freiburg im Breisgau"
   },
   {
     "prefix": "FRG",
-    "city": "FR eyung , Grafenau",
+    "city": "Freyung , Grafenau",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Freyung-Grafenau"
   },
   {
     "prefix": "FRI",
-    "city": "FRI esland",
+    "city": "Friesland",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Friesland"
   },
   {
     "prefix": "FRW",
-    "city": "FR eienW alde / 12.03.2013",
+    "city": "FreienW alde / 12.03.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Märkisch-Oderland ; 02506"
@@ -1359,14 +1359,14 @@
   },
   {
     "prefix": "FÜ",
-    "city": "FÜ rth",
+    "city": "Fürth",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Fürth"
   },
   {
     "prefix": "FÜS",
-    "city": "FÜS sen / 05.07.2013",
+    "city": "Füssen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Ostallgäu ; 03818"
@@ -1380,21 +1380,21 @@
   },
   {
     "prefix": "GA",
-    "city": "GA rdelegen / 23.11.2012",
+    "city": "Gardelegen / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Altmarkkreis Salzwedel ; 01708"
   },
   {
     "prefix": "GAN",
-    "city": "GAN dersheim / 07.11.2012",
+    "city": "Gandersheim / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Northeim ; 01207"
   },
   {
     "prefix": "GAP",
-    "city": "GA rmisch- Partenkirchen",
+    "city": "Garmisch- Partenkirchen",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Garmisch-Partenkirchen"
@@ -1422,28 +1422,28 @@
   },
   {
     "prefix": "GE",
-    "city": "GE lsenkirchen",
+    "city": "Gelsenkirchen",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Gelsenkirchen"
   },
   {
     "prefix": "GEL",
-    "city": "GEL dern / 05.05.2014",
+    "city": "Geldern / 05.05.2014",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Kleve ; 07301"
   },
   {
     "prefix": "GEO",
-    "city": "GE rO lzhofen / 05.07.2013",
+    "city": "GerO lzhofen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Haßberge ; 03819"
   },
   {
     "prefix": "GER",
-    "city": "GER mersheim",
+    "city": "Germersheim",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Germersheim"
@@ -1464,7 +1464,7 @@
   },
   {
     "prefix": "GHA",
-    "city": "Geit HA in / 07.11.2012",
+    "city": "Geit Hain / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Leipzig ; 01115"
@@ -1478,7 +1478,7 @@
   },
   {
     "prefix": "GI",
-    "city": "GI eßen",
+    "city": "Gießen",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Gießen"
@@ -1492,14 +1492,14 @@
   },
   {
     "prefix": "GL",
-    "city": "GL adbach",
+    "city": "Gladbach",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Rheinisch-Bergischer Kreis"
   },
   {
     "prefix": "GLA",
-    "city": "GLA dbeck / 12.11.2012",
+    "city": "Gladbeck / 12.11.2012",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Recklinghausen ; 01504"
@@ -1527,21 +1527,21 @@
   },
   {
     "prefix": "GNT",
-    "city": "Ge NT hin / 23.11.2012",
+    "city": "Ge Nthin / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Jerichower Land ; 01710"
   },
   {
     "prefix": "GOA",
-    "city": "Sankt GOA r / 09.11.2012",
+    "city": "Sankt Goar / 09.11.2012",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Rhein-Hunsrück-Kreis ; 01403"
   },
   {
     "prefix": "GOH",
-    "city": "Sankt GO arsH ausen / 03.07.2013",
+    "city": "Sankt GoarsH ausen / 03.07.2013",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Rhein-Lahn-Kreis ; 03702"
@@ -1562,35 +1562,35 @@
   },
   {
     "prefix": "GRA",
-    "city": "GRA fenau / 05.07.2013",
+    "city": "Grafenau / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Freyung-Grafenau ; 03820"
   },
   {
     "prefix": "GRH",
-    "city": "GR oßenH ain / 07.11.2012",
+    "city": "GroßenH ain / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Meißen ; 01116"
   },
   {
     "prefix": "GRI",
-    "city": "GRI esbach / 05.07.2013",
+    "city": "Griesbach / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Rottal-Inn ; 03821"
   },
   {
     "prefix": "GRM",
-    "city": "GR imM a / 07.11.2012",
+    "city": "GrimM a / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Leipzig ; 01117"
   },
   {
     "prefix": "GRZ",
-    "city": "GR eiZ",
+    "city": "GreiZ",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Greiz"
@@ -1611,21 +1611,21 @@
   },
   {
     "prefix": "GTH",
-    "city": "Go TH a",
+    "city": "Go Tha",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Gotha"
   },
   {
     "prefix": "GUB",
-    "city": "GUB en / 12.03.2013",
+    "city": "Guben / 12.03.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Spree-Neiße ; 02507"
   },
   {
     "prefix": "GUN",
-    "city": "GUN zenhausen / 05.07.2013",
+    "city": "Gunzenhausen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Weißenburg-Gunzenhausen ; 03822"
@@ -1660,14 +1660,14 @@
   },
   {
     "prefix": "GÖ",
-    "city": "GÖ ttingen",
+    "city": "Göttingen",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Göttingen Stadt Göttingen übriger Landkreis"
   },
   {
     "prefix": "GÜ",
-    "city": "GÜ strow / 12.03.2013",
+    "city": "Güstrow / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Rostock ; 02408"
@@ -1681,35 +1681,35 @@
   },
   {
     "prefix": "HA",
-    "city": "HA gen",
+    "city": "Hagen",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Hagen"
   },
   {
     "prefix": "HAB",
-    "city": "HA mmelB urg / 05.07.2013",
+    "city": "HammelB urg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Bad Kissingen ; 03823"
   },
   {
     "prefix": "HAL",
-    "city": "HAL le",
+    "city": "Halle",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Stadt Halle (Saale)"
   },
   {
     "prefix": "HAM",
-    "city": "HAM m",
+    "city": "Hamm",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Hamm"
   },
   {
     "prefix": "HAS",
-    "city": "HAS sfurt",
+    "city": "Hassfurt",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Haßberge"
@@ -1744,7 +1744,7 @@
   },
   {
     "prefix": "HCH",
-    "city": "He CH ingen / 18.02.2013",
+    "city": "He Chingen / 18.02.2013",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Freudenstadt ; 02203"
@@ -1772,49 +1772,49 @@
   },
   {
     "prefix": "HE",
-    "city": "HE lmstedt",
+    "city": "Helmstedt",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Helmstedt"
   },
   {
     "prefix": "HEB",
-    "city": "HE rsB ruck / 05.07.2013",
+    "city": "HersB ruck / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Nürnberger Land ; 03824"
   },
   {
     "prefix": "HEF",
-    "city": "HE rsF eld",
+    "city": "HersF eld",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Hersfeld-Rotenburg"
   },
   {
     "prefix": "HEI",
-    "city": "HEI de",
+    "city": "Heide",
     "state": "Schleswig-Holstein",
     "landId": "sh",
     "region": "Kreis Dithmarschen"
   },
   {
     "prefix": "HEL",
-    "city": "HE ssischerL andtag",
+    "city": "HessischerL andtag",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Hessen, Landesregierung und Landtag"
   },
   {
     "prefix": "HER",
-    "city": "HER ne",
+    "city": "Herne",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Herne"
   },
   {
     "prefix": "HET",
-    "city": "HET tstedt / 23.11.2012",
+    "city": "Hettstedt / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Mansfeld-Südharz ; 01713"
@@ -1863,21 +1863,21 @@
   },
   {
     "prefix": "HI",
-    "city": "HI ldesheim",
+    "city": "Hildesheim",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Hildesheim"
   },
   {
     "prefix": "HIG",
-    "city": "Heil IG enstadt / 23.11.2012",
+    "city": "Heil Igenstadt / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Eichsfeld ; 01605"
   },
   {
     "prefix": "HIP",
-    "city": "HI lP oltstein / 05.07.2013",
+    "city": "HilP oltstein / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Roth ; 03825"
@@ -1905,7 +1905,7 @@
   },
   {
     "prefix": "HMÜ",
-    "city": "Hann. MÜ nden / 07.11.2012",
+    "city": "Hann. Münden / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Göttingen ohne die Stadt Göttingen ; 01208"
@@ -1919,49 +1919,49 @@
   },
   {
     "prefix": "HO",
-    "city": "HO f",
+    "city": "Hof",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Hof"
   },
   {
     "prefix": "HOG",
-    "city": "HO fG eismar / 17.12.2012",
+    "city": "HofG eismar / 17.12.2012",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Kassel ; 01805"
   },
   {
     "prefix": "HOH",
-    "city": "HO fH eim / 18.03.2014",
+    "city": "HofH eim / 18.03.2014",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Haßberge ; 06104"
   },
   {
     "prefix": "HOL",
-    "city": "HOL zminden",
+    "city": "Holzminden",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Holzminden"
   },
   {
     "prefix": "HOM",
-    "city": "HOM burg",
+    "city": "Homburg",
     "state": "Sarre",
     "landId": "saarland",
     "region": "Saarpfalz-Kreis ohne die Stadt St. Ingbert"
   },
   {
     "prefix": "HOR",
-    "city": "HOR b / 22.11.2013",
+    "city": "Horb / 22.11.2013",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Freudenstadt ; 05002"
   },
   {
     "prefix": "HOT",
-    "city": "HO hensT ein / 07.11.2012",
+    "city": "HohensT ein / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Zwickau ; 01119"
@@ -1982,7 +1982,7 @@
   },
   {
     "prefix": "HRO",
-    "city": "Hansestadt RO stock",
+    "city": "Hansestadt Rostock",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Stadt Rostock"
@@ -2003,7 +2003,7 @@
   },
   {
     "prefix": "HST",
-    "city": "Hansestadt ST ralsund",
+    "city": "Hansestadt Stralsund",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Stadt Stralsund ( große kreisangehörige Stadt im Landkreis Vorpommern-Rügen )"
@@ -2031,7 +2031,7 @@
   },
   {
     "prefix": "HWI",
-    "city": "Hansestadt WI smar",
+    "city": "Hansestadt Wismar",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Stadt Wismar ( große kreisangehörige Stadt im Landkreis Nordwestmecklenburg )"
@@ -2059,14 +2059,14 @@
   },
   {
     "prefix": "HÖS",
-    "city": "HÖ chS tadt / 17.11.2014",
+    "city": "HöchS tadt / 17.11.2014",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Erlangen-Höchstadt ; 10201"
   },
   {
     "prefix": "IGB",
-    "city": "In GB ert",
+    "city": "In Gbert",
     "state": "Sarre",
     "landId": "saarland",
     "region": "Stadt St. Ingbert ( Mittelstadt im Saarpfalz-Kreis )"
@@ -2080,21 +2080,21 @@
   },
   {
     "prefix": "IL",
-    "city": "IL menau / 23.11.2012",
+    "city": "Ilmenau / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Ilm-Kreis ; 01606"
   },
   {
     "prefix": "ILL",
-    "city": "ILL ertissen / 05.07.2013",
+    "city": "Illertissen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Neu-Ulm ; 03826"
   },
   {
     "prefix": "IN",
-    "city": "IN golstadt",
+    "city": "Ingolstadt",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Ingolstadt"
@@ -2122,7 +2122,7 @@
   },
   {
     "prefix": "JE",
-    "city": "JE ssen / 23.11.2012",
+    "city": "Jessen / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Wittenberg ; 01716"
@@ -2136,7 +2136,7 @@
   },
   {
     "prefix": "JÜL",
-    "city": "JÜL ich / 12.11.2012",
+    "city": "Jülich / 12.11.2012",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Düren ; 01505"
@@ -2150,7 +2150,7 @@
   },
   {
     "prefix": "KA",
-    "city": "KA rlsruhe",
+    "city": "Karlsruhe",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Stadt Karlsruhe"
@@ -2171,28 +2171,28 @@
   },
   {
     "prefix": "KE",
-    "city": "KE mpten",
+    "city": "Kempten",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Kempten (Allgäu)"
   },
   {
     "prefix": "KEH",
-    "city": "KE lH eim",
+    "city": "KelH eim",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Kelheim"
   },
   {
     "prefix": "KEL",
-    "city": "KE hL / 25.03.2014",
+    "city": "KehL / 25.03.2014",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Ortenaukreis ; 06302"
   },
   {
     "prefix": "KEM",
-    "city": "KEM nath / 05.07.2013",
+    "city": "Kemnath / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Bayreuth ; 03827"
@@ -2220,14 +2220,14 @@
   },
   {
     "prefix": "KI",
-    "city": "KI el",
+    "city": "Kiel",
     "state": "Schleswig-Holstein",
     "landId": "sh",
     "region": "Stadt Kiel"
   },
   {
     "prefix": "KIB",
-    "city": "KI rchheimB olanden",
+    "city": "KirchheimB olanden",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Donnersbergkreis"
@@ -2248,14 +2248,14 @@
   },
   {
     "prefix": "KLE",
-    "city": "KLE ve",
+    "city": "Kleve",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Kleve"
   },
   {
     "prefix": "KLZ",
-    "city": "KL ötZ e / 23.11.2012",
+    "city": "KlötZ e / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Altmarkkreis Salzwedel ; 01717"
@@ -2276,21 +2276,21 @@
   },
   {
     "prefix": "KO",
-    "city": "KO blenz",
+    "city": "Koblenz",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Stadt Koblenz"
   },
   {
     "prefix": "KR",
-    "city": "KR efeld",
+    "city": "Krefeld",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Krefeld"
   },
   {
     "prefix": "KRU",
-    "city": "KRU mbach / 05.07.2013",
+    "city": "Krumbach / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Günzburg ; 03831"
@@ -2311,14 +2311,14 @@
   },
   {
     "prefix": "KU",
-    "city": "KU lmbach",
+    "city": "Kulmbach",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Kulmbach"
   },
   {
     "prefix": "KUS",
-    "city": "KUS el",
+    "city": "Kusel",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Kusel"
@@ -2332,42 +2332,42 @@
   },
   {
     "prefix": "KY",
-    "city": "KY ritz / 12.03.2013",
+    "city": "Kyritz / 12.03.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Ostprignitz-Ruppin ; 02508"
   },
   {
     "prefix": "KYF",
-    "city": "KYF fhäuser",
+    "city": "Kyffhäuser",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Kyffhäuserkreis"
   },
   {
     "prefix": "KÖN",
-    "city": "KÖN igshofen / 05.07.2013",
+    "city": "Königshofen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Rhön-Grabfeld ; 03829"
   },
   {
     "prefix": "KÖT",
-    "city": "KÖT hen / 23.11.2012",
+    "city": "Köthen / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Anhalt-Bitterfeld ; 01718"
   },
   {
     "prefix": "KÖZ",
-    "city": "KÖ tZ ting / 05.07.2013",
+    "city": "KötZ ting / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Cham ; 03830"
   },
   {
     "prefix": "KÜN",
-    "city": "KÜN zelsau",
+    "city": "Künzelsau",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Hohenlohekreis"
@@ -2381,21 +2381,21 @@
   },
   {
     "prefix": "LA",
-    "city": "LA ndshut",
+    "city": "Landshut",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Landshut"
   },
   {
     "prefix": "LAN",
-    "city": "LAN dau / 07.02.2017",
+    "city": "Landau / 07.02.2017",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Dingolfing-Landau ; 23001"
   },
   {
     "prefix": "LAU",
-    "city": "LAU f",
+    "city": "Lauf",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Nürnberger Land"
@@ -2416,7 +2416,7 @@
   },
   {
     "prefix": "LBZ",
-    "city": "Lü BZ / 12.03.2013",
+    "city": "Lübz / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Ludwigslust-Parchim ; 02412"
@@ -2451,28 +2451,28 @@
   },
   {
     "prefix": "LE",
-    "city": "LE mgo / 13.04.2026",
+    "city": "Lemgo / 13.04.2026",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Lippe ; 46002"
   },
   {
     "prefix": "LEO",
-    "city": "LEO nberg / 18.02.2013",
+    "city": "Leonberg / 18.02.2013",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Böblingen ; 02204"
   },
   {
     "prefix": "LER",
-    "city": "LE eR",
+    "city": "LeeR",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Leer"
   },
   {
     "prefix": "LEV",
-    "city": "LEV erkusen",
+    "city": "Leverkusen",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Leverkusen"
@@ -2500,28 +2500,28 @@
   },
   {
     "prefix": "LI",
-    "city": "LI ndau",
+    "city": "Lindau",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Lindau (Bodensee)"
   },
   {
     "prefix": "LIB",
-    "city": "LI eB enwerda / 27.05.2013",
+    "city": "LieB enwerda / 27.05.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Elbe-Elster ; 03201"
   },
   {
     "prefix": "LIF",
-    "city": "LI chtenF els",
+    "city": "LichtenF els",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Lichtenfels"
   },
   {
     "prefix": "LIP",
-    "city": "LIP pe",
+    "city": "Lippe",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Lippe"
@@ -2577,7 +2577,7 @@
   },
   {
     "prefix": "LRO",
-    "city": "Landkreis RO stock",
+    "city": "Landkreis Rostock",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Rostock"
@@ -2605,21 +2605,21 @@
   },
   {
     "prefix": "LU",
-    "city": "LU dwigshafen",
+    "city": "Ludwigshafen",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Stadt Ludwigshafen am Rhein"
   },
   {
     "prefix": "LUK",
-    "city": "LU cK enwalde / 16.12.2024",
+    "city": "LucK enwalde / 16.12.2024",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Teltow-Fläming ; 42002"
   },
   {
     "prefix": "LUP",
-    "city": "LU dwigslust , Parchim",
+    "city": "Ludwigslust , Parchim",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Ludwigslust-Parchim"
@@ -2633,21 +2633,21 @@
   },
   {
     "prefix": "LÖ",
-    "city": "LÖ rrach",
+    "city": "Lörrach",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Lörrach"
   },
   {
     "prefix": "LÖB",
-    "city": "LÖB au / 07.11.2012",
+    "city": "Löbau / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Görlitz ; 01122"
   },
   {
     "prefix": "LÜN",
-    "city": "LÜN en / 12.11.2012",
+    "city": "Lünen / 12.11.2012",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Unna ; 01507"
@@ -2661,35 +2661,35 @@
   },
   {
     "prefix": "MA",
-    "city": "MA nnheim",
+    "city": "Mannheim",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Stadt Mannheim"
   },
   {
     "prefix": "MAB",
-    "city": "MA rienB erg / 07.11.2012",
+    "city": "MarienB erg / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Erzgebirgskreis ; 01123"
   },
   {
     "prefix": "MAI",
-    "city": "MAI nburg / 05.07.2013",
+    "city": "Mainburg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Kelheim ; 03832"
   },
   {
     "prefix": "MAK",
-    "city": "MA rK tredwitz / 05.07.2013",
+    "city": "MarK tredwitz / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Wunsiedel im Fichtelgebirge ; 03833"
   },
   {
     "prefix": "MAL",
-    "city": "MAL lersdorf / 28.04.2014",
+    "city": "Mallersdorf / 28.04.2014",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Landshut ; 08203"
@@ -2717,28 +2717,28 @@
   },
   {
     "prefix": "ME",
-    "city": "ME ttmann",
+    "city": "Mettmann",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Mettmann"
   },
   {
     "prefix": "MED",
-    "city": "ME lD orf / 25.02.2015",
+    "city": "MelD orf / 25.02.2015",
     "state": "Schleswig-Holstein",
     "landId": "sh",
     "region": "Kreis Dithmarschen ; 13201"
   },
   {
     "prefix": "MEG",
-    "city": "ME lsunG en / 13.02.2015",
+    "city": "MelsunG en / 13.02.2015",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Schwalm-Eder-Kreis ; 13102"
   },
   {
     "prefix": "MEI",
-    "city": "MEI ßen",
+    "city": "Meißen",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Meißen"
@@ -2752,21 +2752,21 @@
   },
   {
     "prefix": "MEL",
-    "city": "MEL le / 27.03.2018",
+    "city": "Melle / 27.03.2018",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Osnabrück ; 27302"
   },
   {
     "prefix": "MER",
-    "city": "MER seburg / 23.11.2012",
+    "city": "Merseburg / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Saalekreis ; 01719"
   },
   {
     "prefix": "MET",
-    "city": "ME llrichstadT / 05.07.2013",
+    "city": "MellrichstadT / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Rhön-Grabfeld ; 03834"
@@ -2801,21 +2801,21 @@
   },
   {
     "prefix": "MHL",
-    "city": "Mü HL hausen / 23.11.2012",
+    "city": "Mü Hlhausen / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Unstrut-Hainich-Kreis ; 01610"
   },
   {
     "prefix": "MI",
-    "city": "MI nden",
+    "city": "Minden",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Minden-Lübbecke"
   },
   {
     "prefix": "MIL",
-    "city": "MIL tenberg",
+    "city": "Miltenberg",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Miltenberg"
@@ -2857,7 +2857,7 @@
   },
   {
     "prefix": "MO",
-    "city": "MO ers / 12.11.2012",
+    "city": "Moers / 12.11.2012",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Wesel ; 01508"
@@ -2878,14 +2878,14 @@
   },
   {
     "prefix": "MON",
-    "city": "MON schau / 27.05.2013",
+    "city": "Monschau / 27.05.2013",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Städteregion Aachen ; 03301"
   },
   {
     "prefix": "MOS",
-    "city": "MOS bach",
+    "city": "Mosbach",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Neckar-Odenwald-Kreis"
@@ -2913,7 +2913,7 @@
   },
   {
     "prefix": "MSE",
-    "city": "Mecklenburgische SE enplatte",
+    "city": "Mecklenburgische Seenplatte",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg"
@@ -2927,14 +2927,14 @@
   },
   {
     "prefix": "MSP",
-    "city": "Main , SP essart",
+    "city": "Main , Spessart",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Main-Spessart"
   },
   {
     "prefix": "MST",
-    "city": "Mecklenburg- ST relitz / 12.03.2013",
+    "city": "Mecklenburg- Strelitz / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02415"
@@ -2962,7 +2962,7 @@
   },
   {
     "prefix": "MUC",
-    "city": "MU enC hen",
+    "city": "MuenC hen",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt München"
@@ -3011,28 +3011,28 @@
   },
   {
     "prefix": "MÜ",
-    "city": "MÜ hldorf",
+    "city": "Mühldorf",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Mühldorf am Inn"
   },
   {
     "prefix": "MÜB",
-    "city": "MÜ nchB erg / 05.07.2013",
+    "city": "MünchB erg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Bayreuth ; 03836"
   },
   {
     "prefix": "MÜL",
-    "city": "MÜL lheim / 05.06.2023",
+    "city": "Müllheim / 05.06.2023",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Breisgau-Hochschwarzwald ; 38002"
   },
   {
     "prefix": "MÜR",
-    "city": "MÜR itz / 12.03.2013",
+    "city": "Müritz / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg ; 02416"
@@ -3046,21 +3046,21 @@
   },
   {
     "prefix": "NAB",
-    "city": "NAB burg / 05.07.2013",
+    "city": "Nabburg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Amberg-Sulzbach ; 03838"
   },
   {
     "prefix": "NAI",
-    "city": "NAI la / 28.04.2014",
+    "city": "Naila / 28.04.2014",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Hof ; 08206"
   },
   {
     "prefix": "NAU",
-    "city": "NAU en / 19.11.2015",
+    "city": "Nauen / 19.11.2015",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Havelland ; 17001"
@@ -3081,63 +3081,63 @@
   },
   {
     "prefix": "NDH",
-    "city": "Nor DH ausen",
+    "city": "Nor Dhausen",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Nordhausen"
   },
   {
     "prefix": "NE",
-    "city": "NE uss",
+    "city": "Neuss",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Rhein-Kreis Neuss"
   },
   {
     "prefix": "NEA",
-    "city": "NE ustadt an derA isch",
+    "city": "Neustadt an derA isch",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Neustadt an der Aisch-Bad Windsheim"
   },
   {
     "prefix": "NEB",
-    "city": "NEB ra / 23.11.2012",
+    "city": "Nebra / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Burgenlandkreis ; 01722"
   },
   {
     "prefix": "NEC",
-    "city": "NE ustadt beiC oburg / 05.07.2013",
+    "city": "Neustadt beiC oburg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Coburg und Landkreis Coburg (→ Zweckverband Zulassungsstelle Coburg ) ; 03840"
   },
   {
     "prefix": "NEN",
-    "city": "NE uN burg / 05.07.2013",
+    "city": "NeuN burg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Schwandorf ; 03841"
   },
   {
     "prefix": "NES",
-    "city": "NE ustadt an derS aale",
+    "city": "Neustadt an derS aale",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Rhön-Grabfeld"
   },
   {
     "prefix": "NEU",
-    "city": "NEU stadt / 05.06.2023",
+    "city": "Neustadt / 05.06.2023",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Breisgau-Hochschwarzwald ; 38001"
   },
   {
     "prefix": "NEW",
-    "city": "NE ustadt an derW aldnaab",
+    "city": "Neustadt an derW aldnaab",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Neustadt an der Waldnaab"
@@ -3158,7 +3158,7 @@
   },
   {
     "prefix": "NI",
-    "city": "NI enburg",
+    "city": "Nienburg",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Nienburg/Weser"
@@ -3186,7 +3186,7 @@
   },
   {
     "prefix": "NMB",
-    "city": "Nau MB urg / 23.11.2012",
+    "city": "Nau Mburg / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Burgenlandkreis ; 01723"
@@ -3200,7 +3200,7 @@
   },
   {
     "prefix": "NOH",
-    "city": "NO rdH orn",
+    "city": "NordH orn",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Grafschaft Bentheim"
@@ -3214,14 +3214,14 @@
   },
   {
     "prefix": "NOM",
-    "city": "NO rtheiM",
+    "city": "NortheiM",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Northeim"
   },
   {
     "prefix": "NOR",
-    "city": "NOR den / 07.11.2012",
+    "city": "Norden / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Aurich ; 01209"
@@ -3298,7 +3298,7 @@
   },
   {
     "prefix": "NÖ",
-    "city": "NÖ rdlingen / 05.07.2013",
+    "city": "Nördlingen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Donau-Ries ; 03842"
@@ -3312,21 +3312,21 @@
   },
   {
     "prefix": "OAL",
-    "city": "Ost AL lgäu",
+    "city": "Ost Allgäu",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Ostallgäu"
   },
   {
     "prefix": "OB",
-    "city": "OB erhausen",
+    "city": "Oberhausen",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Oberhausen"
   },
   {
     "prefix": "OBB",
-    "city": "OB ernB urg / 15.11.2017",
+    "city": "ObernB urg / 15.11.2017",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Miltenberg ; 25001"
@@ -3347,7 +3347,7 @@
   },
   {
     "prefix": "OCH",
-    "city": "OCH senfurt / 05.07.2013",
+    "city": "Ochsenfurt / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Würzburg ; 03843"
@@ -3368,7 +3368,7 @@
   },
   {
     "prefix": "OF",
-    "city": "OF fenbach",
+    "city": "Offenbach",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Offenbach und Stadt Offenbach am Main"
@@ -3389,7 +3389,7 @@
   },
   {
     "prefix": "OHA",
-    "city": "Osterode am HA rz / 17.05.2016",
+    "city": "Osterode am Harz / 17.05.2016",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Göttingen ohne die Stadt Göttingen ; 19201"
@@ -3417,14 +3417,14 @@
   },
   {
     "prefix": "OL",
-    "city": "OL denburg",
+    "city": "Oldenburg",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Stadt Oldenburg"
   },
   {
     "prefix": "OP",
-    "city": "OP laden / 11.05.2015",
+    "city": "Opladen / 11.05.2015",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Leverkusen ; 14001"
@@ -3438,7 +3438,7 @@
   },
   {
     "prefix": "OS",
-    "city": "OS nabrück",
+    "city": "Osnabrück",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Stadt Osnabrück"
@@ -3452,14 +3452,14 @@
   },
   {
     "prefix": "OTW",
-    "city": "OT tW eiler / 21.07.2021",
+    "city": "OttW eiler / 21.07.2021",
     "state": "Sarre",
     "landId": "saarland",
     "region": "Landkreis Neunkirchen ; 36001"
   },
   {
     "prefix": "OVI",
-    "city": "Ober VI echtach / 05.07.2013",
+    "city": "Ober Viechtach / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Schwandorf ; 03844"
@@ -3494,14 +3494,14 @@
   },
   {
     "prefix": "PA",
-    "city": "PA ssau",
+    "city": "Passau",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Passau"
   },
   {
     "prefix": "PAF",
-    "city": "Pf AF fenhofen",
+    "city": "Pf Affenhofen",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Pfaffenhofen an der Ilm"
@@ -3515,7 +3515,7 @@
   },
   {
     "prefix": "PAR",
-    "city": "PAR sberg / 05.07.2013",
+    "city": "Parsberg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Kelheim ; 03845"
@@ -3529,56 +3529,56 @@
   },
   {
     "prefix": "PCH",
-    "city": "Par CH im / 12.03.2013",
+    "city": "Par Chim / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Ludwigslust-Parchim ; 02420"
   },
   {
     "prefix": "PE",
-    "city": "PE ine",
+    "city": "Peine",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Peine"
   },
   {
     "prefix": "PEG",
-    "city": "PEG nitz / 05.07.2013",
+    "city": "Pegnitz / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Bayreuth ; 03847"
   },
   {
     "prefix": "PF",
-    "city": "PF orzheim",
+    "city": "Pforzheim",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Stadt Pforzheim"
   },
   {
     "prefix": "PI",
-    "city": "PI nneberg",
+    "city": "Pinneberg",
     "state": "Schleswig-Holstein",
     "landId": "sh",
     "region": "Kreis Pinneberg"
   },
   {
     "prefix": "PIR",
-    "city": "PIR na",
+    "city": "Pirna",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Sächsische Schweiz-Osterzgebirge"
   },
   {
     "prefix": "PL",
-    "city": "PL auen / 07.11.2012",
+    "city": "Plauen / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Vogtlandkreis ; 01131"
   },
   {
     "prefix": "PLÖ",
-    "city": "PLÖ n",
+    "city": "Plön",
     "state": "Schleswig-Holstein",
     "landId": "sh",
     "region": "Kreis Plön"
@@ -3599,14 +3599,14 @@
   },
   {
     "prefix": "PR",
-    "city": "PR ignitz",
+    "city": "Prignitz",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Prignitz"
   },
   {
     "prefix": "PRÜ",
-    "city": "PRÜ m / 09.11.2012",
+    "city": "Prüm / 09.11.2012",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Eifelkreis Bitburg-Prüm ; 01404"
@@ -3655,7 +3655,7 @@
   },
   {
     "prefix": "RA",
-    "city": "RA statt",
+    "city": "Rastatt",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Rastatt"
@@ -3683,28 +3683,28 @@
   },
   {
     "prefix": "RE",
-    "city": "RE cklinghausen",
+    "city": "Recklinghausen",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Recklinghausen"
   },
   {
     "prefix": "REG",
-    "city": "REG en",
+    "city": "Regen",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Regen"
   },
   {
     "prefix": "REH",
-    "city": "REH au / 05.07.2013",
+    "city": "Rehau / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Hof ; 03850"
   },
   {
     "prefix": "REI",
-    "city": "REI chenhall / 29.08.2016",
+    "city": "Reichenhall / 29.08.2016",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Berchtesgadener Land ; 20003"
@@ -3725,21 +3725,21 @@
   },
   {
     "prefix": "RI",
-    "city": "RI nteln / 07.11.2012",
+    "city": "Rinteln / 07.11.2012",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Schaumburg ; 01210"
   },
   {
     "prefix": "RID",
-    "city": "RI eD enburg / 05.07.2013",
+    "city": "RieD enburg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Kelheim ; 03851"
   },
   {
     "prefix": "RIE",
-    "city": "RIE sa / 07.11.2012",
+    "city": "Riesa / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Meißen ; 01134"
@@ -3767,49 +3767,49 @@
   },
   {
     "prefix": "RO",
-    "city": "RO senheim",
+    "city": "Rosenheim",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Rosenheim"
   },
   {
     "prefix": "ROD",
-    "city": "ROD ing / 05.07.2013",
+    "city": "Roding / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Cham ; 03852"
   },
   {
     "prefix": "ROF",
-    "city": "RO tenburg an derF ulda / 03.07.2013",
+    "city": "Rotenburg an derF ulda / 03.07.2013",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Hersfeld-Rotenburg ; 03501"
   },
   {
     "prefix": "ROK",
-    "city": "RO cK enhausen / 03.07.2013",
+    "city": "RocK enhausen / 03.07.2013",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Donnersbergkreis ; 03703"
   },
   {
     "prefix": "ROL",
-    "city": "RO ttenburg an derL aaber / 05.07.2013",
+    "city": "Rottenburg an derL aaber / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Kelheim ; 03854"
   },
   {
     "prefix": "ROS",
-    "city": "ROS tock / 12.03.2013",
+    "city": "Rostock / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Rostock ; 02424"
   },
   {
     "prefix": "ROT",
-    "city": "RO thenburg ob derT auber / 05.07.2013",
+    "city": "Rothenburg ob derT auber / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Ansbach ; 03855"
@@ -3844,7 +3844,7 @@
   },
   {
     "prefix": "RSL",
-    "city": "Ros SL au / 23.11.2012",
+    "city": "Ros Slau / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Stadt Dessau-Roßlau ; 01729"
@@ -3858,7 +3858,7 @@
   },
   {
     "prefix": "RU",
-    "city": "RU dolstadt / 23.11.2012",
+    "city": "Rudolstadt / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Saalfeld-Rudolstadt ; 01613"
@@ -3886,14 +3886,14 @@
   },
   {
     "prefix": "RÜD",
-    "city": "RÜD esheim",
+    "city": "Rüdesheim",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Rheingau-Taunus-Kreis"
   },
   {
     "prefix": "RÜG",
-    "city": "RÜG en / 12.03.2013",
+    "city": "Rügen / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund ; 02425"
@@ -3907,7 +3907,7 @@
   },
   {
     "prefix": "SAB",
-    "city": "SA arB urg / 09.11.2012",
+    "city": "SaarB urg / 09.11.2012",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Trier-Saarburg ; 01405"
@@ -3921,7 +3921,7 @@
   },
   {
     "prefix": "SAL",
-    "city": "SA arländischerL andtag",
+    "city": "SaarländischerL andtag",
     "state": "Sarre",
     "landId": "saarland",
     "region": "Saarland , Landesregierung, Landtag und Polizei"
@@ -3935,7 +3935,7 @@
   },
   {
     "prefix": "SAW",
-    "city": "SA lzW edel",
+    "city": "SalzW edel",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Altmarkkreis Salzwedel"
@@ -3963,14 +3963,14 @@
   },
   {
     "prefix": "SC",
-    "city": "SC hwabach",
+    "city": "Schwabach",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Schwabach"
   },
   {
     "prefix": "SCZ",
-    "city": "SC hleiZ / 23.11.2012",
+    "city": "SchleiZ / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Saale-Orla-Kreis ; 01614"
@@ -3991,28 +3991,28 @@
   },
   {
     "prefix": "SDT",
-    "city": "Schwe DT / 01.04.2014",
+    "city": "Schwedt / 01.04.2014",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Uckermark ; 06403"
   },
   {
     "prefix": "SE",
-    "city": "SE geberg",
+    "city": "Segeberg",
     "state": "Schleswig-Holstein",
     "landId": "sh",
     "region": "Kreis Segeberg"
   },
   {
     "prefix": "SEB",
-    "city": "SEB nitz / 07.11.2012",
+    "city": "Sebnitz / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Sächsische Schweiz-Osterzgebirge ; 01136"
   },
   {
     "prefix": "SEE",
-    "city": "SEE low / 12.03.2013",
+    "city": "Seelow / 12.03.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Märkisch-Oderland ; 02510"
@@ -4026,7 +4026,7 @@
   },
   {
     "prefix": "SEL",
-    "city": "SEL b / 05.07.2013",
+    "city": "Selb / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Wunsiedel im Fichtelgebirge ; 03859"
@@ -4068,7 +4068,7 @@
   },
   {
     "prefix": "SHA",
-    "city": "Schwäbisch HA ll",
+    "city": "Schwäbisch Hall",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Schwäbisch Hall"
@@ -4089,28 +4089,28 @@
   },
   {
     "prefix": "SHL",
-    "city": "Su HL",
+    "city": "Suhl",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Stadt Suhl"
   },
   {
     "prefix": "SI",
-    "city": "SI egen",
+    "city": "Siegen",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Siegen-Wittgenstein"
   },
   {
     "prefix": "SIG",
-    "city": "SIG maringen",
+    "city": "Sigmaringen",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Sigmaringen"
   },
   {
     "prefix": "SIM",
-    "city": "SIM mern",
+    "city": "Simmern",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Rhein-Hunsrück-Kreis"
@@ -4131,21 +4131,21 @@
   },
   {
     "prefix": "SLE",
-    "city": "Sch LE iden / 18.02.2013",
+    "city": "Sch Leiden / 18.02.2013",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Düren ; 02301"
   },
   {
     "prefix": "SLF",
-    "city": "Saa LF eld",
+    "city": "Saa Lfeld",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Saalfeld-Rudolstadt"
   },
   {
     "prefix": "SLG",
-    "city": "Sau LG au / 09.12.2019",
+    "city": "Sau Lgau / 09.12.2019",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Ravensburg ; 31002"
@@ -4159,7 +4159,7 @@
   },
   {
     "prefix": "SLN",
-    "city": "Schmöl LN / 23.11.2012",
+    "city": "Schmölln / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Altenburger Land ; 01616"
@@ -4173,14 +4173,14 @@
   },
   {
     "prefix": "SLZ",
-    "city": "Sa LZ ungen / 23.11.2012",
+    "city": "Sa Lzungen / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Wartburgkreis ; 01617"
   },
   {
     "prefix": "SLÜ",
-    "city": "Sch LÜ chtern / 17.12.2012",
+    "city": "Sch Lüchtern / 17.12.2012",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Main-Kinzig-Kreis ; 01806"
@@ -4194,7 +4194,7 @@
   },
   {
     "prefix": "SMÜ",
-    "city": "Schwab MÜ nchen / 15.12.2016",
+    "city": "Schwab München / 15.12.2016",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Augsburg ; 22001"
@@ -4215,14 +4215,14 @@
   },
   {
     "prefix": "SO",
-    "city": "SO est",
+    "city": "Soest",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Soest"
   },
   {
     "prefix": "SOB",
-    "city": "Schr OB enhausen / 05.07.2013",
+    "city": "Schr Obenhausen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Neuburg-Schrobenhausen ; 03860"
@@ -4243,28 +4243,28 @@
   },
   {
     "prefix": "SON",
-    "city": "SON neberg",
+    "city": "Sonneberg",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Sonneberg"
   },
   {
     "prefix": "SP",
-    "city": "SP eyer",
+    "city": "Speyer",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Stadt Speyer"
   },
   {
     "prefix": "SPB",
-    "city": "SP remB erg / 12.03.2013",
+    "city": "SpremB erg / 12.03.2013",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Spree-Neiße ; 02512"
   },
   {
     "prefix": "SPN",
-    "city": "SP ree , Neiße",
+    "city": "Spree , Neiße",
     "state": "Brandebourg",
     "landId": "brandenburg",
     "region": "Landkreis Spree-Neiße"
@@ -4285,56 +4285,56 @@
   },
   {
     "prefix": "SRO",
-    "city": "Stadt RO da / 23.11.2012",
+    "city": "Stadt Roda / 23.11.2012",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Saale-Holzland-Kreis ; 01618"
   },
   {
     "prefix": "ST",
-    "city": "ST einfurt",
+    "city": "Steinfurt",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Steinfurt"
   },
   {
     "prefix": "STA",
-    "city": "STA rnberg",
+    "city": "Starnberg",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Starnberg"
   },
   {
     "prefix": "STB",
-    "city": "ST ernB erg / 03.07.2013",
+    "city": "SternB erg / 03.07.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Ludwigslust-Parchim ; 03604"
   },
   {
     "prefix": "STD",
-    "city": "ST aD e",
+    "city": "StaD e",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Stade"
   },
   {
     "prefix": "STE",
-    "city": "ST affelstE in / 05.07.2013",
+    "city": "StaffelstE in / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Lichtenfels ; 03862"
   },
   {
     "prefix": "STL",
-    "city": "ST olL berg / 07.11.2012",
+    "city": "StolL berg / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Erzgebirgskreis ; 01137"
   },
   {
     "prefix": "STO",
-    "city": "STO ckach / 17.12.2020",
+    "city": "Stockach / 17.12.2020",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Konstanz ; 32001"
@@ -4348,7 +4348,7 @@
   },
   {
     "prefix": "SUL",
-    "city": "SUL zbach-Rosenberg / 05.07.2013",
+    "city": "Sulzbach-Rosenberg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Amberg-Sulzbach ; 03863"
@@ -4362,14 +4362,14 @@
   },
   {
     "prefix": "SWA",
-    "city": "Sch WA lbach / 23.07.2013",
+    "city": "Sch Walbach / 23.07.2013",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Rheingau-Taunus-Kreis ; 03901"
   },
   {
     "prefix": "SY",
-    "city": "SY ke / 09.03.2018",
+    "city": "Syke / 09.03.2018",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Diepholz ; 27101"
@@ -4390,21 +4390,21 @@
   },
   {
     "prefix": "SÄK",
-    "city": "SÄ cK ingen / 08.02.2021",
+    "city": "SäcK ingen / 08.02.2021",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Waldshut ; 33001"
   },
   {
     "prefix": "SÖM",
-    "city": "SÖM merda",
+    "city": "Sömmerda",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Landkreis Sömmerda"
   },
   {
     "prefix": "SÜW",
-    "city": "SÜ dlicheW einstraße",
+    "city": "SüdlicheW einstraße",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Südliche Weinstraße"
@@ -4425,14 +4425,14 @@
   },
   {
     "prefix": "TE",
-    "city": "TE cklenburg / 07.06.2013",
+    "city": "Tecklenburg / 07.06.2013",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Steinfurt ; 03402"
   },
   {
     "prefix": "TET",
-    "city": "TET erow / 12.03.2013",
+    "city": "Teterow / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Rostock ; 02426"
@@ -4453,7 +4453,7 @@
   },
   {
     "prefix": "THL",
-    "city": "TH üringerL andtag",
+    "city": "ThüringerL andtag",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Thüringen , Landesregierung, Landtag und Polizei"
@@ -4467,7 +4467,7 @@
   },
   {
     "prefix": "TIR",
-    "city": "TIR schenreuth",
+    "city": "Tirschenreuth",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Tirschenreuth"
@@ -4488,7 +4488,7 @@
   },
   {
     "prefix": "TR",
-    "city": "TR ier",
+    "city": "Trier",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Trier-Saarburg und Stadt Trier"
@@ -4509,35 +4509,35 @@
   },
   {
     "prefix": "TUT",
-    "city": "TUT tlingen",
+    "city": "Tuttlingen",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Tuttlingen"
   },
   {
     "prefix": "TÖL",
-    "city": "TÖL z",
+    "city": "Tölz",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Bad Tölz-Wolfratshausen"
   },
   {
     "prefix": "TÜ",
-    "city": "TÜ bingen",
+    "city": "Tübingen",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Tübingen"
   },
   {
     "prefix": "UE",
-    "city": "UE lzen",
+    "city": "Uelzen",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Uelzen"
   },
   {
     "prefix": "UEM",
-    "city": "UE ckerM ünde / 12.03.2013",
+    "city": "UeckerM ünde / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald ; 02427"
@@ -4551,7 +4551,7 @@
   },
   {
     "prefix": "UFF",
-    "city": "UFF enheim / 05.07.2013",
+    "city": "Uffenheim / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Neustadt an der Aisch-Bad Windsheim ; 03864"
@@ -4565,7 +4565,7 @@
   },
   {
     "prefix": "UL",
-    "city": "UL m",
+    "city": "Ulm",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Stadt Ulm"
@@ -4579,14 +4579,14 @@
   },
   {
     "prefix": "UN",
-    "city": "UN na",
+    "city": "Unna",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Unna"
   },
   {
     "prefix": "USI",
-    "city": "USI ngen / 17.12.2012",
+    "city": "Usingen / 17.12.2012",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Hochtaunuskreis ; 01807"
@@ -4607,7 +4607,7 @@
   },
   {
     "prefix": "VAI",
-    "city": "VAI hingen / 17.06.2014",
+    "city": "Vaihingen / 17.06.2014",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Ludwigsburg ; 08101"
@@ -4621,14 +4621,14 @@
   },
   {
     "prefix": "VEC",
-    "city": "VEC hta",
+    "city": "Vechta",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Vechta"
   },
   {
     "prefix": "VER",
-    "city": "VER den",
+    "city": "Verden",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Verden"
@@ -4642,21 +4642,21 @@
   },
   {
     "prefix": "VIB",
-    "city": "VI lsB iburg / 05.07.2013",
+    "city": "VilsB iburg / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Landshut ; 03865"
   },
   {
     "prefix": "VIE",
-    "city": "VIE rsen",
+    "city": "Viersen",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Viersen"
   },
   {
     "prefix": "VIT",
-    "city": "VI echT ach / 04.01.2018",
+    "city": "ViechT ach / 04.01.2018",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Regen ; 26101"
@@ -4670,7 +4670,7 @@
   },
   {
     "prefix": "VOH",
-    "city": "VOH enstrauß / 05.07.2013",
+    "city": "Vohenstrauß / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Neustadt an der Waldnaab ; 03866"
@@ -4698,42 +4698,42 @@
   },
   {
     "prefix": "WA",
-    "city": "WA ldeck / 06.08.2013",
+    "city": "Waldeck / 06.08.2013",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Waldeck-Frankenberg ; 04102"
   },
   {
     "prefix": "WAF",
-    "city": "WA rendorF",
+    "city": "WarendorF",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Warendorf"
   },
   {
     "prefix": "WAK",
-    "city": "WA rtburgK reis",
+    "city": "WartburgK reis",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Wartburgkreis"
   },
   {
     "prefix": "WAN",
-    "city": "WAN ne / 12.11.2012",
+    "city": "Wanne / 12.11.2012",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Herne ; 01509"
   },
   {
     "prefix": "WAR",
-    "city": "WAR burg / 28.10.2019",
+    "city": "Warburg / 28.10.2019",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Höxter ; 29001"
   },
   {
     "prefix": "WAT",
-    "city": "WAT tenscheid / 12.11.2012",
+    "city": "Wattenscheid / 12.11.2012",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Stadt Bochum ; 01510"
@@ -4754,42 +4754,42 @@
   },
   {
     "prefix": "WDA",
-    "city": "Wer DA u / 07.11.2012",
+    "city": "Wer Dau / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Zwickau ; 01141"
   },
   {
     "prefix": "WE",
-    "city": "WE imar",
+    "city": "Weimar",
     "state": "Thuringe",
     "landId": "thueringen",
     "region": "Stadt Weimar"
   },
   {
     "prefix": "WEL",
-    "city": "WE iL burg / 17.12.2012",
+    "city": "WeiL burg / 17.12.2012",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Limburg-Weilburg ; 01808"
   },
   {
     "prefix": "WEN",
-    "city": "WE ideN",
+    "city": "WeideN",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Weiden in der Oberpfalz"
   },
   {
     "prefix": "WER",
-    "city": "WER tingen / 05.07.2013",
+    "city": "Wertingen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Augsburg ; 03867"
   },
   {
     "prefix": "WES",
-    "city": "WES el",
+    "city": "Wesel",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Kreis Wesel"
@@ -4817,35 +4817,35 @@
   },
   {
     "prefix": "WI",
-    "city": "WI esbaden",
+    "city": "Wiesbaden",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Stadt Wiesbaden"
   },
   {
     "prefix": "WIL",
-    "city": "WI ttL ich",
+    "city": "WittL ich",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Bernkastel-Wittlich"
   },
   {
     "prefix": "WIS",
-    "city": "WIS mar / 12.03.2013",
+    "city": "Wismar / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar ; 02429"
   },
   {
     "prefix": "WIT",
-    "city": "WIT ten / 12.11.2012",
+    "city": "Witten / 12.11.2012",
     "state": "Rhénanie-du-Nord-Westphalie",
     "landId": "nrw",
     "region": "Ennepe-Ruhr-Kreis ; 01511"
   },
   {
     "prefix": "WIZ",
-    "city": "WI tZ enhausen / 23.07.2013",
+    "city": "WitZ enhausen / 23.07.2013",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Werra-Meißner-Kreis ; 03902"
@@ -4866,7 +4866,7 @@
   },
   {
     "prefix": "WLG",
-    "city": "Wo LG ast / 12.03.2013",
+    "city": "Wo Lgast / 12.03.2013",
     "state": "Mecklembourg-Poméranie-Occidentale",
     "landId": "mv",
     "region": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald ; 02430"
@@ -4894,49 +4894,49 @@
   },
   {
     "prefix": "WND",
-    "city": "We ND el",
+    "city": "We Ndel",
     "state": "Sarre",
     "landId": "saarland",
     "region": "Landkreis St. Wendel"
   },
   {
     "prefix": "WO",
-    "city": "WO rms",
+    "city": "Worms",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Stadt Worms"
   },
   {
     "prefix": "WOB",
-    "city": "WO lfsB urg",
+    "city": "WolfsB urg",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Stadt Wolfsburg"
   },
   {
     "prefix": "WOH",
-    "city": "WO lfH agen / 17.12.2012",
+    "city": "WolfH agen / 17.12.2012",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Landkreis Kassel ; 01809"
   },
   {
     "prefix": "WOL",
-    "city": "WOL fach / 25.03.2014",
+    "city": "Wolfach / 25.03.2014",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Landkreis Freudenstadt ; 06303"
   },
   {
     "prefix": "WOR",
-    "city": "WO lfR atshausen / 05.07.2013",
+    "city": "WolfR atshausen / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Bad Tölz-Wolfratshausen ; 03868"
   },
   {
     "prefix": "WOS",
-    "city": "WO lfS tein / 05.07.2013",
+    "city": "WolfS tein / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Freyung-Grafenau ; 03871"
@@ -4971,14 +4971,14 @@
   },
   {
     "prefix": "WST",
-    "city": "Wester ST ede",
+    "city": "Wester Stede",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Ammerland"
   },
   {
     "prefix": "WSW",
-    "city": "Weis SW asser / 07.11.2012",
+    "city": "Weis Swasser / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Görlitz ; 01142"
@@ -4992,14 +4992,14 @@
   },
   {
     "prefix": "WTL",
-    "city": "Wit TL age / 27.03.2018",
+    "city": "Wit Tlage / 27.03.2018",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Osnabrück ; 27303"
   },
   {
     "prefix": "WTM",
-    "city": "Wit TM und",
+    "city": "Wit Tmund",
     "state": "Basse-Saxe",
     "landId": "niedersachsen",
     "region": "Landkreis Wittmund"
@@ -5013,14 +5013,14 @@
   },
   {
     "prefix": "WUN",
-    "city": "WUN siedel",
+    "city": "Wunsiedel",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Landkreis Wunsiedel im Fichtelgebirge"
   },
   {
     "prefix": "WUR",
-    "city": "WUR zen / 07.11.2012",
+    "city": "Wurzen / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Leipzig ; 01143"
@@ -5041,21 +5041,21 @@
   },
   {
     "prefix": "WZL",
-    "city": "Wan ZL eben / 23.11.2012",
+    "city": "Wan Zleben / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Börde ; 01736"
   },
   {
     "prefix": "WÜ",
-    "city": "WÜ rzburg",
+    "city": "Würzburg",
     "state": "Bavière",
     "landId": "bayern",
     "region": "Stadt Würzburg"
   },
   {
     "prefix": "WÜM",
-    "city": "Landkreis Cham (W ald MÜ nchen (mit einem Buchstabendreher)) / 05.07.2013",
+    "city": "Landkreis Cham (Wald München (mit einem Buchstabendreher)) / 05.07.2013",
     "state": "Bavière",
     "landId": "bayern",
     "region": "03873"
@@ -5083,28 +5083,28 @@
   },
   {
     "prefix": "ZE",
-    "city": "ZE rbst / 23.11.2012",
+    "city": "Zerbst / 23.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Anhalt-Bitterfeld ; 01737"
   },
   {
     "prefix": "ZEL",
-    "city": "ZEL l / 09.11.2012",
+    "city": "Zell / 09.11.2012",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Landkreis Cochem-Zell ; 01406"
   },
   {
     "prefix": "ZI",
-    "city": "ZI ttau / 07.11.2012",
+    "city": "Zittau / 07.11.2012",
     "state": "Saxe",
     "landId": "sachsen",
     "region": "Landkreis Görlitz ; 01144"
   },
   {
     "prefix": "ZIG",
-    "city": "ZI eG enhain / 13.02.2015",
+    "city": "ZieG enhain / 13.02.2015",
     "state": "Hesse",
     "landId": "hessen",
     "region": "Schwalm-Eder-Kreis ; 13103"
@@ -5132,7 +5132,7 @@
   },
   {
     "prefix": "ZW",
-    "city": "ZW eibrücken / 16.01.2015",
+    "city": "Zweibrücken / 16.01.2015",
     "state": "Rhénanie-Palatinat",
     "landId": "rlp",
     "region": "Stadt Zweibrücken ; 11201"
@@ -5146,14 +5146,14 @@
   },
   {
     "prefix": "ÖHR",
-    "city": "ÖHR ingen / 09.02.2015",
+    "city": "Öhringen / 09.02.2015",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Hohenlohekreis ; 12001"
   },
   {
     "prefix": "ÜB",
-    "city": "ÜB erlingen / 05.11.2019",
+    "city": "Überlingen / 05.11.2019",
     "state": "Bade-Wurtemberg",
     "landId": "bw",
     "region": "Bodenseekreis ; 30002"
