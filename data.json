@@ -1344,6 +1344,13 @@
     "landId": "nrw"
   },
   {
+    "prefix": "MED",
+    "city": "Meldorf",
+    "state": "Schleswig-Holstein",
+    "landId": "sh",
+    "region": "Arrondissement de Dithmarse"
+  },
+  {
     "prefix": "MG",
     "city": "Mönchengladbach",
     "state": "Rhénanie-du-Nord-Westphalie",
